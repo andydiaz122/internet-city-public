@@ -1,0 +1,58 @@
+{
+  "about": "What the stage does when somebody wants the same scene harder. Only the variations of scenes.json that are really played stand here. before: lines ahead of the first one. opening: a line in place of the first one. after: lines behind the n-th answer. silent: somebody else is there. seconds: so much time in all. hurry: what is said when nobody has answered so fast. away: the other one looks elsewhere.",
+  "licence": "CC0, written for this city",
+  "scenes": {
+    "interview-new-field": [
+      { "id": "call", "name": "She is interrupted by a call after your second answer", "after": { "2": [{ "line": "Yes. No. Not now.", "do": "takes a call, and listens for a while", "wait": 1.2 }, { "line": "Go on. I was listening.", "wait": 4 }] } },
+      { "id": "second", "name": "A second person stands there and says nothing", "silent": true },
+      { "id": "file", "name": "She has read a different file", "before": [{ "line": "It says here that you have repaired lifts for nine years.", "do": "reads in a folder that is not yours", "wait": 0.8 }] }
+    ],
+    "ask-for-pay": [
+      { "id": "spring", "name": "He brings up a mistake of yours from spring", "after": { "1": [{ "line": "And the delivery in spring that went to the wrong town. That was yours, I believe.", "do": "scrolls on the laptop", "wait": 1.2 }] } },
+      { "id": "elsewhere", "name": "He is looking elsewhere", "away": true }
+    ],
+    "family-expects-otherwise": [
+      { "id": "mother", "name": "Your mother is there as well, and says nothing", "silent": true },
+      { "id": "known", "name": "He already knew it", "after": { "1": [{ "line": "The school has rung here. On Tuesday. I waited for you to say it.", "do": "stops", "wait": 1.6 }] } }
+    ],
+    "two-years-at-home": [
+      { "id": "letter", "name": "Sasha has already found the letter", "before": [{ "line": "This lay in the hall. It was open.", "do": "puts a letter on the table", "wait": 0.8 }] },
+      { "id": "water", "name": "A child calls in the middle", "after": { "2": [{ "line": "In a minute.", "do": "a child in the next room calls for water", "wait": 1 }, { "line": "Quickly, then. Go on.", "wait": 3.5 }] } },
+      { "id": "news", "name": "Sasha has news too", "after": { "1": [{ "line": "Then you should know mine. From March they need me two days less.", "do": "looks at the table", "wait": 1.4 }] } }
+    ],
+    "pitch-to-lender": [
+      { "id": "screen", "name": "The screen does not work", "before": [{ "line": "The screen has been dark since this morning. You will have to do without.", "do": "presses a button twice", "wait": 0.8 }] },
+      { "id": "colleague", "name": "A colleague is there as well and has not read anything", "silent": true, "after": { "1": [{ "line": "My colleague has not read your papers. Nor will he.", "do": "nods to the side", "wait": 1.2 }] } },
+      { "id": "minute", "name": "You have one minute, not three", "seconds": 60, "opening": { "line": "I am late. You have one minute today, not three.", "do": "puts her watch on the table", "wait": 0.8 } }
+    ],
+    "oral-exam": [
+      { "id": "second", "name": "A second examiner looks at his phone", "silent": true },
+      { "id": "hurry", "name": "She does not wait: after five seconds she wants an answer", "hurry": { "after": 5, "line": "In one sentence, please.", "do": "taps on the table" } }
+    ],
+    "first-day": [
+      { "id": "stranger", "name": "Somebody stands in for her who does not know the place either", "before": [{ "line": "I am only standing in today. I do not know where anything is.", "do": "opens the wrong drawer", "wait": 0.8 }] },
+      { "id": "telephone", "name": "The telephone rings and nobody takes it", "after": { "1": [{ "line": "", "do": "the telephone rings; nobody takes it", "wait": 1 }], "2": [{ "line": "", "do": "the telephone rings again", "wait": 1 }] } }
+    ],
+    "hard-criticism": [
+      { "id": "half", "name": "He has read only half", "after": { "1": [{ "line": "I should say that I stopped halfway. The rest I have only turned over.", "do": "weighs the pages in his hand", "wait": 1.4 }] } },
+      { "id": "second", "name": "A second reader is there, and shakes her head at him", "silent": true }
+    ],
+    "first-evening-at-a-club": [
+      { "id": "mistaken", "name": "Somebody takes you for somebody else", "before": [{ "line": "Ah, you are the one with the projector. No? Never mind.", "do": "looks past you for a projector", "wait": 0.8 }] },
+      { "id": "late", "name": "You come late and they have begun", "before": [{ "line": "", "do": "the talk in the room stops; everybody looks at the door", "wait": 0.8 }, { "line": "We have begun already.", "wait": 1 }] }
+    ],
+    "client-wants-more": [
+      { "id": "sunday", "name": "He calls on a Sunday", "before": [{ "line": "I know, I know, it is Sunday. Two minutes.", "do": "a church bell on his side of the line", "wait": 0.8 }] },
+      { "id": "half", "name": "He says that another person would do it for half", "after": { "1": [{ "line": "I know somebody who would do it for half, you know.", "do": "whistles", "wait": 1.2 }] } },
+      { "id": "friend", "name": "It is a friend", "before": [{ "line": "How long have we known each other? Fifteen years?", "do": "laughs", "wait": 0.8 }] }
+    ],
+    "hostile-question": [
+      { "id": "black", "name": "The screen stays black", "before": [{ "line": "", "do": "the screen behind you stays black", "wait": 0.8 }] },
+      { "id": "long", "name": "He speaks for a long time before he asks anything", "after": { "1": [{ "line": "I have been coming here for eleven years, and in eleven years I have heard this talk nine times. The chairs were better. The coffee was better. The figures were the same. I am not saying that this is your fault.", "do": "remains standing", "wait": 1.4 }] } }
+    ],
+    "no-thanks": [
+      { "id": "two", "name": "Somebody else holds one out as well", "silent": true, "after": { "1": [{ "line": "Look, now there are two of us holding one.", "do": "a second glass is held out", "wait": 1.2 }] } },
+      { "id": "offended", "name": "He is offended", "after": { "1": [{ "line": "So what I pour is not good enough for you.", "do": "looks into the glass", "wait": 1.4 }] } }
+    ]
+  }
+}

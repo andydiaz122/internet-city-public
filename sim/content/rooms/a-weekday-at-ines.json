@@ -1,0 +1,46 @@
+{
+  "format": "room/1",
+  "id": "a-weekday-at-ines",
+  "title": "A weekday evening at Ines's",
+  "language": "en",
+  "invented": true,
+  "about": "Four people who have known each other for years, one table, one free chair. Yesterday a man was here and measured the piano, and nobody has asked Ines about it yet.",
+  "purpose": "get-to-know",
+  "for": ["group"],
+  "does": ["listen"],
+  "not": ["Nobody there wants anything from you."],
+  "you": {"seat": "the chair by the wall", "role": "somebody new in town", "task": "Sit down with them and stay as long as you like."},
+  "place": {"set": "bar", "about": "A small bar on the square of a small town on a canal. Four tables, a piano along the wall, a clock that is ten minutes fast, a cat called Invoice on the bench outside. A Tuesday in late October, rain. The visitor has just moved into the house with the blue door. Nobody here knows them yet.", "hour": 21, "noise": 0.2, "listeners": 0},
+  "people": ["ines", "tobin", "margo", "sunil"],
+  "cast": {
+    "the-old-piano": {"host": "ines", "player": "tobin", "widow": "margo", "plumber": "sunil"},
+    "how-it-went": {"host": "ines", "player": "tobin", "widow": "margo", "plumber": "sunil"},
+    "when-you-are-gone": {"host": "ines", "player": "tobin", "widow": "margo", "plumber": "sunil"}
+  },
+  "parts": [
+    {"webs": ["the-old-piano", "one-star", "how-it-went", "when-you-are-gone"], "begins": "the-old-piano", "seconds": 420},
+    {"webs": ["the-ticket", "one-star", "the-old-piano", "when-you-are-gone"], "begins": "the-ticket", "seconds": 360, "cut": {"text": "Two rounds later.", "hour": 21.75}},
+    {"webs": ["the-letter", "the-ticket", "the-old-piano", "when-you-are-gone"], "begins": "the-letter", "seconds": 300, "cut": {"text": "Last orders. The rain has stopped.", "hour": 22.5}}
+  ],
+  "given": {"something-was-on": false, "something-ahead": false, "sunil-is-short": false, "one-sitting": false},
+  "no": "stands",
+  "lingers": 30,
+  "moments": [
+    {"id": "doubted", "times": 2, "plain": true},
+    {"id": "teased", "times": 1, "plain": true},
+    {"id": "told-personal", "times": 1, "plain": true, "after": {"marks": ["own", "example", "result"]}},
+    {"id": "soft-no", "times": 1, "plain": true},
+    {"id": "praised", "times": 1, "plain": true}
+  ],
+  "vary": [
+    {"id": "something-was-on", "title": "You had something difficult to do. It is over, and they know that much", "set": {"given.something-was-on": true, "moments": []}},
+    {"id": "something-ahead", "title": "You have something difficult coming, and they know that much", "set": {"given.something-ahead": true, "moments": []}},
+    {"id": "another-evening", "evening": true, "title": "Another evening. They have other things to talk about", "set": {"parts": [{"webs": ["the-last-bus", "how-it-went", "when-you-are-gone"], "begins": "the-last-bus", "seconds": 360}, {"webs": ["the-old-piano", "the-last-bus", "when-you-are-gone"], "begins": "the-old-piano", "seconds": 150, "cut": {"text": "A round later.", "hour": 21.4}}, {"webs": ["the-dog", "the-last-bus", "when-you-are-gone"], "begins": "the-dog", "seconds": 300, "cut": {"text": "Two rounds later.", "hour": 21.75}}, {"webs": ["the-lobby", "the-dog", "when-you-are-gone"], "begins": "the-lobby", "seconds": 300, "cut": {"text": "Last orders. The rain has stopped.", "hour": 22.5}}]}},
+    {"id": "early", "title": "Half past six. At first only Ines and Margo are there, and it is quiet", "set": {"place.hour": 18.5, "place.noise": 0.1, "parts": [{"webs": ["the-last-bus", "the-dog", "how-it-went", "when-you-are-gone"], "begins": "the-last-bus", "seconds": 120, "people": ["ines", "margo"]}, {"webs": ["the-old-piano", "one-star", "how-it-went", "when-you-are-gone"], "begins": "the-old-piano", "seconds": 420, "cut": {"text": "Nine o'clock. Tobin and Sunil have come in.", "hour": 21}}, {"webs": ["the-ticket", "one-star", "the-old-piano", "when-you-are-gone"], "begins": "the-ticket", "seconds": 360, "cut": {"text": "Two rounds later.", "hour": 21.75}}, {"webs": ["the-letter", "the-ticket", "the-old-piano", "when-you-are-gone"], "begins": "the-letter", "seconds": 300, "cut": {"text": "Last orders. The rain has stopped.", "hour": 22.5}}]}},
+    {"id": "late", "title": "You come at last orders, and they are tired", "set": {"given.one-sitting": true, "place.hour": 22.5, "temper.tobin": {"talk": 0.1}, "temper.margo": {"talk": 0.5}, "temper.sunil": {"talk": -0.9, "patience": 0.3}, "parts": [{"webs": ["the-letter", "the-old-piano", "how-it-went", "when-you-are-gone"], "begins": "the-letter", "seconds": 360}]}},
+    {"id": "loud", "title": "The bar is full. Some of what you say is not heard", "set": {"place.noise": 0.8}},
+    {"id": "talked-past", "unwanted": true, "title": "They talk past you. Up to three times they go on as if you had said nothing", "set": {"moments": [{"id": "passed-over", "times": 3}]}},
+    {"id": "sunil-cold", "unwanted": true, "title": "Sunil does not take to you. Nobody knows why, and he does not say", "set": {"given.sunil-is-short": true, "warmth.sunil": -0.5, "trust.sunil": -0.6, "temper.sunil": {"kind": -0.8, "patience": 0.25}}},
+    {"id": "short-with-you", "unwanted": true, "title": "Now and then you ask something and get two words back", "set": {"moments": [{"id": "short-answer", "times": 3}]}}
+  ]
+}

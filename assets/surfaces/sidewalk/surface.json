@@ -1,0 +1,8 @@
+{
+ "tile": 2.4,
+ "albedo": "albedo.jpg",
+ "normal": "normal.jpg",
+ "roughnessMap": "roughness.jpg",
+ "normalScale": 0.9,
+ "source": "Poly Haven concrete_pavement_02 (CC0)"
+}

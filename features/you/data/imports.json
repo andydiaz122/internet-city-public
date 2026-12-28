@@ -1,0 +1,871 @@
+{
+ "version": "2026-12-23.1",
+ "sureness": {
+  "high": "the file says it directly",
+  "moderate": "a rule over many rows; the visitor should see it and may correct it",
+  "low": "never stored as a fact; the city asks a question instead"
+ },
+ "rules": [
+  "Allowed files and allowed fields only. What is not named under 'files' with use = true is not opened. A list of forbidden files would miss the next new file.",
+  "Read inside the ZIP. Never unpack it to disk. Refuse paths with '..', links, and files that grow above the set limit.",
+  "Drop other people's data while reading, before anything is shown or stored.",
+  "Topics come from a list of allowed topics that lies on the computer. A title that fits no topic on the list is counted as 'other' and dropped. The list holds no topic on health, religion, politics, sexuality or origin.",
+  "No title, name or topic is ever sent out to look something up.",
+  "Before anything is stored the visitor sees: 'From this file I would note these 6 things.' Keep or throw away, one by one.",
+  "Each note keeps: source id, date of the import, rule, number of rows. No row numbers and no raw rows.",
+  "When the visitor takes a source out, all notes with this source id go, and everything that was computed from them is computed again.",
+  "Notes from files count more than what was said in the interview only for things that the file measures (dates, counts). They never decide on traits of character."
+ ],
+ "why_facts_not_personality": "Computer models read personality from Facebook likes better than friends did (r = .56 against .49, https://pubmed.ncbi.nlm.nih.gov/25583507/), but with a model trained on tens of thousands of people whose data we do not have and should not want. Counts and dates need no such model.",
+ "cost_per_1000_people": "0 for the project: all of it runs on the visitor's computer",
+ "sources": [
+  {
+   "id": "calendar",
+   "name": "Calendar (.ics)",
+   "order": 1,
+   "how_to_get": "Export from the calendar program as .ics; one file per calendar. The visitor picks the calendar.",
+   "files": [
+    {
+     "path": "*.ics",
+     "fields": [
+      "BEGIN:VEVENT",
+      "DTSTART",
+      "DTEND",
+      "DURATION",
+      "RRULE",
+      "EXDATE",
+      "SUMMARY",
+      "STATUS",
+      "TRANSP"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "fixed hours each week",
+     "rule": "events with RRULE, or the same weekday and hour in at least 3 of the last 5 weeks",
+     "sureness": "high",
+     "needs": "5 weeks"
+    },
+    {
+     "fact": "free hours in a usual week",
+     "rule": "waking hours from the interview minus busy hours",
+     "sureness": "moderate",
+     "needs": "5 weeks; a calendar shows only what was written down"
+    },
+    {
+     "fact": "kept appointments with oneself",
+     "rule": "own events without guests that came back at least 4 times",
+     "sureness": "moderate",
+     "needs": "ask: 'Did you really do it?'"
+    }
+   ],
+   "never_conclude": [
+    "illness, therapy, religion, party meetings: show them as 'busy'",
+    "that an empty hour is a free hour"
+   ],
+   "drop_at_once": [
+    "ATTENDEE",
+    "ORGANIZER",
+    "CONTACT",
+    "LOCATION",
+    "DESCRIPTION",
+    "COMMENT",
+    "ATTACH",
+    "URL (meeting links)",
+    "CONFERENCE and all X- lines",
+    "SUMMARY after it was turned into one word from a fixed list (work, class, sport, club, travel, busy)"
+   ],
+   "size": "not documented on the pages opened; read as a stream and stop at a set limit",
+   "verified": {
+    "status": "official standard opened",
+    "opened": [
+     "https://www.rfc-editor.org/rfc/rfc5545.txt"
+    ],
+    "not_verified": "what single programs add in X- lines"
+   }
+  },
+  {
+   "id": "cv",
+   "name": "CV (PDF or DOCX)",
+   "order": 2,
+   "how_to_get": "The visitor drops the file in.",
+   "files": [
+    {
+     "path": "*.pdf",
+     "fields": [
+      "text of the pages (PDFKit on the Mac)"
+     ],
+     "use": true
+    },
+    {
+     "path": "*.docx",
+     "fields": [
+      "word/document.xml inside the ZIP: text of the paragraphs"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "jobs and education with dates",
+     "rule": "lines with a year or month next to a title; the visitor confirms each",
+     "sureness": "high, as 'you wrote this'",
+     "needs": "-"
+    },
+    {
+     "fact": "skills claimed",
+     "rule": "only words that stand in the file",
+     "sureness": "moderate: a claim, not a proof",
+     "needs": "ask for one piece of work as proof"
+    },
+    {
+     "fact": "months from start to end per job",
+     "rule": "end minus start",
+     "sureness": "high, if both dates stand there",
+     "needs": "-"
+    }
+   ],
+   "never_conclude": [
+    "age from the dates",
+    "origin from name, languages or school",
+    "reasons for gaps"
+   ],
+   "drop_at_once": [
+    "photo",
+    "address",
+    "phone",
+    "e-mail",
+    "date of birth",
+    "nationality",
+    "marital status",
+    "names of referees",
+    "the file itself after the visitor confirmed the facts (keep only on request)"
+   ],
+   "size": "usually one to three pages (own estimate)",
+   "verified": {
+    "status": "no standard exists",
+    "opened": [],
+    "not_verified": "layouts differ; without a language model use dates and headings and let the visitor correct"
+   }
+  },
+  {
+   "id": "linkedin",
+   "name": "LinkedIn export",
+   "order": 3,
+   "how_to_get": "Settings & Privacy > Data Privacy > Download your data. Choose single categories (Positions, Education, Skills, Certifications, Languages, Projects, Courses, Learning): the help page says these are ready within 10 minutes; the link works for 72 hours. Personal computer only.",
+   "files": [
+    {
+     "path": "Positions.csv",
+     "fields": [
+      "company name",
+      "title",
+      "description",
+      "location",
+      "employment dates"
+     ],
+     "use": true
+    },
+    {
+     "path": "Education.csv",
+     "fields": [
+      "school",
+      "start and end",
+      "degree",
+      "activities",
+      "notes"
+     ],
+     "use": true
+    },
+    {
+     "path": "Skills.csv",
+     "fields": [
+      "name"
+     ],
+     "use": true
+    },
+    {
+     "path": "Certifications.csv",
+     "fields": [
+      "name",
+      "authority",
+      "start",
+      "end",
+      "license number (drop)"
+     ],
+     "use": true
+    },
+    {
+     "path": "Languages.csv",
+     "fields": [
+      "language",
+      "proficiency"
+     ],
+     "use": true
+    },
+    {
+     "path": "Projects.csv",
+     "fields": [
+      "title",
+      "description",
+      "dates",
+      "contributors (drop)"
+     ],
+     "use": true
+    },
+    {
+     "path": "Courses.csv",
+     "fields": [
+      "name"
+     ],
+     "use": true
+    },
+    {
+     "path": "Learning.csv",
+     "fields": [
+      "course name",
+      "description",
+      "date last watched",
+      "completion date"
+     ],
+     "use": true
+    },
+    {
+     "path": "Job Applications.csv",
+     "fields": [
+      "date",
+      "company",
+      "title",
+      "job URL"
+     ],
+     "use": false,
+     "note": "only after a separate yes; private and often delicate"
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "career so far",
+     "rule": "as in the CV; where both differ, ask",
+     "sureness": "high, as 'you wrote this'",
+     "needs": "-"
+    },
+    {
+     "fact": "courses begun and completed",
+     "rule": "rows with a completion date divided by all rows of Learning",
+     "sureness": "high as a count, moderate as a habit",
+     "needs": "5 courses"
+    },
+    {
+     "fact": "looks for work now",
+     "rule": "applications in the last 60 days",
+     "sureness": "low: ask, do not conclude",
+     "needs": "separate yes"
+    }
+   ],
+   "never_conclude": [
+    "LinkedIn's own guesses (Ad Targeting, Inferences)",
+    "age",
+    "quality of the person's network"
+   ],
+   "drop_at_once": [
+    "Connections",
+    "Contacts",
+    "Invitations",
+    "messages (Inbox)",
+    "Recommendations given and received",
+    "Endorsements",
+    "Phone Numbers",
+    "Email Addresses",
+    "Registration (holds the IP address)",
+    "Ad Targeting",
+    "Ads Clicked",
+    "Inferences",
+    "Job Application Saved Answers",
+    "Verifications",
+    "Receipts",
+    "Calendar"
+   ],
+   "size": "small for the categories named (own estimate)",
+   "verified": {
+    "status": "official help page opened",
+    "opened": [
+     "https://www.linkedin.com/help/linkedin/answer/a1339364",
+     "https://learn.microsoft.com/en-us/linkedin/dma/member-data-portability/shared/snapshot-domain"
+    ],
+    "not_verified": "exact CSV file and column names are from recall; the help page names the categories and describes their content. From 20 December 2026 the connections file has no e-mail, company or title any more (help page)."
+   }
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "order": 4,
+   "how_to_get": "Best: the visitor points to own project folders and the program reads 'git log' there; nothing leaves the computer. Else the public address https://api.github.com/users/<name>/repos (no key; it tells GitHub the name, so ask first). Else the personal data export (tar.gz, link valid for seven days).",
+   "files": [
+    {
+     "path": "git log --author=<own address> --date=iso-strict --pretty=%ad%x09%h",
+     "fields": [
+      "date",
+      "hash"
+     ],
+     "use": true
+    },
+    {
+     "path": "api.github.com/users/<name>/repos",
+     "fields": [
+      "name",
+      "description",
+      "fork",
+      "created_at",
+      "pushed_at",
+      "language",
+      "topics",
+      "archived",
+      "size"
+     ],
+     "use": true
+    },
+    {
+     "path": "export *.tar.gz",
+     "fields": [
+      "JSON files"
+     ],
+     "use": false,
+     "note": "only if the other two ways fail"
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "languages really used",
+     "rule": "share of own projects (fork = false) per language",
+     "sureness": "high",
+     "needs": "3 projects"
+    },
+    {
+     "fact": "starts and carries on",
+     "rule": "own projects with work on at least 5 days over at least 30 days, divided by all own projects",
+     "sureness": "high as a count; moderate as 'finishes things'",
+     "needs": "5 projects"
+    },
+    {
+     "fact": "working hours",
+     "rule": "histogram of commit hours, own time zone",
+     "sureness": "high for coding, says nothing about other work",
+     "needs": "50 commits"
+    }
+   ],
+   "never_conclude": [
+    "skill level from stars or number of commits",
+    "employer from the address in the commits"
+   ],
+   "drop_at_once": [
+    "code",
+    "commit messages",
+    "e-mail addresses",
+    "names of co-authors",
+    "issues and comments of others",
+    "names of private projects without a yes"
+   ],
+   "size": "log: about 40 bytes per commit in this form (own calculation)",
+   "verified": {
+    "status": "official pages opened",
+    "opened": [
+     "https://docs.github.com/en/get-started/archiving-your-github-personal-account-and-public-repositories/requesting-an-archive-of-your-personal-accounts-data",
+     "https://api.github.com/repos/octocat/Hello-World"
+    ],
+    "not_verified": "file names inside the export"
+   }
+  },
+  {
+   "id": "goodreads",
+   "name": "Goodreads",
+   "order": 5,
+   "how_to_get": "My Books > Import and export > Export library.",
+   "files": [
+    {
+     "path": "goodreads_library_export.csv",
+     "fields": [
+      "Book Id",
+      "Title",
+      "Author",
+      "My Rating",
+      "Average Rating",
+      "Number of Pages",
+      "Date Read",
+      "Date Added",
+      "Bookshelves",
+      "Exclusive Shelf (read, currently-reading, to-read)",
+      "Read Count"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "books really read",
+     "rule": "Exclusive Shelf = read",
+     "sureness": "high",
+     "needs": "-"
+    },
+    {
+     "fact": "taste",
+     "rule": "My Rating minus Average Rating, only rows with a rating above 0",
+     "sureness": "moderate",
+     "needs": "15 rated books"
+    },
+    {
+     "fact": "reads what was planned",
+     "rule": "books with Date Added before Date Read, divided by all books added more than a year ago",
+     "sureness": "moderate: people also stop keeping the list",
+     "needs": "20 books"
+    },
+    {
+     "fact": "pages per month",
+     "rule": "sum of pages by month of Date Read",
+     "sureness": "moderate: dates are often missing",
+     "needs": "10 dated books"
+    }
+   ],
+   "never_conclude": [
+    "religion, politics, health or sexuality from titles",
+    "intelligence from titles"
+   ],
+   "drop_at_once": [
+    "My Review",
+    "Private Notes",
+    "Spoiler",
+    "Owned Copies"
+   ],
+   "size": "one row per book",
+   "verified": {
+    "status": "source code of a parser opened",
+    "opened": [
+     "https://docs.rs/crate/goodreads/latest/source/src/lib.rs"
+    ],
+    "not_verified": "official help page answered 404; path in the menu is from recall"
+   }
+  },
+  {
+   "id": "letterboxd",
+   "name": "Letterboxd",
+   "order": 6,
+   "how_to_get": "Settings > Data > Export your data (ZIP).",
+   "files": [
+    {
+     "path": "ratings.csv",
+     "fields": [
+      "Date",
+      "Name",
+      "Year",
+      "Letterboxd URI",
+      "Rating (0.5 to 5)"
+     ],
+     "use": true
+    },
+    {
+     "path": "watched.csv",
+     "fields": [
+      "Date",
+      "Name",
+      "Year",
+      "Letterboxd URI"
+     ],
+     "use": true
+    },
+    {
+     "path": "watchlist.csv",
+     "fields": [
+      "Date",
+      "Name",
+      "Year",
+      "Letterboxd URI"
+     ],
+     "use": true
+    },
+    {
+     "path": "diary.csv",
+     "fields": [
+      "Date",
+      "Name",
+      "Year",
+      "Letterboxd URI",
+      "Rating",
+      "Rewatch",
+      "Tags",
+      "Watched Date"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "films rated high and low",
+     "rule": "Rating against the person's own mean",
+     "sureness": "high for films",
+     "needs": "20 ratings"
+    },
+    {
+     "fact": "watches what was planned",
+     "rule": "watchlist rows found later in watched, by title and year",
+     "sureness": "moderate",
+     "needs": "20 rows"
+    },
+    {
+     "fact": "evenings with a film per week",
+     "rule": "Watched Date by weekday",
+     "sureness": "moderate",
+     "needs": "20 rows"
+    }
+   ],
+   "never_conclude": [
+    "genre taste without a genre table: the export has none; use an open table on the computer (Wikidata), never a query per film",
+    "sensitive traits from titles"
+   ],
+   "drop_at_once": [
+    "profile.csv",
+    "comments.csv",
+    "reviews.csv (own text only on request)",
+    "lists of others"
+   ],
+   "size": "one row per film",
+   "verified": {
+    "status": "source code of two parsers opened",
+    "opened": [
+     "https://raw.githubusercontent.com/TobiasPankner/Letterboxd-to-IMDb/master/letterboxd2imdb.py",
+     "https://raw.githubusercontent.com/Tetrax-10/letterboxd-csv-imdb-tmdb-mapper/main/README.md"
+    ],
+    "not_verified": "opened: ratings.csv, watched.csv, watchlist.csv, diary.csv and the columns Name, Year, Letterboxd URI, Rating. From recall: Date, Rewatch, Tags, Watched Date. The official page refused the program (403)."
+   }
+  },
+  {
+   "id": "youtube",
+   "name": "YouTube (Google Takeout)",
+   "order": 7,
+   "how_to_get": "takeout.google.com: choose only YouTube, inside it only history and subscriptions, and set the history to JSON (the default is HTML).",
+   "files": [
+    {
+     "path": "Takeout/YouTube and YouTube Music/history/watch-history.json",
+     "fields": [
+      "title",
+      "titleUrl",
+      "subtitles[name,url] (the channel)",
+      "time",
+      "products",
+      "details[name] ('From Google Ads')"
+     ],
+     "use": true
+    },
+    {
+     "path": "Takeout/YouTube and YouTube Music/subscriptions/subscriptions.csv",
+     "fields": [
+      "Channel ID",
+      "Channel URL",
+      "Channel Title"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "topics followed over time",
+     "rule": "a channel seen on at least 5 days in at least 3 different weeks; the topic comes from a list of allowed topics on the computer",
+     "sureness": "moderate",
+     "needs": "200 rows"
+    },
+    {
+     "fact": "time of day",
+     "rule": "histogram of 'time' in the own time zone",
+     "sureness": "moderate: leisure only",
+     "needs": "200 rows"
+    },
+    {
+     "fact": "wants to learn it",
+     "rule": "many how-to videos on one allowed topic",
+     "sureness": "low: put it as a question ('Is this something you want to do yourself?')",
+     "needs": "10 videos"
+    }
+   ],
+   "never_conclude": [
+    "opinions",
+    "health",
+    "politics",
+    "religion",
+    "mood",
+    "that somebody liked what was only played"
+   ],
+   "drop_at_once": [
+    "search-history",
+    "comments",
+    "live chats",
+    "rows with details 'From Google Ads'",
+    "titles and links after counting",
+    "every topic that is not on the list of allowed topics"
+   ],
+   "size": "the watch history is by far the largest part; not documented on the pages opened; read as a stream and stop at a set limit",
+   "verified": {
+    "status": "official schema and parser opened",
+    "opened": [
+     "https://developers.google.com/data-portability/schema-reference/youtube",
+     "https://developers.google.com/data-portability/schema-reference/my_activity",
+     "https://raw.githubusercontent.com/purarue/google_takeout_parser/master/google_takeout_parser/locales/en.py"
+    ],
+    "not_verified": "folder names change with the language of the account"
+   }
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "order": 8,
+   "how_to_get": "Account > Privacy > Download your data: the package 'Account data' (last year) is enough.",
+   "files": [
+    {
+     "path": "StreamingHistory_music_*.json",
+     "fields": [
+      "endTime (UTC)",
+      "artistName",
+      "trackName",
+      "msPlayed"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "artists heard most",
+     "rule": "sum of msPlayed over at least 30 seconds each",
+     "sureness": "high as a count",
+     "needs": "300 rows"
+    },
+    {
+     "fact": "time of day",
+     "rule": "histogram of endTime in the own time zone",
+     "sureness": "moderate",
+     "needs": "300 rows"
+    },
+    {
+     "fact": "music for work",
+     "rule": "same artists on weekdays in working hours",
+     "sureness": "low: ask",
+     "needs": "300 rows"
+    }
+   ],
+   "never_conclude": [
+    "mood or mental health",
+    "relationship state",
+    "age"
+   ],
+   "drop_at_once": [
+    "Inferences (Spotify's own guesses, partly from advertisers)",
+    "Payments",
+    "User data (address, birthday)",
+    "Search queries",
+    "Voice input",
+    "Precise location data",
+    "Follow",
+    "messages",
+    "technical log",
+    "track titles after counting"
+   ],
+   "size": "not documented on the pages opened; read as a stream and stop at a set limit",
+   "verified": {
+    "status": "official help page opened",
+    "opened": [
+     "https://support.spotify.com/us/article/understanding-my-data/"
+    ],
+    "not_verified": "the page describes the contents and names msPlayed; file names and the other field names are from recall"
+   }
+  },
+  {
+   "id": "x",
+   "name": "X archive",
+   "order": 9,
+   "how_to_get": "Settings > Your account > Download an archive of your data (ZIP).",
+   "files": [
+    {
+     "path": "data/tweets.js (older: tweet.js; large: tweets-part*.js)",
+     "fields": [
+      "full_text",
+      "created_at",
+      "id_str",
+      "in_reply_to_status_id",
+      "entities"
+     ],
+     "use": true,
+     "note": "each file is JavaScript: cut everything before the first '[' and read the rest as JSON"
+    },
+    {
+     "path": "data/account.js",
+     "fields": [
+      "username"
+     ],
+     "use": true,
+     "note": "only to tell own posts from others"
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "topics written about",
+     "rule": "own posts without reposts ('RT @') and replies; topic from the list of allowed topics",
+     "sureness": "moderate",
+     "needs": "100 own posts"
+    },
+    {
+     "fact": "time of day",
+     "rule": "histogram of created_at",
+     "sureness": "moderate",
+     "needs": "100 own posts"
+    },
+    {
+     "fact": "own way of writing",
+     "rule": "5 to 10 own short sentences chosen by the visitor, as examples for the language model",
+     "sureness": "moderate",
+     "needs": "visitor picks them"
+    }
+   ],
+   "never_conclude": [
+    "politics",
+    "health",
+    "religion",
+    "who the friends are",
+    "agreement from likes"
+   ],
+   "drop_at_once": [
+    "direct-messages.js",
+    "direct-messages-group.js",
+    "follower.js",
+    "following.js",
+    "@names in the text",
+    "likes",
+    "ad and interest files",
+    "address, phone, IP and device files",
+    "deleted posts",
+    "media"
+   ],
+   "size": "mostly media, which is not read; not documented on the pages opened; read as a stream and stop at a set limit",
+   "verified": {
+    "status": "source code of a parser opened",
+    "opened": [
+     "https://raw.githubusercontent.com/timhutton/twitter-archive-parser/main/parser.py"
+    ],
+    "not_verified": "the official help page refused the program (403). The parser is some years old. Names of the ad, address and device files are from recall: therefore a list of allowed files, not a list of forbidden ones."
+   }
+  },
+  {
+   "id": "netflix",
+   "name": "Netflix",
+   "order": 10,
+   "how_to_get": "Account > Profiles > own profile > Watch history > Download All (CSV).",
+   "files": [
+    {
+     "path": "NetflixViewingHistory.csv",
+     "fields": [
+      "Title",
+      "Date"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "series carried on or left",
+     "rule": "number of episodes per series over time",
+     "sureness": "moderate",
+     "needs": "30 rows"
+    },
+    {
+     "fact": "evenings with films or series",
+     "rule": "rows per weekday",
+     "sureness": "low: no hour, no duration in this file",
+     "needs": "60 rows"
+    }
+   ],
+   "never_conclude": [
+    "anything from a profile that several people use: ask first",
+    "sensitive traits from titles"
+   ],
+   "drop_at_once": [
+    "other profiles",
+    "device list",
+    "IP addresses",
+    "titles after counting"
+   ],
+   "size": "one row per title",
+   "verified": {
+    "status": "official help page opened",
+    "opened": [
+     "https://help.netflix.com/en/node/101917",
+     "https://help.netflix.com/en/node/100624"
+    ],
+    "not_verified": "file name and column names are from recall; the page says CSV and 'Download All'. The full data copy can take up to 30 days."
+   }
+  },
+  {
+   "id": "browser",
+   "name": "Browser history",
+   "order": 11,
+   "how_to_get": "Off by default and offered last. Safari: File > Export Browsing Data, tick ONLY History. Chrome: Takeout > Chrome, or a copy of the file 'History' in the profile folder.",
+   "files": [
+    {
+     "path": "Safari: History.json",
+     "fields": [
+      "history[].url",
+      "history[].time_usec",
+      "history[].visits_count"
+     ],
+     "use": true
+    },
+    {
+     "path": "Chrome Takeout: Chrome/History.json",
+     "fields": [
+      "url",
+      "time_usec"
+     ],
+     "use": true
+    },
+    {
+     "path": "Chrome profile: History (SQLite)",
+     "fields": [
+      "urls.url",
+      "visits.visit_time"
+     ],
+     "use": true
+    }
+   ],
+   "conclude": [
+    {
+     "fact": "hours at the computer",
+     "rule": "histogram of visit times",
+     "sureness": "moderate",
+     "needs": "14 days"
+    },
+    {
+     "fact": "kinds of pages used for work and learning",
+     "rule": "host name looked up in a list of about 300 allowed hosts on the computer; all else is dropped unseen",
+     "sureness": "low to moderate",
+     "needs": "14 days"
+    }
+   ],
+   "never_conclude": [
+    "everything else: this source holds health, money, love and belief"
+   ],
+   "drop_at_once": [
+    "full addresses",
+    "page titles",
+    "search terms (Chrome: table keyword_search_terms)",
+    "every host that is not on the list",
+    "in the Safari ZIP: Passwords.csv and PaymentCards.json. NEVER unpack the ZIP; read History.json by name and refuse a ZIP that holds the other two, with a hint to delete it"
+   ],
+   "size": "not documented on the pages opened; read as a stream and stop at a set limit",
+   "verified": {
+    "status": "official documentation and source code opened",
+    "opened": [
+     "https://developer.apple.com/tutorials/data/documentation/safariservices/importing-data-exported-from-safari.json",
+     "https://raw.githubusercontent.com/chromium/chromium/main/components/history/core/browser/visit_database.cc",
+     "https://raw.githubusercontent.com/chromium/chromium/main/components/history/core/browser/url_database.cc",
+     "https://developers.google.com/data-portability/schema-reference/chrome"
+    ],
+    "not_verified": "file names in the Safari ZIP depend on the language of the system"
+   }
+  }
+ ]
+}

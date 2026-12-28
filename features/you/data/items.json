@@ -1,0 +1,972 @@
+{
+ "version": "2026-12-23.1",
+ "note": "Checked by a program: every ipip and onet text occurs word for word on the official page named in 'source' (fetched 2026-12-23).",
+ "time_budget": {
+  "ipip_items": 40,
+  "onet_items": 30,
+  "seconds_per_item": 6.93,
+  "items_minutes": 8.1,
+  "tasks_seconds": 170,
+  "intro_and_screens_seconds": 45,
+  "total_minutes": 11.7,
+  "total_minutes_if_items_take_5_seconds": 9.4,
+  "limit_minutes": 12,
+  "basis": "6.93 s per item = median 11 min 33 s for the 100 longer items of the HEXACO-100 (first sitting, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465). These items are shorter, so the real time is probably lower; measure it. Seconds for the tasks and screens are own estimates."
+ },
+ "answers": {
+  "ipip5": {
+   "labels": [
+    "Very inaccurate",
+    "Moderately inaccurate",
+    "Neither accurate nor inaccurate",
+    "Moderately accurate",
+    "Very accurate"
+   ],
+   "values": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "instruction": "Describe yourself as you generally are now, not as you wish to be. How well does each line describe you?",
+   "instruction_licence": "own wording"
+  }
+ },
+ "credit_lines": {
+  "ipip": "Items: International Personality Item Pool (https://ipip.ori.org), public domain.",
+  "norms": "Kajonius & Johnson 2019, Europe's Journal of Psychology, CC BY 4.0."
+ },
+ "rules": [
+  "The 30 lines of the O*NET Mini Interest Profiler lie in work-lines.json, because they have a licence of their own.",
+  "IPIP items may be translated and changed; a changed item loses its norms.",
+  "Left out on purpose: Depression and Immoderation (near to health), Liberalism (politics), Activity level (low alpha; real time records say more).",
+  "Show bands ('lower', 'middle', 'higher' with half a standard deviation as the border), never a percentile to the decimal, never a type.",
+  "Every item can be skipped. A scale with fewer than 3 of 4 (4 of 5) answers has no score, and the city says 'unknown'."
+ ],
+ "scales": [
+  {
+   "id": "ipip-C1",
+   "name": "Self-efficacy",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Belief that one gets things done. Used for the starting guess on how often a plan is finished.",
+   "reliability": {
+    "alpha": 0.77,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.77,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 16.32,
+    "sd": 2.4,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-C4",
+   "name": "Achievement-striving",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Effort beyond the minimum. Used for the starting guess on hours per week.",
+   "reliability": {
+    "alpha": 0.79,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.78,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 16.06,
+    "sd": 3.09,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-C5",
+   "name": "Self-discipline",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Starting and carrying on. The facet nearest to 'does what was planned today'.",
+   "reliability": {
+    "alpha": 0.71,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.72,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 14.07,
+    "sd": 3.16,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-C6",
+   "name": "Cautiousness",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Thinks first or acts first. Decides whether the city offers a plan or a first step.",
+   "reliability": {
+    "alpha": 0.88,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.88,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 13.68,
+    "sd": 4.09,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-N1",
+   "name": "Anxiety",
+   "family": "IPIP-NEO-120 facet",
+   "why": "How much worry goes with a risk. Decides how rehearsals begin, never shown as a verdict.",
+   "reliability": {
+    "alpha": 0.78,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.79,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 12.07,
+    "sd": 3.77,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-E1",
+   "name": "Friendliness",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Ease with new people. Used to choose between groups, pairs and working alone.",
+   "reliability": {
+    "alpha": 0.81,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.81,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 14.48,
+    "sd": 3.6,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-E3",
+   "name": "Assertiveness",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Takes the lead or waits. Matters for selling, asking and negotiating.",
+   "reliability": {
+    "alpha": 0.85,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.86,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 14.56,
+    "sd": 3.43,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-O4",
+   "name": "Adventurousness",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Likes change or keeps to the known. Decides how far a suggestion may be from what the person already does.",
+   "reliability": {
+    "alpha": 0.7,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.71,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 12.28,
+    "sd": 3.26,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-O5",
+   "name": "Intellect",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Likes hard reading and theory. Decides the form of learning that is offered.",
+   "reliability": {
+    "alpha": 0.73,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.74,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 14.5,
+    "sd": 3.55,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "ipip-A1",
+   "name": "Trust",
+   "family": "IPIP-NEO-120 facet",
+   "why": "Trust in others. Decides how strangers are introduced and how much proof is shown first.",
+   "reliability": {
+    "alpha": 0.85,
+    "alpha_n": 619150,
+    "alpha_source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+    "alpha_second_sample": 0.86,
+    "retest": null,
+    "retest_note": "not found for this form. A comparable inventory (HEXACO-100, 13 days, N = 416): median .88 for domains, .81 for facets, .65 for single items, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0262465"
+   },
+   "norms": {
+    "mean": 13.43,
+    "sd": 3.54,
+    "n": 320128,
+    "range": [
+     4,
+     20
+    ],
+    "scored_as": "sum of 4 items, each 1-5, after turning the items keyed -1",
+    "source": "https://ejop.psychopen.eu/index.php/ejop/article/download/1671/1671.html?inline=1",
+    "source_licence": "CC BY 4.0",
+    "caution": "US volunteers on a personality site, mean age 28.1; not a sample of the population. The authors expect Openness to Intellect and Altruism to be too high."
+   }
+  },
+  {
+   "id": "riasec-R",
+   "name": "Realistic",
+   "family": "O*NET Mini Interest Profiler",
+   "why": "Interest in this kind of work. Used to choose which careers and clubs are shown first, never to rule one out.",
+   "reliability": {
+    "alpha": 0.81,
+    "alpha_n": 575,
+    "alpha_source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "retest": null,
+    "retest_note": "no retest figure for the 30-item form was seen in the report"
+   },
+   "norms": {
+    "mean": 2.85,
+    "sd": 0.91,
+    "n": 575,
+    "range": [
+     1,
+     5
+    ],
+    "scored_as": "mean of 5 items, each 1-5",
+    "source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "source_licence": "CC BY 4.0 (report page https://www.onetcenter.org/reports/Mini-IP.html)",
+    "caution": "575 paid online workers in the US, mean age 35.7; not a sample of the population. The report does not say how the answers in this table are coded; 1 to 5 is inferred from the size of the figures and from its note on recoding (elsewhere it scores 0 to 4)."
+   }
+  },
+  {
+   "id": "riasec-I",
+   "name": "Investigative",
+   "family": "O*NET Mini Interest Profiler",
+   "why": "Interest in this kind of work. Used to choose which careers and clubs are shown first, never to rule one out.",
+   "reliability": {
+    "alpha": 0.8,
+    "alpha_n": 575,
+    "alpha_source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "retest": null,
+    "retest_note": "no retest figure for the 30-item form was seen in the report"
+   },
+   "norms": {
+    "mean": 3.28,
+    "sd": 0.89,
+    "n": 575,
+    "range": [
+     1,
+     5
+    ],
+    "scored_as": "mean of 5 items, each 1-5",
+    "source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "source_licence": "CC BY 4.0 (report page https://www.onetcenter.org/reports/Mini-IP.html)",
+    "caution": "575 paid online workers in the US, mean age 35.7; not a sample of the population. The report does not say how the answers in this table are coded; 1 to 5 is inferred from the size of the figures and from its note on recoding (elsewhere it scores 0 to 4)."
+   }
+  },
+  {
+   "id": "riasec-A",
+   "name": "Artistic",
+   "family": "O*NET Mini Interest Profiler",
+   "why": "Interest in this kind of work. Used to choose which careers and clubs are shown first, never to rule one out.",
+   "reliability": {
+    "alpha": 0.81,
+    "alpha_n": 575,
+    "alpha_source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "retest": null,
+    "retest_note": "no retest figure for the 30-item form was seen in the report"
+   },
+   "norms": {
+    "mean": 3.45,
+    "sd": 0.98,
+    "n": 575,
+    "range": [
+     1,
+     5
+    ],
+    "scored_as": "mean of 5 items, each 1-5",
+    "source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "source_licence": "CC BY 4.0 (report page https://www.onetcenter.org/reports/Mini-IP.html)",
+    "caution": "575 paid online workers in the US, mean age 35.7; not a sample of the population. The report does not say how the answers in this table are coded; 1 to 5 is inferred from the size of the figures and from its note on recoding (elsewhere it scores 0 to 4)."
+   }
+  },
+  {
+   "id": "riasec-S",
+   "name": "Social",
+   "family": "O*NET Mini Interest Profiler",
+   "why": "Interest in this kind of work. Used to choose which careers and clubs are shown first, never to rule one out.",
+   "reliability": {
+    "alpha": 0.79,
+    "alpha_n": 575,
+    "alpha_source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "retest": null,
+    "retest_note": "no retest figure for the 30-item form was seen in the report"
+   },
+   "norms": {
+    "mean": 3.09,
+    "sd": 0.93,
+    "n": 575,
+    "range": [
+     1,
+     5
+    ],
+    "scored_as": "mean of 5 items, each 1-5",
+    "source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "source_licence": "CC BY 4.0 (report page https://www.onetcenter.org/reports/Mini-IP.html)",
+    "caution": "575 paid online workers in the US, mean age 35.7; not a sample of the population. The report does not say how the answers in this table are coded; 1 to 5 is inferred from the size of the figures and from its note on recoding (elsewhere it scores 0 to 4)."
+   }
+  },
+  {
+   "id": "riasec-E",
+   "name": "Enterprising",
+   "family": "O*NET Mini Interest Profiler",
+   "why": "Interest in this kind of work. Used to choose which careers and clubs are shown first, never to rule one out.",
+   "reliability": {
+    "alpha": 0.74,
+    "alpha_n": 575,
+    "alpha_source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "retest": null,
+    "retest_note": "no retest figure for the 30-item form was seen in the report"
+   },
+   "norms": {
+    "mean": 2.9,
+    "sd": 0.87,
+    "n": 575,
+    "range": [
+     1,
+     5
+    ],
+    "scored_as": "mean of 5 items, each 1-5",
+    "source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "source_licence": "CC BY 4.0 (report page https://www.onetcenter.org/reports/Mini-IP.html)",
+    "caution": "575 paid online workers in the US, mean age 35.7; not a sample of the population. The report does not say how the answers in this table are coded; 1 to 5 is inferred from the size of the figures and from its note on recoding (elsewhere it scores 0 to 4)."
+   }
+  },
+  {
+   "id": "riasec-C",
+   "name": "Conventional",
+   "family": "O*NET Mini Interest Profiler",
+   "why": "Interest in this kind of work. Used to choose which careers and clubs are shown first, never to rule one out.",
+   "reliability": {
+    "alpha": 0.79,
+    "alpha_n": 575,
+    "alpha_source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "retest": null,
+    "retest_note": "no retest figure for the 30-item form was seen in the report"
+   },
+   "norms": {
+    "mean": 2.97,
+    "sd": 0.9,
+    "n": 575,
+    "range": [
+     1,
+     5
+    ],
+    "scored_as": "mean of 5 items, each 1-5",
+    "source": "https://www.onetcenter.org/dl_files/Mini-IP.pdf",
+    "source_licence": "CC BY 4.0 (report page https://www.onetcenter.org/reports/Mini-IP.html)",
+    "caution": "575 paid online workers in the US, mean age 35.7; not a sample of the population. The report does not say how the answers in this table are coded; 1 to 5 is inferred from the size of the figures and from its note on recoding (elsewhere it scores 0 to 4)."
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ipip-C1-1",
+   "order": 1,
+   "text": "Complete tasks successfully.",
+   "scale": "ipip-C1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C4-1",
+   "order": 2,
+   "text": "Do more than what's expected of me.",
+   "scale": "ipip-C4",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C5-1",
+   "order": 3,
+   "text": "Am always prepared.",
+   "scale": "ipip-C5",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C6-1",
+   "order": 4,
+   "text": "Jump into things without thinking.",
+   "scale": "ipip-C6",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-N1-1",
+   "order": 5,
+   "text": "Worry about things.",
+   "scale": "ipip-N1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E1-1",
+   "order": 6,
+   "text": "Make friends easily.",
+   "scale": "ipip-E1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E3-1",
+   "order": 7,
+   "text": "Take charge.",
+   "scale": "ipip-E3",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O4-1",
+   "order": 8,
+   "text": "Prefer variety to routine.",
+   "scale": "ipip-O4",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O5-1",
+   "order": 9,
+   "text": "Love to read challenging material.",
+   "scale": "ipip-O5",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-A1-1",
+   "order": 10,
+   "text": "Trust others.",
+   "scale": "ipip-A1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C1-2",
+   "order": 11,
+   "text": "Excel in what I do.",
+   "scale": "ipip-C1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C4-2",
+   "order": 12,
+   "text": "Work hard.",
+   "scale": "ipip-C4",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C5-2",
+   "order": 13,
+   "text": "Carry out my plans.",
+   "scale": "ipip-C5",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C6-2",
+   "order": 14,
+   "text": "Make rash decisions.",
+   "scale": "ipip-C6",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-N1-2",
+   "order": 15,
+   "text": "Fear for the worst.",
+   "scale": "ipip-N1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E1-2",
+   "order": 16,
+   "text": "Feel comfortable around people.",
+   "scale": "ipip-E1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E3-2",
+   "order": 17,
+   "text": "Try to lead others.",
+   "scale": "ipip-E3",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O4-2",
+   "order": 18,
+   "text": "Prefer to stick with things that I know.",
+   "scale": "ipip-O4",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O5-2",
+   "order": 19,
+   "text": "Avoid philosophical discussions.",
+   "scale": "ipip-O5",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-A1-2",
+   "order": 20,
+   "text": "Believe that others have good intentions.",
+   "scale": "ipip-A1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C1-3",
+   "order": 21,
+   "text": "Handle tasks smoothly.",
+   "scale": "ipip-C1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C4-3",
+   "order": 22,
+   "text": "Put little time and effort into my work.",
+   "scale": "ipip-C4",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C5-3",
+   "order": 23,
+   "text": "Waste my time.",
+   "scale": "ipip-C5",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C6-3",
+   "order": 24,
+   "text": "Rush into things.",
+   "scale": "ipip-C6",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-N1-3",
+   "order": 25,
+   "text": "Am afraid of many things.",
+   "scale": "ipip-N1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E1-3",
+   "order": 26,
+   "text": "Avoid contacts with others.",
+   "scale": "ipip-E1",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E3-3",
+   "order": 27,
+   "text": "Take control of things.",
+   "scale": "ipip-E3",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O4-3",
+   "order": 28,
+   "text": "Dislike changes.",
+   "scale": "ipip-O4",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O5-3",
+   "order": 29,
+   "text": "Have difficulty understanding abstract ideas.",
+   "scale": "ipip-O5",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-A1-3",
+   "order": 30,
+   "text": "Trust what people say.",
+   "scale": "ipip-A1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C1-4",
+   "order": 31,
+   "text": "Know how to get things done.",
+   "scale": "ipip-C1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C4-4",
+   "order": 32,
+   "text": "Do just enough work to get by.",
+   "scale": "ipip-C4",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C5-4",
+   "order": 33,
+   "text": "Have difficulty starting tasks.",
+   "scale": "ipip-C5",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-C6-4",
+   "order": 34,
+   "text": "Act without thinking.",
+   "scale": "ipip-C6",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-N1-4",
+   "order": 35,
+   "text": "Get stressed out easily.",
+   "scale": "ipip-N1",
+   "keyed": 1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E1-4",
+   "order": 36,
+   "text": "Keep others at a distance.",
+   "scale": "ipip-E1",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-E3-4",
+   "order": 37,
+   "text": "Wait for others to lead the way.",
+   "scale": "ipip-E3",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O4-4",
+   "order": 38,
+   "text": "Am attached to conventional ways.",
+   "scale": "ipip-O4",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-O5-4",
+   "order": 39,
+   "text": "Am not interested in theoretical discussions.",
+   "scale": "ipip-O5",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  },
+  {
+   "id": "ipip-A1-4",
+   "order": 40,
+   "text": "Distrust people.",
+   "scale": "ipip-A1",
+   "keyed": -1,
+   "answers": "ipip5",
+   "source": "https://ipip.ori.org/30FacetNEO-PI-RItems.htm",
+   "licence": "public domain (stated at https://ipip.ori.org/newPermission.htm)"
+  }
+ ],
+ "tasks": [
+  {
+   "id": "speed-two-jobs",
+   "name": "How long will it take you?",
+   "seconds": 100,
+   "why": "Gives the first two real pairs of estimate and actual time. This is the only number in the battery that is behaviour and not opinion.",
+   "steps": [
+    "Show a small job in the city, e.g. 'Put these 12 parcels on the shelf with the same mark.' It should take about 30 seconds.",
+    "Ask: 'How many seconds will you need?' Take a number.",
+    "Start the clock with the first parcel, stop with the last.",
+    "Repeat with a different job of about the same length."
+   ],
+   "score": "ln(actual / estimate) for each job; feed both into the existing log-normal effort update with a weak weight.",
+   "limits": "Jobs of half a minute say little about projects of months. Show the numbers, draw no conclusion about the person before at least 8 real tasks with estimate and actual time.",
+   "reliability": {
+    "retest": null,
+    "note": "Unknown for this task. Behavioural tasks in general: median retest ICC 0.311 against 0.674 for questionnaires (https://pmc.ncbi.nlm.nih.gov/articles/PMC6431228/)."
+   },
+   "source": "written for this project; no foreign text",
+   "licence": "licence of the project"
+  },
+  {
+   "id": "wait-five-choices",
+   "name": "Now or later",
+   "seconds": 45,
+   "why": "Time discounting. Weak predictor of any single act; useful only together with other signs.",
+   "steps": [
+    "Ask five choices of the form 'Half now, or all of it after this delay?', for the same sum.",
+    "Begin with a delay of 3 weeks. If the person waits, make the delay longer; if not, shorter; halve the step each time (step sizes 8, 4, 2, 1 on the list of 31 delays).",
+    "The delay where the person changes sides is the result."
+   ],
+   "delays": [
+    "1 h",
+    "2 h",
+    "3 h",
+    "4 h",
+    "6 h",
+    "9 h",
+    "12 h",
+    "1 d",
+    "1.5 d",
+    "2 d",
+    "3 d",
+    "4 d",
+    "1 wk",
+    "1.5 wk",
+    "2 wk",
+    "3 wk",
+    "1 mo",
+    "2 mo",
+    "3 mo",
+    "4 mo",
+    "6 mo",
+    "8 mo",
+    "1 y",
+    "2 y",
+    "3 y",
+    "4 y",
+    "5 y",
+    "8 y",
+    "12 y",
+    "18 y",
+    "25 y"
+   ],
+   "score": "k = 1 / delay at which half now equals all later",
+   "delays_note": "The list of delays is an own choice in the spirit of the published method, not a copy of its table; the method itself (five adjusting choices, under one minute) is described in the abstract.",
+   "limits": "Play money, no payment. Do not turn k into a sentence about character.",
+   "reliability": {
+    "retest": null,
+    "note": "not opened for this short form"
+   },
+   "source": "own wording; idea: Koffarnus & Bickel 2014, https://pubmed.ncbi.nlm.nih.gov/24708144/",
+   "licence": "licence of the project"
+  },
+  {
+   "id": "first-promise",
+   "name": "One small promise",
+   "seconds": 25,
+   "why": "The first observation of 'says it and does it'. Costs nothing and can be repeated every week.",
+   "steps": [
+    "Ask: 'Choose one thing of about ten minutes that you will do before tomorrow evening.' The visitor writes it.",
+    "Ask: 'How sure are you that you will do it?' Take 0-100 %.",
+    "The city writes its own hidden forecast.",
+    "At the next visit ask: 'Did you do it?' yes / no / partly (partly counts as no and is shown as partly)."
+   ],
+   "score": "Two forecasts of one yes/no event, the visitor's own and the city's; Brier for both, Beta-binomial count of kept promises.",
+   "limits": "Self-report. One event proves nothing.",
+   "reliability": {
+    "retest": null,
+    "note": "grows with the number of promises"
+   },
+   "source": "written for this project; no foreign text",
+   "licence": "licence of the project"
+  }
+ ]
+}

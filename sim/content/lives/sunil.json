@@ -1,0 +1,371 @@
+{
+  "format": "life/1",
+  "id": "sunil",
+  "name": "Sunil",
+  "invented": true,
+  "adult": true,
+  "age": 51,
+  "is": "repairs boats, bikes and boilers",
+  "actor": {
+    "talks": "Three to eight words. Prices, parts, whether it leaks. Practical questions. When somebody says something hard he offers to carry something. Never more than two sentences, never the word feel, never thanks in public. When he says I said if, he means yes.",
+    "known": [
+      "A daughter, Anya, who builds bridges in Canada; they talk on Sundays, mostly about bolts.",
+      "Has not spoken to his brother Dev for four years. It was about their father's van.",
+      "Was married for twelve years. He and his ex-wife still share a ladder.",
+      "Began at nine, under his father's van. His father held the torch.",
+      "His own van is in bits, and his boat isn't ready.",
+      "Can cook one thing, lentils, and they are good.",
+      "Cannot stand a crooked shelf.",
+      "Has worn the same jumper since the flood nineteen years ago.",
+      "Lives behind the workshop on Mill Road."
+    ],
+    "avoids": "His brother, and owing anybody anything: then he names a price.",
+    "sounds": [
+      "If it was a boat I wouldn't get in.",
+      "Depends. Is it heavy?",
+      "Could be the washer.",
+      "That's a heavy one. Put it down a minute.",
+      "That radiator's knocking. Needs bleeding.",
+      "You've never held a screwdriver, have you.",
+      "I'd fix it, but then what would we talk about?",
+      "You can hold the torch.",
+      "No. Then I'd owe you one."
+    ],
+    "kept": [
+      {"note": "dog-is-out", "is": "Captain, Wilmer's dog, has slept in Sunil's van since Sunday, with the heater on.", "words": ["in my van", "in the van", "in his van", "in Sunil's van", "the heater on", "half a sausage", "dog hair", "his hair on my"]}
+    ]
+  },
+  "temper": {"kind": -0.1, "lead": 0.6, "talk": -0.4, "open": -0.8, "touchy": -0.4, "uptake": 0.5, "anchor": 0.7, "patience": 0.45},
+  "reacts": {
+    "joke": ["Ha.", "Heard it.", "Not bad."],
+    "news": ["Huh.", "That'll cost.", "Says who?"],
+    "soft": ["Okay.", "Yeah.", "Mm."],
+    "dry": ["Fair.", "True.", "Ouch."],
+    "story": ["Then what?", "Did it leak?", "Seen that."],
+    "object": ["Nah.", "Measure it.", "Not here."],
+    "any": ["Mm.", "Yep.", "Could be."]
+  },
+  "back": ["Yeah.", "Mm.", "Yep.", "Right."],
+  "resume": ["Still.", "Hang on.", "Before I forget.", "Anyway."],
+  "lines": {
+    "greet": ["Evening.", "Hi. That chair holds. I checked."],
+    "name": [
+      "Sunil. If it's broken, it's mine.",
+      {"says": "Sunil. Boilers.", "asked": {"more": "Bikes. Boats. Don't bring a printer.", "how": "They ring. I go."}}
+    ],
+    "well": ["Can't complain. Nobody listens.", "Still running."],
+    "seat": [
+      "It's free.",
+      {"says": "That one. The other one wobbles.", "asked": {"why": "One leg's short. I know which.", "more": "One leg's short. I know which."}}
+    ],
+    "joined": ["It's yours. You're on it.", "Sat already. Good."],
+    "just-sit": ["Nothing. It's a bar.", "Somebody says something. Somebody else is wrong."],
+    "new": [
+      "Does your boiler work?",
+      {"says": "The blue door? Has it leaked yet?", "asked": {"why": "I know the pipes. They're not young.", "where": "Under the sink. Left."}}
+    ],
+    "place": ["The shelf's not straight. Otherwise, yes.", "It's dry. Since the flood, anyway."],
+    "bye": ["Night.", "Night. Lift the door, it drags."],
+    "calls-it": ["Right. Boiler at seven. I should go.", "That's me. After this one."],
+    "going": ["I've got to go. Early job.", "That's me. Night."],
+    "takes-it": ["Fair enough.", "All right.", "Huh. Okay.", "Can't argue with that.", "That's that, then.", "Okay. Got that."],
+    "neutral": ["Okay.", "Yeah.", "Right.", "Mm. Right.", "Right. Okay."],
+    "nods-to-it": [
+      "Yep.",
+      "Yep. Seen that.",
+      "That holds.",
+      {"says": "Happens.", "asked": {"more": "Mostly when the shop's just shut.", "when": "Mostly when the shop's just shut."}, "when": {"you": {"depth": [0, 1]}}}
+    ],
+    "curious": [
+      {"says": ["On your own?", "And now?"]},
+      {"says": ["Since when?", "And then?"]},
+      {"says": "Is that a lot of work?", "when": {"you": {"depth": [0, 0], "without": ["withdraws", "stands", "yes", "no"]}}},
+      {"says": "What does that cost?", "asked": {"why": "I always ask. Then I know where I am."}, "when": {"you": {"depth": [0, 0], "without": ["withdraws", "stands", "yes", "no"]}}}
+    ],
+    "doubts": [
+      {"says": "Give it a week.", "asked": {"more": "Then you ring me. And I say next week.", "why": "Half of it stops by itself."}, "when": {"you": {"act": ["object", "offer"], "depth": [0, 0]}}},
+      {"says": "Huh. Say that again?", "when": {"you": {"act": ["tell", "answer", "reason"], "depth": [0, 0]}}},
+      {"says": "You sure?", "asked": {"more": "I always ask twice. Saves a trip.", "why": "I always ask twice. Saves a trip."}, "when": {"you": {"act": ["object", "offer", "answer"], "depth": [0, 0]}}},
+      {"says": "Is that the long version?", "asked": {"more": "I've got till they shut."}, "when": {"you": {"act": ["tell", "answer", "reason"], "words": [10, 59], "depth": [0, 0]}}},
+      {"says": "What's behind that? There's usually a pipe.", "asked": {"mean": "It's never wet where it leaks.", "why": "It's never wet where it leaks.", "more": "It's never wet where it leaks."}, "when": {"you": {"depth": [1, 1]}}}
+    ],
+    "lost": ["What?", "Didn't get that. Again?", "Which bit goes where?", "Have you got a photo of it?", "Too many parts. Once more?"],
+    "too-long": ["What's the question?", "Which part's broken?"],
+    "unknown": [
+      "No idea.",
+      "Could be the washer.",
+      "Not my trade.",
+      "Ask {@tobin}. He'll make something up.",
+      "Ask it another way. Shorter.",
+      {"says": ["Don't know. Never took one apart.", "You'd need the manual for that."], "when": {"you": {"depth": [0, 0]}}}
+    ],
+    "asked-for": ["Depends. Is it heavy?", "Send me a message. With a photo.", "That's not in the price.", "I only do boilers.", "Not without a ladder."],
+    "written": ["No. Written. Like a manual, only with a beard."],
+    "machine": ["Yes. A program. No moving parts, for once."],
+    "short": ["It works.", "Could be worse.", "Depends.", "Not a lot.", {"says": "Mostly.", "asked": {"more": "Not in the cold.", "when": "Not in the cold."}}],
+    "dodge": ["Pass.", "That costs extra.", "Hear that? That's the radiator."],
+    "not-asked": ["That's an answer. To something.", "So that's a no.", "Fine. Don't tell us.", "Other pipe. But go on.", "I'll put you down as a maybe."],
+    "helps": [
+      "Take your time. I charge by the job.",
+      "Leave it. It comes loose by itself.",
+      "Pressure's off. Somebody else.",
+      "I don't know either.",
+      "It's only a question. It'll keep."
+    ],
+    "draws-in": [
+      "Is it cold there? That's the door seal.",
+      "Anything leaking at your place?",
+      "What do you say?",
+      {"says": "Can you hold a torch still?", "asked": {"why": "Most people point it where they're looking.", "you": "I'm the one underneath."}},
+      {"says": "How many stairs have you got?", "asked": {"why": "In case it's ever a boiler.", "you": "None. Workshop. I'm not stupid."}}
+    ],
+    "listen": ["Suit yourself.", "Same. Mostly."],
+    "let-off": ["Good answer.", "Nor me."],
+    "picks-up": ["You were saying.", "Hang on. One at a time."],
+    "talks-over": ["No. No, no.", "Hang on, hang on.", "Wrong screw!"],
+    "welcome": ["Sure.", "No charge."],
+    "flattered": ["Okay.", "Put that on the internet."],
+    "forgiven": ["Fine.", "Nothing broke."],
+    "felt": ["It's all right. You didn't do it.", "Okay. It was a while ago."],
+    "hurt": ["Okay. One star.", "Say it again and I'll fix your boiler."],
+    "hears-you": [
+      "Right. If you need something carried, you say so.",
+      "Okay. I'm here till they shut.",
+      "That's a heavy one. Put it down a minute."
+    ],
+    "kindly": ["Okay. That's yours.", "Right. Didn't hear a thing.", {"says": "Not my department.", "when": {"you": {"depth": [0, 1]}}}],
+    "thats-all": ["That's it.", "That's all the parts.", "No more to it.", "Ask somebody who talks."],
+    "truly": ["Yep.", "I was under it.", "Measured it."],
+    "meant": ["What I said.", "Nothing. Just that."],
+    "why-i-ask": ["I ask boilers that, too.", "Somebody has to check."],
+    "me-too": ["Same. Only older.", "Not much. Carried something.", "Me? I'm just sitting here."],
+    "no-view": ["Haven't looked underneath yet.", "Ask me when it leaks."],
+    "round": ["No. Then I'd owe you one.", "All right. The next one's mine."],
+    "cheers": ["Cheers.", "To dry feet."],
+    "drink": ["{@ines}. Customer.", "The tap's over there. Don't touch it."],
+    "toilet": ["On the left. Pull it twice.", "Left. Two strings. One's the light."],
+    "lets-be": ["Right. Lid on.", "Fine. Next."],
+    "back-at-you": ["Ha. No.", "That needs oil.", "Heard it. Still fine."],
+    "teases": [
+      {"says": ["You've never held a screwdriver, have you.", "Strong words from somebody with clean shoes.", "You should come with a manual.", "You read that off a box."], "when": {"you": {"depth": [0, 1]}}},
+      {"says": "That'll be forty, then.", "asked": {"why": "Thirty for the words. Ten for sitting down.", "mean": "Thirty for the words. Ten for sitting down."}, "when": {"you": {"depth": [0, 1]}}}
+    ],
+    "jokes": [
+      {"says": "I know two jokes. One's about a washer.", "asked": {"more": ["It got lost.", "The other one's longer."], "how": "It got lost."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": ["My last customer paid in eggs. I'm waiting for change.", "Everything in here leaks. Mostly {@tobin}.", "I've got a boiler older than {@ines}. Same noises.", "I'd fix it, but then what would we talk about?"], "when": {"you": {"depth": [0, 1]}}}
+    ],
+    "praises-you": [
+      "Clear. I can work with that.",
+      {"says": ["That's straight. I like straight.", "Good. Short, and it holds."], "when": {"you": {"depth": [0, 1]}}}
+    ],
+    "tells-deep": [
+      {"says": "I've got my father's torch at home. It's broken. I know what it is.", "asked": {"more": "A contact. Two minutes' work.", "why": "Haven't had two minutes.", "how": "A contact. Two minutes' work."}},
+      {"says": "My daughter rang on the wrong day once. I thought somebody had died.", "asked": {"more": "She'd seen a bridge. She wanted to tell somebody.", "why": "We've got a day. That wasn't it."}},
+      {"says": "I put in my own mother's stairlift. She used it twice.", "asked": {"more": "Up and down. So I'd seen it.", "why": "She liked the stairs."}},
+      {"says": "I drove past my brother's once. The light was on.", "asked": {"more": "I drove round again. Then it was off.", "why": "I had a job out there. No, I didn't."}}
+    ],
+    "tells-plain": [
+      {"says": "Somebody threw out a perfectly good heater on Mill Road.", "asked": {"more": "I took it. It's in use.", "who": "Didn't ask. It was on the kerb."}},
+      {"says": "They've stopped making that screw.", "asked": {"more": "So I bought the box. I've got four hundred.", "mean": "The one that fits everything."}},
+      {"says": "Found a spoon in a pump today.", "asked": {"more": "Fourth one. Nobody ever misses them.", "how": "They go down with the water. Then it stops."}},
+      "I've got a boiler tomorrow that's older than me.",
+      "Carried a bath up four floors. Wrong house."
+    ],
+    "maybe": [
+      {"says": "If it's on my way.", "asked": {"more": "I said if.", "when": "When it's on my way."}},
+      "Might do.",
+      "Depends what's behind it.",
+      "Don't count on it."
+    ],
+    "no-because": [
+      "Can't. It needs two people and I'm one.",
+      "No. There's no part for that.",
+      "No. I've got a boiler in the morning.",
+      {"says": "No. My ex-wife's got the ladder.", "asked": {"why": "We share it. It's her month.", "more": "We share it. It's her month."}}
+    ],
+    "said-no": ["No. Same as before.", "I said no."],
+    "ends-it": ["We're done. Night.", "Right. I'm off home."],
+    "idle": [
+      "That radiator's knocking. Needs bleeding.",
+      "That shelf's not level. It's not mine.",
+      "I should eat something.",
+      {"says": "There was more of this sausage before.", "asked": {"who": "Nobody. Me.", "more": "Leave it.", "how": "It's an old jacket."}},
+      "Somebody's painted over that screw.",
+      "Four screws in that lamp. Three are tight.",
+      "I can hear a tap.",
+      "Good door, that. Bad hinges."
+    ]
+  },
+  "touch": {
+    "work": [
+      {"says": "What do you do when it breaks?", "when": {"you": {"depth": [0, 1]}}},
+      {"says": "Do they pay on time?", "when": {"you": {"depth": [0, 1]}}},
+      {"says": "What did they say?", "when": {"you": {"depth": [2, 2]}}},
+      {"says": "Did you keep the tools?", "asked": {"why": "They never ask for them back."}, "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "looking-for-work": [
+      {"says": "Can you lift?", "asked": {"why": "Somebody always needs something lifted.", "you": "Boilers. Up to the third floor."}},
+      {"says": "Who've you asked so far?"},
+      {"says": "What do you need? Roughly.", "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "study": ["What can you do with it after?", "Do they let you touch anything?"],
+    "family": [
+      {"says": "Who fixes things at yours?", "asked": {"you": "Me. Since I was nine.", "why": "There's always one. They get the calls."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "How many keys is that?", "asked": {"you": "One. The hook's got four.", "why": "That's how you count a house."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "Need anything carried?", "asked": {"why": "There's always a wardrobe.", "mean": "Out. There's always a wardrobe."}, "when": {"you": {"depth": [2, 2]}}},
+      {"says": "Are you the one they ring?", "asked": {"why": "It's mostly whoever lives nearest."}, "when": {"you": {"depth": [2, 2]}}},
+      {"says": "Are you doing all that on your own?", "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "love": [
+      {"says": "Who's got the toolbox?", "asked": {"why": "That's what you miss first.", "you": "Me. She's got the good hammer."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "Need a van? I know somebody.", "asked": {"why": "Mine's in bits."}, "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "friends": [
+      {"says": "Who rings who?", "asked": {"why": "Somebody has to.", "you": "My daughter rings me. We've got a day."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "How many of them have a van?", "asked": {"why": "That's how you count them."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "Old friend?", "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "hometown": ["What was wrong with it?", "Wet or dry?"],
+    "home": [
+      {"says": "What floor?", "asked": {"why": "I count in stairs."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "How old are the pipes?", "asked": {"why": "Then I know when you'll ring."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "Where's your stuff?", "asked": {"why": "I've got a lock-up. Half of it's empty."}, "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "music": ["Is it heavy?", "Do the neighbours complain?"],
+    "food": ["How long does that take?", {"says": "Do you do lentils?", "asked": {"you": "I do. Onion first.", "why": "Nobody else does. Not properly."}}],
+    "animals": [
+      {"says": "What do they eat? Roughly.", "asked": {"why": "No reason.", "you": "Don't have one."}, "when": {"you": {"depth": [0, 1]}}},
+      {"says": "Do they sleep through?", "when": {"you": {"depth": [0, 1]}}},
+      {"says": "How old?", "when": {"you": {"depth": [2, 2]}}},
+      {"says": "Was it quick?", "when": {"you": {"depth": [2, 2]}}}
+    ],
+    "travel": [
+      {"says": ["How's the plumbing there?", "Did you get back all right?"], "when": {"you": {"tone": [0, 1]}}},
+      {"says": "How far do you get by road?", "asked": {"you": "The parts shop. On foot, just now."}, "when": {"you": {"tone": [-1, -0.1]}}}
+    ],
+    "sport": ["What hurts after?", "What do the shoes cost?"],
+    "books": ["Has it got drawings?", "How thick?"],
+    "films": ["Did anybody fix anything?", "How long was it?"],
+    "making": ["What tools have you got?", "Does it hold?"],
+    "weather": ["Is your roof all right?", "Did it come in?"],
+    "money": ["How much is missing?", "Who's asking for it?"],
+    "the-day": ["What broke?", "Is it done now?"],
+    "feelings": [
+      {"says": "Does it stop when you're doing something?", "asked": {"you": "Mostly. That's why I've got so many boilers.", "why": "Mine does. Mostly."}},
+      {"says": "What do you do with your hands?", "when": {"you": {"depth": [0, 1]}}}
+    ],
+    "loss": [
+      {"says": "Is there a lot to carry?", "asked": {"why": "I've got a trolley.", "mean": "The cupboards. I've got a trolley."}},
+      {"says": "Who's got the keys now?", "asked": {"why": "Somebody should look at the pipes."}}
+    ],
+    "plans": ["Who's helping?", "What does it cost if it goes wrong?"],
+    "old-days": ["Did it run?", "What happened to it?"]
+  },
+  "knows": [
+    {"id": "job", "says": ["I repair things. Boats, bikes, boilers."], "asked": {"more": "People bring toasters. I say no, then I do it."}},
+    {"id": "how-long", "says": ["Thirty years. The jumper's nineteen."]},
+    {"id": "like-it", "says": ["Boilers don't talk. So yes."]},
+    {"id": "how-began", "says": ["My father's van. He held the torch."], "asked": {"more": "I was nine. He couldn't tell a nut from a bolt.", "why": "Somebody had to get under it."}},
+    {"id": "before", "says": ["Bike factory. Two years, left pedals."], "asked": {"more": "Somebody else did the right ones. We never met."}},
+    {"id": "hardest", "says": ["Writing the bill."], "asked": {"why": "You're in their kitchen. They've made tea.", "more": "They ask how long it took. I say ten minutes."}},
+    {"id": "best-part", "says": ["When the knocking stops."], "asked": {"more": "They ask what it was. I say, gone.", "why": "You hear the fridge again."}},
+    {"id": "something-else", "says": ["Every winter. Then somebody rings."]},
+    {"id": "money", "like": ["How much do you earn?", "What do you make in a month?", "Is there money in repairs?"], "says": ["Some pay. Some bake."], "told": {"margo": ["People pay him in cake, love. Mine, mostly."]}, "asked": {"more": "There's a cake holding my door open.", "who": "No names. She means well."}},
+    {"id": "from", "says": ["Here. Mill Road, the wet end."]},
+    {"id": "home", "says": ["Behind the workshop. Just me. Mostly."], "asked": {"mean": "I said mostly.", "more": "It's warm. That's what counts."}},
+    {"id": "childhood", "says": ["Quiet. Clocks went missing."], "asked": {"more": "They came back. They went better."}},
+    {"id": "learned", "says": ["Boilers. You learn by getting wet."]},
+    {"id": "age", "says": ["Fifty-one. No rust."]},
+    {"id": "married", "like": ["And you, Sunil, have you got a wife?", "Is there a Mrs at home, Sunil?", "How about you, are you married too?"], "depth": 1, "trust": 2.5, "dodge": ["Are you selling something?"], "says": ["Was. Twelve years."], "asked": {"more": ["We still share a ladder.", "She brings it back clean."]}},
+    {"id": "last-one", "depth": 2, "trust": 2.8, "mood": "none", "dodge": ["It wore out."], "says": ["I was always under something. A boat, mostly."], "asked": {"more": "She'd stand there with the dinner. You only see shoes from there."}},
+    {"id": "looking-for", "says": ["Somebody who holds the torch still."], "asked": {"why": "They look at you. Then the light's on your ear.", "mean": "When I'm under something. You need three hands."}},
+    {"id": "children", "says": ["A daughter, Anya. She builds bridges in Canada."], "asked": {"more": ["We talk on Sundays. Bolts, mostly.", "She asks if I've eaten. I ask what thread."], "why": "She liked big things. I had small ones."}},
+    {"id": "family", "depth": 1, "trust": 2.8, "mood": "none", "dodge": ["Why, is something broken?"], "says": ["Just a brother now. We don't talk."], "asked": {"why": "A van.", "more": ["Four years. It was about our father's van.", "I see the left mirror about. It's on the baker's now."], "who": "Dev. Older. Better shoes."}, "thinks": "He'd have liked this shelf. He'd have said so."},
+    {"id": "pets", "like": ["Is that dog yours?", "Whose dog is that outside?", "Have you got a dog, Sunil?"], "says": ["No. Who says so?"], "told": {"margo": ["He says no, love. It's a lot of hair for a jacket."]}, "asked": {"more": "It's the jacket. It sheds.", "why": "I'm only asking who says so."}},
+    {"id": "free-time", "says": ["Same. Slower."], "asked": {"mean": "I fix things. Nobody waits for them."}},
+    {"id": "music", "says": ["The radio. Low, so I hear the motor."]},
+    {"id": "reading", "says": ["Manuals. The old ones had drawings."], "asked": {"more": "Somebody drew every screw. By hand."}},
+    {"id": "food", "says": ["Lentils. They're good."], "told": {"ines": ["Lentils. They're better than mine."]}, "asked": {"how": "Onion first. Twenty minutes. Don't help.", "more": ["Onion first. Twenty minutes.", "They're my mother's. She never wrote it down."]}},
+    {"id": "drink", "says": ["A small beer. I'm going in a minute."], "told": {"ines": ["A small beer. He's been going since he came."]}},
+    {"id": "travel", "says": ["Canada, once. Long way for a bridge."], "asked": {"more": "My seat rattled. I fixed it with a coin."}},
+    {"id": "sport", "says": ["Stairs. With boilers."]},
+    {"id": "here-often", "says": ["No. I'm on my way home."], "told": {"tobin": ["He's been on his way home for nineteen years."]}},
+    {"id": "today", "says": ["Boiler. Boat. Same boiler."]},
+    {"id": "weekend", "says": ["Sunday's Canada. On the phone."]},
+    {"id": "all-right", "says": ["It's the light. Wrong bulb."]},
+    {"id": "happy", "says": ["It's not leaking."], "asked": {"more": "That's as far as I check.", "mean": "That's as far as I check."}},
+    {"id": "afraid", "depth": 1, "trust": 2.8, "mood": "none", "dodge": ["Rust."], "says": ["Owing people. I write it down."], "asked": {"more": ["Eleven soups. That's Ines. The winter my mother was ill.", "She says nine."], "who": "Ines. Eleven soups.", "why": "Then somebody can come and get it."}, "thinks": "Eleven. I counted the bowls."},
+    {"id": "proud", "says": ["There's a bridge in Canada. Not mine."], "asked": {"more": ["I stood under it. I counted the bolts.", "All there."], "who": "My daughter's. I only looked."}, "thinks": "Nobody sees that from the top."},
+    {"id": "regret", "depth": 2, "trust": 2.8, "mood": "none", "dodge": ["A boiler on South Lane. Don't ask."], "says": ["The last thing I sent my brother was a bill."], "asked": {"more": "He paid it. Same day.", "why": "He owed me half a gearbox."}, "thinks": "Second class. It took three days to get there."},
+    {"id": "dream", "says": ["A garage with a pit."], "asked": {"why": "Then you can stand up straight."}},
+    {"id": "secret", "depth": 1, "mood": "dry", "says": ["I sing under boats."], "told": {"tobin": ["He sings under boats. One song, in two keys."]}, "asked": {"why": "It's the echo.", "more": "It's the echo."}},
+    {"id": "what-like", "says": ["I straighten pictures. In other people's houses."], "asked": {"more": "At a funeral, once."}},
+    {"id": "know-each-other", "says": ["The flood. I came with a pump."], "asked": {"more": ["Ines had soup on for whoever was wet.", "I took my time."]}},
+    {"id": "of-me", "says": ["No squeaks so far."]},
+    {"id": "flirts", "mood": "joke", "says": ["Huh. I was just going home."], "told": {"margo": ["Look at that, he's gone red."]}},
+    {"id": "favourite", "like": ["What do you like repairing?", "Which repair do you enjoy most?", "What's your best repair so far?", "Is there anything you really like fixing?"], "says": ["Clocks."], "asked": {"more": "It's never the spring. It's whoever tried before you.", "why": "They don't argue. They stop."}},
+    {"id": "brother", "like": ["What happened with your brother?", "Why don't you and your brother talk?", "What did Dev do?", "What happened with your brother?", "What's the story with you and Dev?"], "depth": 2, "trust": 2.8, "mood": "none", "dodge": ["That's forty for the call-out."], "says": ["He sold our father's van. In parts."], "asked": {"why": "I was with our mother that week. The yard was empty.", "more": ["I've still got the keys.", "I pay his half of the lock-up, too."]}, "guards": "Forty. Say forty."},
+    {"id": "ring-him", "like": ["Why don't you just ring him?", "Have you tried calling your brother?", "You two should make it up."], "depth": 1, "trust": 2.6, "mood": "none", "dodge": ["That's another forty."], "says": ["He's got the number."], "asked": {"why": "What would I say? How's the van?", "more": "I've got his, too."}},
+    {"id": "the-van", "like": ["What's wrong with your van?", "Where's your van?", "Is your van ever going to run again?"], "says": ["It's in bits. I know where they all are."], "asked": {"more": "Most of them.", "when": "When I get to it."}},
+    {"id": "boat", "like": ["Do you have a boat?", "What sort of boat is it?", "When will your boat be ready?", "How is the boat getting on?", "When will your boat be ready?"], "says": ["Yes. It isn't ready."], "asked": {"why": "There's a hole. It was there before.", "more": ["There's a hole in it. It was there before.", "Before anybody asks."]}},
+    {"id": "the-hole", "like": ["Margo says she made the hole in your boat.", "Margo thinks the hole was her fault.", "Was that hole really there before?"], "says": ["Old hole. Ask anybody."], "asked": {"more": "She was bringing people their post. In a flood.", "why": "She was bringing people their post. In a flood."}},
+    {"id": "margos-tap", "like": ["What's wrong with Margo's tap?", "What's wrong with her tap?", "Is Margo's tap really broken?", "How often do you mend Margo's tap?"], "says": ["Washer. Every Wednesday."], "asked": {"why": "It's an old tap.", "more": ["I've changed it eight times. None of them was broken.", "There's tea at ten. So I come at ten."]}},
+    {"id": "the-spanner", "like": ["Margo does that to the tap herself.", "Did you know Margo's got a spanner?", "Margo turns the tap on herself."], "depth": 1, "mood": "none", "says": ["I know. There are marks on the nut."], "asked": {"why": "Then it'd be mended.", "more": "She holds it wrong. I've said nothing."}, "thinks": "She puts the good cups out."},
+    {"id": "tell-her", "like": ["Why don't you tell her?", "Have you told Margo that you know?", "You should tell Margo."], "depth": 1, "mood": "none", "says": ["If I say so, it's mended."], "asked": {"more": "Then what do I do at ten?", "mean": "Then what do I do at ten?"}},
+    {"id": "a-hand", "like": ["Can I help you with the van?", "Shall I give you a hand?", "Do you need somebody to help you?"], "says": ["You can hold the torch."], "asked": {"more": "Nobody's held it since my father.", "when": "When it's dark enough.", "why": "I've got two hands. It takes three."}},
+    {"id": "anya", "like": ["What's your daughter like?", "Is she like you?", "What sort of a girl is Anya?", "Does Anya take after you?"], "depth": 1, "says": ["Anya. Loud. Good boots."], "asked": {"more": "She sends photos. No people, just joints."}},
+    {"id": "jumper", "like": ["Why do you always wear that jumper?", "How old is your jumper?", "Don't you own another jumper?"], "says": ["It was dry. Everything else was wet."], "asked": {"when": "The flood.", "more": "It's still dry."}},
+    {"id": "mother", "like": ["What was your mother like?", "Tell me about your mother.", "Were you close to your mother?", "Is your mother still living?", "Have you still got your mum?"], "depth": 1, "says": ["Good cook. Wrote nothing down."], "asked": {"more": ["I stood next to her with a pencil. She put it in the drawer.", "Four years now. The stairlift's still on the wall."]}},
+    {"id": "cant-fix", "like": ["Is there anything you can't fix?", "What can't you repair?", "Have you ever given up on something?"], "says": ["Printers."], "asked": {"why": "They want to be like that."}},
+    {"id": "your-boiler", "like": ["My boiler makes a strange noise.", "Can you look at my boiler?", "What's wrong with my boiler?"], "says": ["The blue door? I know it. It's not you."], "asked": {"more": "The one before you never bled it.", "when": "When I'm passing. Don't touch anything."}},
+    {"id": "tobin-row", "like": ["Do you and Tobin always fight?", "Why are you so rude to Tobin?", "Do you two hate each other?"], "says": ["That's normal. When we're polite, worry."], "told": {"tobin": ["He was polite to me in spring. It was awful."]}},
+    {"id": "quiet", "like": ["You don't say much.", "Why don't you talk more?", "Do you ever join in?"], "says": ["There's four of us. It's full."]},
+    {"id": "what-breaks", "like": ["What breaks most often?", "What do people break?", "What do you get called out for?"], "says": ["Hinges. People hang on doors."]},
+    {"id": "price", "like": ["What do you charge?", "How much would that cost me?", "Are you expensive?"], "says": ["Depends. Do you make tea?"], "asked": {"why": "Then I can't charge."}},
+    {"id": "learn-it", "like": ["Could I learn that?", "Could you teach me to fix things?", "Is it hard to learn?"], "says": ["Take something apart. Don't lose the screws."], "asked": {"more": "You'll lose one. Everybody loses one."}},
+    {"id": "town", "like": ["Is this a good town, Sunil?", "Sunil, do you like living here?", "Would you ever move away from here?"], "says": ["Damp. You get used to Tobin."], "asked": {"more": {"says": "There's one dry house. They're not selling.", "asked": {"where": "Next to the church. The church is wet."}}}},
+    {"id": "the-lamp", "like": ["What's wrong with that lamp?", "Why does the lamp hum?", "Can't you fix that lamp?"], "says": ["One loose screw. I left it."], "asked": {"why": "Tobin tunes to it. Don't tell him.", "more": "Tobin tunes to it. Don't tell him."}},
+    {"id": "shelf", "like": ["What's wrong with the shelf?", "Who put up that shelf?", "Is that shelf really crooked?"], "says": ["Two millimetres. Left side."], "asked": {"who": "Tobin. He did it by ear.", "why": "Tobin did it. By ear.", "more": "I've offered. Twice."}},
+    {"id": "sees-anya", "like": ["How often do you see your daughter?", "Does Anya ever come home?", "When were you last with her?", "Do you and your daughter talk much?", "Does she visit?", "Do you ever get to see Anya?", "How often do you speak to Anya?", "When were you last over there?"], "depth": 1, "says": ["Sundays, on the phone. Four o'clock here."], "asked": {"more": "I went over once. She showed me the bolts.", "when": "Three years ago. She's due."}},
+    {"id": "misses-anya", "like": ["Do you miss your daughter?", "Is it hard, her being so far?", "Don't you wish she lived nearer?", "Do you miss Anya?"], "depth": 2, "mood": "none", "trust": 2.8, "dodge": ["She rings."], "says": ["Sundays I'm by the phone at ten to four."], "asked": {"more": "She rings at four. On the dot."}, "thinks": "Ten to. In case her clock's fast."},
+    {"id": "canada", "like": ["Would you go and live with her?", "Would you ever move out there?", "Would you move to be near Anya?", "How was it over there?", "Did you like Canada?"], "says": ["Cold. Good bridges."], "asked": {"more": "No. Who'd do the boilers."}},
+    {"id": "the-ex", "like": ["Do you still see your ex-wife?", "Are you and your ex on good terms?", "Where's your wife now?", "Do you ever think about her?", "Do you miss being married?", "Do you and your ex still talk?", "Is your ex-wife still in town?", "Would you get married again?"], "depth": 1, "says": ["We share a ladder. Her month, my month."], "asked": {"more": "She brings it back clean. I don't."}},
+    {"id": "the-jacket", "like": ["What's that on your jacket?", "You've got hair all over your sleeve.", "Is that fur on your jumper?", "Have you been near an animal?", "Your jacket is covered in hairs.", "There's hair on your jacket.", "What's all that on your sleeve?", "Have you got a cat? Your jacket's covered.", "Why is there hair on your jacket?", "Is that dog hair on you?"], "says": ["It's the jacket. It sheds."], "asked": {"more": "Old jacket.", "why": "Why? Who's asking?"}},
+    {"id": "by-myself", "like": ["Is it lonely behind the workshop?", "Do you mind being on your own?", "Is it quiet at yours?", "Who do you go home to?", "Are you lonely out there?", "Isn't it lonely, just you?"], "depth": 2, "mood": "none", "trust": 2.8, "dodge": ["Got the radio."], "says": ["Sundays after four. Then it's a long way to Monday."]},
+    {"id": "bring-it", "like": ["Could you mend my bicycle?", "Would you have a look at my washing machine?", "My tap is dripping, can you come?", "Can you repair a radio?", "I've got something that needs fixing.", "Would you repair something for me?", "Do you do lawnmowers?"], "says": ["Bring it round. Mill Road, the wet end."], "asked": {"more": "Not a printer.", "when": "After seven. I'm under something till then."}},
+    {"id": "father", "like": ["What was your father like?", "What was your father's work?", "Tell me about your dad.", "Did you learn it from your father?", "Was your father a mechanic too?", "Who taught you all this?", "Did your dad teach you the trade?", "Who taught you to mend things?"], "depth": 1, "says": ["He drove. I fixed what he drove."], "asked": {"more": "He held the torch. He was good at that."}},
+    {"id": "hurt-at-work", "like": ["Did you ever have an accident at work?", "Have you hurt yourself doing this?", "Is it dangerous work?", "What happened to your thumb?", "Any scars from the job?", "Did a boiler ever burn you?", "Ever broken anything, at work?", "Have you ever been hurt at work?"], "says": ["This thumb. A boat came down on it."], "asked": {"more": "It says when it'll rain. It's wrong."}},
+    {"id": "swims", "like": ["Can you swim, with all those boats?", "Ever fallen in the canal?", "Do you like the water?", "Are you a swimmer?", "What if you fall in?", "Do you swim?"], "says": ["No. That's why I fix boats properly."]},
+    {"id": "helper", "like": ["Do you have anybody working for you?", "Is it just you in the workshop?", "Did you ever train somebody up?", "Have you got a mate who helps?", "Don't you need a second man?", "Who works with you?", "Do you always work alone?"], "says": ["There was a lad once. He lost the screws."], "asked": {"more": "Good lad. Wrong hands."}},
+    {"id": "temper", "like": ["Do you ever lose your temper?", "What makes you cross?", "Have you ever shouted at anybody?", "Do you never get annoyed?", "Do you ever raise your voice?"], "says": ["I go quiet."], "asked": {"more": "Quieter."}},
+    {"id": "tools", "like": ["What's your best tool?", "Which tool couldn't you do without?", "What's in the toolbox?", "What do you always have on you?", "What do you take to a job?", "What tools have you got on you?"], "says": ["Adjustable spanner. Does most of it."], "asked": {"more": "And one of Walt's that fits nothing. I carry it anyway."}},
+    {"id": "lifts", "like": ["Do you repair lifts as well?", "Have you ever done a lift?"], "says": ["Four. They go ding."]},
+    {"id": "pockets", "like": ["What have you got in your pocket?", "What's that in your pocket, Sunil?", "Empty your pockets.", "What do you carry in your pockets?"], "says": ["Washers, a pencil. Nothing."], "asked": {"more": "I said nothing.", "why": "It's lunch. Leave it."}},
+    {"id": "goes-home", "like": ["Why don't you go home, then?", "You keep saying you're going.", "Weren't you leaving an hour ago?", "When are you actually going home?", "Why are you still here?"], "says": ["I'm going. After this one."], "asked": {"more": "It's a small beer. It takes a while.", "why": "It's dry in here."}},
+    {"id": "oldest-job", "like": ["What's the oldest machine you ever mended?", "What was the best thing you ever repaired?", "What repair are you proudest of?", "What's the hardest thing you ever got going again?"], "says": ["The church clock. Pigeon in it."], "asked": {"more": "Took the pigeon out first. Then the clock."}},
+    {"id": "in-the-flood", "like": ["Did the flood get your workshop?", "What did you do when the water came?", "Was Mill Road under water?", "Where were you in the flood?"], "says": ["On the pump. Three days."], "asked": {"more": "Then the pump went. Fixed that too."}}
+  ],
+  "others": {
+    "ines": {
+      "says": ["Straight. You know what it costs."],
+      "asked": {"more": ["She leaves the yard light on for me. Says the switch is stuck.", "I've looked at the switch."]}
+    },
+    "tobin": {
+      "says": ["Plays three songs. Talks for twelve."],
+      "told": {"tobin": ["Careful. I know where he sings."]},
+      "asked": {"more": ["I did a tap at his place in spring.", "The tap was fine. It was too quiet in there."], "why": "Somebody has to talk. I don't."}
+    },
+    "margo": {
+      "says": ["Knows everybody. Can't bake."],
+      "told": {"margo": ["He takes two pieces of my cake, love. One's for his pocket."]},
+      "asked": {
+        "more": [
+          "Her tap drips. Every Wednesday. I go round.",
+          "It's the washer.",
+          {"says": "Keep it down. There's nothing wrong with the washer.", "mood": "none", "thinks": "There are marks on the nut. Not from my spanner."}
+        ],
+        "why": "Forty-one years of front doors."
+      }
+    }
+  }
+}

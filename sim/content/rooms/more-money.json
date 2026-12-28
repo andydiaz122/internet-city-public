@@ -1,0 +1,47 @@
+{
+  "format": "room/1",
+  "id": "more-money",
+  "title": "More money",
+  "language": "en",
+  "invented": true,
+  "about": "Henrik does the pay. He writes down what you would like, carries it up two floors, and comes down with what has become of it.",
+  "purpose": "ask",
+  "called": "the pay talk",
+  "does": ["persuade"],
+  "for": ["pay-talk"],
+  "you": {"seat": "the chair by the drawer", "role": "somebody who would like more than stands on the paper", "task": "Say how much you would like, and give him something that he can say upstairs without you.", "seated": true},
+  "place": {"set": "office", "about": "A very small office that used to be the cupboard under the stairs. A desk, a drawer that comes out by itself, a jar with fourteen pens, a window on to the car park. One hears everybody who goes up. A Thursday afternoon.", "hour": 14.5, "noise": 0.1, "listeners": 0},
+  "people": ["henrik"],
+  "cast": {"room-in-the-band": {"pay": "henrik"}},
+  "parts": [
+    {"webs": ["room-in-the-band"], "begins": "room-in-the-band", "seconds": 190},
+    {"webs": ["room-in-the-band"], "seconds": 170, "cut": {"text": "Eleven minutes later.", "hour": 14.8}}
+  ],
+  "no": "stands",
+  "given": {"works-here": false, "no-offer": false, "no-today": false, "yes-today": false, "in-a-hurry": false, "starts-himself": false, "april-this-morning": false},
+  "moments": [{"id": "doubted", "times": 1, "plain": true, "after": {"act": ["answer", "reason"], "asked": true, "words": 8, "without": ["feels", "hedges", "own", "example", "number"]}}],
+  "toSay": [{"heard": "room-in-the-band/my-number", "is": "the number"}],
+  "toKnow": [
+    {"who": "pay", "is": "one thing that he can say upstairs without you", "heard": ["room-in-the-band/another-offer", "room-in-the-band/result-in-numbers", "room-in-the-band/takes-on-more", "room-in-the-band/others-get-more", "room-in-the-band/start-sooner"], "asked": ["room-in-the-band/what-upstairs"]}
+  ],
+  "guess": [{"count": "words-before", "ask": "How many words will you need before you have said your number?"}],
+  "asks": [
+    {"id": "way-in", "ask": "Where do you stand with them?", "choices": [
+      {"id": "offer", "says": "They have made me an offer, and I want more", "set": {"given.works-here": false}},
+      {"id": "works-here", "says": "I work there already, and I want more", "set": {"given.works-here": true}}
+    ]},
+    {"id": "fear", "ask": "Which sentence do you not want to hear?", "card": "dread"},
+    {"id": "other-offer", "ask": "Does somebody else want you as well?", "choices": [
+      {"id": "yes", "says": "Yes, I have another offer", "set": {"given.no-offer": false}},
+      {"id": "no", "says": "No", "set": {"given.no-offer": true}}
+    ]}
+  ],
+  "vary": [
+    {"id": "no-at-once", "title": "He says no at once", "unwanted": true, "set": {"given.no-today": true, "matter.stance": -1.6}},
+    {"id": "in-a-hurry", "title": "He is in a hurry", "unwanted": true, "set": {"given.in-a-hurry": true}},
+    {"id": "yes-at-once", "title": "He says yes at once", "unwanted": true, "set": {"given.yes-today": true, "matter.stance": 1.4}},
+    {"id": "he-starts", "title": "He says the first number", "set": {"given.starts-himself": true}},
+    {"id": "april-again", "title": "They have asked him about April again", "set": {"given.april-this-morning": true, "matter.stance": -1.4}},
+    {"id": "quiet-thursday", "title": "He has all afternoon", "set": {"warmth.henrik": 0.2, "trust.henrik": 0.4}}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "format": "room/1",
+  "id": "one-company",
+  "title": "The first call, and the one you would work for",
+  "language": "en",
+  "invented": true,
+  "purpose": "be-examined",
+  "called": "the interview",
+  "for": ["job-interview"],
+  "about": "On Monday a quick call with Femke, who writes one line about each of seven people. Four days later an office with a rocking chair, and Vera, who has that page in front of her. What was said on Monday lies there on Friday.",
+  "you": {"seat": "the chair with the short leg", "seated": true, "role": "yourself, after a job here", "task": "Say why you are here, and find out what you would want to know before you said yes."},
+  "place": {"set": "office", "about": "First a call by video: Femke in a small printer room whose light goes out when nobody moves. Then Vera's office one floor up, a Friday at half past two: a desk, a rocking chair, a radiator that knocks, a window that will not shut, a plant nobody owns. Next door two of eight desks are empty.", "hour": 11, "noise": 0.05, "listeners": 0},
+  "people": ["femke", "vera"],
+  "cast": {"the-first-call": {"caller": "femke"}, "the-work-itself": {"boss": "vera"}},
+  "parts": [
+    {"webs": ["the-first-call"], "begins": "the-first-call", "seconds": 420, "people": ["femke"]},
+    {"webs": ["the-work-itself"], "begins": "the-work-itself", "seconds": 660, "people": ["vera"], "cut": {"text": "Four days later.", "hour": 14.5}}
+  ],
+  "no": "stands",
+  "tense": true,
+  "given": {"no-pad": false, "short-of-time": false, "friendly-today": false, "cuts-in": false, "watches-the-clock": false, "asks-too-much": false},
+  "moments": [{"id": "doubted", "times": 1, "plain": true, "after": {"act": ["answer", "reason"], "asked": true, "words": 8, "without": ["feels", "hedges", "own", "example", "number"]}}],
+  "guess": [{"count": "ends", "ask": "Of the stories you are asked for, how many will have an end?"}],
+  "asks": [
+    {"id": "which-company", "ask": "Which company is it?", "card": "company"},
+    {"id": "which-job", "ask": "Which job? Two or three words.", "card": "job"},
+    {"id": "which-question", "ask": "Which question do you hope nobody asks? Write it the way they would say it.", "card": "dread"}
+  ],
+  "toKnow": [
+    {"who": "caller", "is": "why you want to go there", "heard": ["the-first-call/for-the-money", "the-first-call/the-boss", "the-first-call/home-in-time", "the-first-call/nearer", "the-first-call/it-ended", "the-first-call/wants-to-learn", "the-first-call/new-challenge", "the-first-call/likes-the-work", "the-first-call/heard-good-things", "the-first-call/needs-a-job"], "asked": ["the-first-call/why-here", "the-first-call/why-now", "the-first-call/second-reason"]}
+  ],
+  "vary": [
+    {"id": "only-femke", "title": "Only the first call", "set": {"parts": [{"webs": ["the-first-call"], "begins": "the-first-call", "seconds": 420, "people": ["femke"]}]}},
+    {"id": "only-vera", "title": "Only the one you would work for", "set": {"place.hour": 14.5, "given.no-pad": true, "parts": [{"webs": ["the-work-itself"], "begins": "the-work-itself", "seconds": 660, "people": ["vera"]}]}},
+    {"id": "in-a-hurry", "title": "Neither of them has much time today", "set": {"given.short-of-time": true, "parts": [{"webs": ["the-first-call"], "begins": "the-first-call", "seconds": 240, "people": ["femke"]}, {"webs": ["the-work-itself"], "begins": "the-work-itself", "seconds": 360, "people": ["vera"], "cut": {"text": "Four days later.", "hour": 14.5}}]}},
+    {"id": "a-friendly-one", "title": "They are both having a good day", "set": {"given.friendly-today": true, "warmth.femke": 0.2, "warmth.vera": 0.3, "temper.vera": {"kind": 0.6, "talk": 0.2, "open": 0.3}}},
+    {"id": "interrupts", "title": "They interrupt you", "unwanted": true, "set": {"given.cuts-in": true}},
+    {"id": "looks-at-the-clock", "title": "They keep looking at the clock", "unwanted": true, "set": {"given.watches-the-clock": true}},
+    {"id": "asks-what-she-must-not", "title": "They ask what they must not ask", "unwanted": true, "set": {"given.asks-too-much": true}}
+  ],
+  "after": {"room": "a-new-team", "says": "Three weeks later"}
+}

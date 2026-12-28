@@ -1,0 +1,878 @@
+{
+ "version": "2026-12-23.1",
+ "licence": "own text, written for this project; same licence as the project",
+ "time": {
+  "basis": "seconds per question are own estimates, one short follow-up included; measure them",
+  "all_minutes": 24.9,
+  "short_path_minutes": 7.3,
+  "short_path_questions": 8
+ },
+ "why_this_length": [
+  "Park et al. 2026 (https://arxiv.org/abs/2411.10109, version 4): with a random fifth of a two-hour interview (24 of 120 minutes) the accuracy was 67.1 % instead of 69.4 %; demographics alone gave 60.4 %. So a fifth keeps about three quarters of the gain. That was with a frontier model, not with a small one.",
+  "AI-moderated interviews with free follow-up questions made people speak nearly twice as long (8.1 against 4.3 minutes) and predicted no better than fixed questions (https://arxiv.org/abs/2609.29143). So follow-ups are few and follow rules."
+ ],
+ "rules": [
+  "Begin with the short path. Offer the rest later, one part at a time. Each question can be skipped; a skipped question is stored as 'not asked', never as a guess.",
+  "At most ONE follow-up per question, and only if a field of the answer is missing. The wording is fixed in this file. A program can do this without a language model: empty form fields are the missing fields.",
+  "If a language model is there it does two things only. (1) Missing fields: for each field it is told 'copy the words of the answer that state this, or write: missing'. The program counts the field as given only if these words occur in the answer (capitals and punctuation ignored). (2) Notes: at most three facts per answer, each with the visitor's own words as 'quote'. The program throws a fact away if its quote does not occur in the answer.",
+  "Do not let the model choose the kind of a fact ('I am lazy' became a habit). The kind follows from the question.",
+  "The visitor sees each fact before it is stored: keep, change, delete.",
+  "Never ask about health, religion, politics, sexuality or origin. If the visitor speaks of it, no fact is made from it.",
+  "Other people: role, never a name. Money: never an amount.",
+  "Where 'forecast_first' is set, the city writes its forecast and locks it (time and hash) before the question is shown. These answers count in the hold-out test.",
+  "The recording of the voice is not kept. The text of the answers lies in the vault and can be deleted answer by answer; the facts made from it go with it."
+ ],
+ "fact": {
+  "kind": "event | habit | skill | role | limit | goal | estimate",
+  "what": "short text",
+  "when": "date or month or 'unknown'",
+  "how_often": "number per week or null",
+  "quote": "exact words of the visitor",
+  "source": "interview/<question id>/<date>",
+  "confirmed": "true only after the visitor kept it"
+ },
+ "parts": [
+  {
+   "n": 1,
+   "name": "Yesterday and last week",
+   "questions": 5,
+   "minutes": 4.4
+  },
+  {
+   "n": 2,
+   "name": "Things you started",
+   "questions": 5,
+   "minutes": 4.8
+  },
+  {
+   "n": 3,
+   "name": "Learning and skills",
+   "questions": 4,
+   "minutes": 3.2
+  },
+  {
+   "n": 4,
+   "name": "People",
+   "questions": 4,
+   "minutes": 2.8
+  },
+  {
+   "n": 5,
+   "name": "Choices",
+   "questions": 4,
+   "minutes": 3.4
+  },
+  {
+   "n": 6,
+   "name": "When it went wrong",
+   "questions": 4,
+   "minutes": 3.3
+  },
+  {
+   "n": 7,
+   "name": "What you want",
+   "questions": 4,
+   "minutes": 3.1
+  }
+ ],
+ "questions": [
+  {
+   "id": "1.1",
+   "part": 1,
+   "text": "Take me through yesterday, from getting up to going to sleep. What did you do, in order?",
+   "seconds": 90,
+   "short_path": true,
+   "purpose": "One real day instead of a 'typical' one. Shows where time really goes.",
+   "good_answer": [
+    "at least five things in order",
+    "rough times for the longest two",
+    "where free time was"
+   ],
+   "fields": [
+    "got_up",
+    "went_to_sleep",
+    "blocks[what,from,to]"
+   ],
+   "follow_up": [
+    {
+     "if": "no time is named",
+     "ask": "About when did the two longest things begin and end?"
+    },
+    {
+     "if": "the evening is missing",
+     "ask": "What came after dinner?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "day plan",
+    "free hours"
+   ]
+  },
+  {
+   "id": "1.2",
+   "part": 1,
+   "text": "On how many of the last seven days did you: exercise, cook, clean at home, buy things, meet somebody for fun, watch television, read for pleasure, work?",
+   "seconds": 45,
+   "short_path": true,
+   "purpose": "Counts of habits. Past behaviour in a stable setting is the best cheap predictor of next week.",
+   "good_answer": [
+    "a number from 0 to 7 for each, or 'do not know'"
+   ],
+   "fields": [
+    "days_of_7[activity]"
+   ],
+   "follow_up": [
+    {
+     "if": "a line is empty",
+     "ask": "Leave it empty, or say about how many?"
+    }
+   ],
+   "forecast_first": "The city writes its guess for each line before asking. First guess of a stranger: share of people per weekday / weekend day, US 2024 (https://fraser.stlouisfed.org/files/docs/releases/atus/atus_20250626.pdf, table 2): cook 63.8 / 61.5, clean 35.5 / 40.6, buy things 33.4 / 41.8, meet people 27.1 / 36.7, television 71.0 / 76.9, sport 22.5 / 19.1. These count main activities in a diary; a direct question gets more yes. Reading (no share opened) and work (follows from having a job) are asked but not counted. Later, for a 'yesterday' question, the city's own forecast is (7 x share for that kind of day + the visitor's days of the last seven) / 14.",
+   "feeds": [
+    "'yesterday' questions",
+    "habit counts"
+   ]
+  },
+  {
+   "id": "1.3",
+   "part": 1,
+   "text": "Was yesterday a usual day for this time of year? What was different?",
+   "seconds": 40,
+   "short_path": false,
+   "purpose": "Keeps one odd day from becoming the picture.",
+   "good_answer": [
+    "yes or no",
+    "the one thing that was different"
+   ],
+   "fields": [
+    "usual",
+    "difference"
+   ],
+   "follow_up": [
+    {
+     "if": "only 'no'",
+     "ask": "What would have happened on a usual day at that hour?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "day plan"
+   ]
+  },
+  {
+   "id": "1.4",
+   "part": 1,
+   "text": "When in the last week did you have an hour in which you had to do nothing? What did you do with it?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "Shows what wins when nothing is planned.",
+   "good_answer": [
+    "a day and a time",
+    "what was done, not what should have been done"
+   ],
+   "fields": [
+    "when",
+    "what"
+   ],
+   "follow_up": [
+    {
+     "if": "an intention instead of an event",
+     "ask": "And what did you really do in that hour?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "free hours"
+   ]
+  },
+  {
+   "id": "1.5",
+   "part": 1,
+   "text": "What do you do nearly every day at the same time and in the same place, without deciding it?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "Anchors for a new habit: same time, same place.",
+   "good_answer": [
+    "an action",
+    "a place",
+    "a time"
+   ],
+   "fields": [
+    "action",
+    "place",
+    "time"
+   ],
+   "follow_up": [
+    {
+     "if": "no place or time",
+     "ask": "Where are you then, and what comes just before it?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "habit anchors"
+   ]
+  },
+  {
+   "id": "2.1",
+   "part": 2,
+   "text": "Tell me about the last thing that took you more than a month and that you finished. When did you start, when was it done, and how long had you thought it would take?",
+   "seconds": 75,
+   "short_path": true,
+   "purpose": "One pair of estimate and actual time for something big.",
+   "good_answer": [
+    "what it was",
+    "start and end (month is enough)",
+    "the estimate at the start"
+   ],
+   "fields": [
+    "what",
+    "start",
+    "end",
+    "estimated_duration"
+   ],
+   "follow_up": [
+    {
+     "if": "the estimate is missing",
+     "ask": "At the start, when did you think it would be done?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "effort update (estimate and actual)"
+   ]
+  },
+  {
+   "id": "2.2",
+   "part": 2,
+   "text": "And the last thing of that size that you stopped. How far did you get, and what happened in the week you stopped?",
+   "seconds": 60,
+   "short_path": false,
+   "purpose": "Where and why projects end. The week matters more than the reason given.",
+   "good_answer": [
+    "how far",
+    "an event in that week"
+   ],
+   "fields": [
+    "what",
+    "share_done",
+    "event"
+   ],
+   "follow_up": [
+    {
+     "if": "a trait instead of an event ('I am lazy')",
+     "ask": "What else was going on in that week?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "risks in the plan"
+   ]
+  },
+  {
+   "id": "2.3",
+   "part": 2,
+   "text": "In the last twelve months, how many things of that size did you start? How many are finished, still going, dropped?",
+   "seconds": 45,
+   "short_path": true,
+   "purpose": "k of n for the starting guess of 'gets finished'.",
+   "good_answer": [
+    "three numbers that add up"
+   ],
+   "fields": [
+    "started",
+    "finished",
+    "going",
+    "dropped"
+   ],
+   "follow_up": [
+    {
+     "if": "the numbers do not add up",
+     "ask": "That makes {sum} of {started}. Which number should change?"
+    }
+   ],
+   "forecast_first": "The city writes its guess of the share finished first.",
+   "feeds": [
+    "kept-promise count (marked: from memory, not observed)"
+   ]
+  },
+  {
+   "id": "2.4",
+   "part": 2,
+   "text": "Think of the last time something had to be ready by a date. How many days before did you begin, and when was it ready?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "How late the start is and how much time is left at the end.",
+   "good_answer": [
+    "days before the date",
+    "ready before, on or after the date"
+   ],
+   "fields": [
+    "lead_days",
+    "slack_days"
+   ],
+   "follow_up": [
+    {
+     "if": "no number",
+     "ask": "More like a day, a week or a month before?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "start reminders"
+   ]
+  },
+  {
+   "id": "2.5",
+   "part": 2,
+   "text": "What are you in the middle of right now? For each: what was the last thing you did for it, and when?",
+   "seconds": 60,
+   "short_path": false,
+   "purpose": "What already takes time. The date of the last act tells more than the list.",
+   "good_answer": [
+    "up to five things",
+    "last act with a date"
+   ],
+   "fields": [
+    "items[what,last_act,when]"
+   ],
+   "follow_up": [
+    {
+     "if": "a list without dates",
+     "ask": "Which of these did you touch in the last seven days?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "free hours",
+    "active goals"
+   ]
+  },
+  {
+   "id": "3.1",
+   "part": 3,
+   "text": "What can you do now that you could not do a year ago? How did you learn it, step by step?",
+   "seconds": 60,
+   "short_path": false,
+   "purpose": "How this person learns: by doing, by reading, with others, with a teacher.",
+   "good_answer": [
+    "one skill",
+    "the first two or three steps",
+    "how long it took"
+   ],
+   "fields": [
+    "skill",
+    "steps",
+    "duration"
+   ],
+   "follow_up": [
+    {
+     "if": "no steps",
+     "ask": "What did you do on the first day?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "form of learning"
+   ]
+  },
+  {
+   "id": "3.2",
+   "part": 3,
+   "text": "What do people come to you for? Tell me about the last time somebody did.",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "A skill shown by what others do, not by a claim.",
+   "good_answer": [
+    "the matter",
+    "the last time"
+   ],
+   "fields": [
+    "skill",
+    "when"
+   ],
+   "follow_up": [
+    {
+     "if": "no event",
+     "ask": "When was the last time, and what did you do?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "skills"
+   ]
+  },
+  {
+   "id": "3.3",
+   "part": 3,
+   "text": "Which piece of your own work could you show somebody today?",
+   "seconds": 40,
+   "short_path": true,
+   "purpose": "Proof that can be linked. Decides which first step towards a career is possible.",
+   "good_answer": [
+    "a thing that exists",
+    "where it is"
+   ],
+   "fields": [
+    "what",
+    "where"
+   ],
+   "follow_up": [
+    {
+     "if": "nothing",
+     "ask": "Is there something half ready that you would show to a friend?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "proofs"
+   ]
+  },
+  {
+   "id": "3.4",
+   "part": 3,
+   "text": "When you last got stuck on something hard, what did you do in the first ten minutes?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "Goes on, asks, searches or leaves it.",
+   "good_answer": [
+    "an event",
+    "what was done first"
+   ],
+   "fields": [
+    "event",
+    "first_act"
+   ],
+   "follow_up": [
+    {
+     "if": "a general rule instead of an event",
+     "ask": "Which time are you thinking of?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "help offers"
+   ]
+  },
+  {
+   "id": "4.1",
+   "part": 4,
+   "text": "Whom did you last ask for help or advice? Say what this person is to you, not the name. What did you ask, and how?",
+   "seconds": 45,
+   "short_path": true,
+   "purpose": "Does the person ask, whom, and by which way.",
+   "good_answer": [
+    "a role",
+    "the matter",
+    "message, call or face to face"
+   ],
+   "fields": [
+    "role",
+    "matter",
+    "channel"
+   ],
+   "follow_up": [
+    {
+     "if": "a name is given",
+     "ask": "I will note only what the person is to you. Is that a friend, a colleague, family, or something else?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "how meetings are proposed"
+   ]
+  },
+  {
+   "id": "4.2",
+   "part": 4,
+   "text": "When did you last talk with somebody you had not known before? How did it come about?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "How new contacts really happen for this person.",
+   "good_answer": [
+    "about when",
+    "who began, and where"
+   ],
+   "fields": [
+    "when",
+    "setting",
+    "who_began"
+   ],
+   "follow_up": [
+    {
+     "if": "no occasion",
+     "ask": "Was it planned or by chance?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "clubs"
+   ]
+  },
+  {
+   "id": "4.3",
+   "part": 4,
+   "text": "Which groups did you go to at least twice in the last three months?",
+   "seconds": 40,
+   "short_path": false,
+   "purpose": "Twice is a habit, once is a try.",
+   "good_answer": [
+    "kind of group",
+    "how often"
+   ],
+   "fields": [
+    "groups[kind,times]"
+   ],
+   "follow_up": [
+    {
+     "if": "religious, political or health group",
+     "ask": "I will not note which kind it was. Shall I note only that you go to a group each week?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "clubs"
+   ]
+  },
+  {
+   "id": "4.4",
+   "part": 4,
+   "text": "Who notices when you do not do what you said you would?",
+   "seconds": 35,
+   "short_path": false,
+   "purpose": "Is there anybody who keeps the person to a promise.",
+   "good_answer": [
+    "a role, or 'nobody'"
+   ],
+   "fields": [
+    "role"
+   ],
+   "follow_up": [
+    {
+     "if": "nobody",
+     "ask": "Would you like the city to ask you about it once a week?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "reminders"
+   ]
+  },
+  {
+   "id": "5.1",
+   "part": 5,
+   "text": "Tell me about the last decision that took you longer than a week. What did you choose between, and what settled it?",
+   "seconds": 60,
+   "short_path": false,
+   "purpose": "What tips the balance in a real choice.",
+   "good_answer": [
+    "the options",
+    "the thing that settled it"
+   ],
+   "fields": [
+    "options",
+    "settled_by"
+   ],
+   "follow_up": [
+    {
+     "if": "only the result",
+     "ask": "What was the other option?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "how options are shown"
+   ]
+  },
+  {
+   "id": "5.2",
+   "part": 5,
+   "text": "What did you say no to in the last month?",
+   "seconds": 40,
+   "short_path": false,
+   "purpose": "Limits show in what is refused.",
+   "good_answer": [
+    "one real refusal",
+    "to what"
+   ],
+   "fields": [
+    "what"
+   ],
+   "follow_up": [
+    {
+     "if": "nothing",
+     "ask": "Was there something you would have liked to refuse?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "load"
+   ]
+  },
+  {
+   "id": "5.3",
+   "part": 5,
+   "text": "What did you last buy or sign up for in order to learn something or get something done? Did you use it in the last two weeks?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "The gap between plan and use, in one small fact.",
+   "good_answer": [
+    "the thing",
+    "used or not"
+   ],
+   "fields": [
+    "what",
+    "used"
+   ],
+   "follow_up": [
+    {
+     "if": "no answer on use",
+     "ask": "When did you last open or use it?"
+    }
+   ],
+   "forecast_first": "The city guesses 'used' or 'not used' first.",
+   "feeds": [
+    "plan or first step"
+   ]
+  },
+  {
+   "id": "5.4",
+   "part": 5,
+   "text": "Name one choice of the last year that you would make again, and one that you would not. What did you not know then?",
+   "seconds": 60,
+   "short_path": false,
+   "purpose": "What the person has learned about their own choices.",
+   "good_answer": [
+    "two choices",
+    "one thing that was not known"
+   ],
+   "fields": [
+    "again",
+    "not_again",
+    "unknown_then"
+   ],
+   "follow_up": [
+    {
+     "if": "only one",
+     "ask": "And the other one?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "advice"
+   ]
+  },
+  {
+   "id": "6.1",
+   "part": 6,
+   "text": "When did something last go wrong in your work, your studies or a project? What did you do the next day?",
+   "seconds": 60,
+   "short_path": false,
+   "purpose": "What follows a setback, as an act.",
+   "good_answer": [
+    "an event",
+    "an act on the next day"
+   ],
+   "fields": [
+    "event",
+    "next_day"
+   ],
+   "follow_up": [
+    {
+     "if": "a feeling instead of an act",
+     "ask": "And what did you do on that day?"
+    },
+    {
+     "if": "illness or loss",
+     "ask": "Thank you. I will not note this. Shall we go on?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "what the city does after a missed step"
+   ]
+  },
+  {
+   "id": "6.2",
+   "part": 6,
+   "text": "Think of a habit you kept for two months or more. What did it hang on, and what ended it, if it ended?",
+   "seconds": 50,
+   "short_path": false,
+   "purpose": "What carries a habit and what breaks it.",
+   "good_answer": [
+    "the habit",
+    "the time, place or person it hung on",
+    "the end, if any"
+   ],
+   "fields": [
+    "habit",
+    "anchor",
+    "end"
+   ],
+   "follow_up": [
+    {
+     "if": "no anchor",
+     "ask": "What did you do just before it each time?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "habit anchors"
+   ]
+  },
+  {
+   "id": "6.3",
+   "part": 6,
+   "text": "When you left something and came back to it, what brought you back?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "The best reminder for this person.",
+   "good_answer": [
+    "one case",
+    "what happened just before"
+   ],
+   "fields": [
+    "trigger"
+   ],
+   "follow_up": [
+    {
+     "if": "no case",
+     "ask": "Is there something you left that you still think about?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "reminders"
+   ]
+  },
+  {
+   "id": "6.4",
+   "part": 6,
+   "text": "When was your last week in which you got a lot done? What was different in it?",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "The conditions of a good week.",
+   "good_answer": [
+    "about when",
+    "one or two conditions"
+   ],
+   "fields": [
+    "when",
+    "conditions"
+   ],
+   "follow_up": [
+    {
+     "if": "only 'more time'",
+     "ask": "Where did the time come from?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "day plan"
+   ]
+  },
+  {
+   "id": "7.1",
+   "part": 7,
+   "text": "What do you want to have done a year from now? How would somebody else be able to see that it is done?",
+   "seconds": 60,
+   "short_path": true,
+   "purpose": "A goal that can be checked.",
+   "good_answer": [
+    "a result, not a feeling",
+    "something visible"
+   ],
+   "fields": [
+    "goal",
+    "visible_sign"
+   ],
+   "follow_up": [
+    {
+     "if": "nothing visible",
+     "ask": "What could I look at in a year and say: yes, that is it?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "goal simulator"
+   ]
+  },
+  {
+   "id": "7.2",
+   "part": 7,
+   "text": "What have you done for it in the last two weeks, and about how many hours was that?",
+   "seconds": 40,
+   "short_path": true,
+   "purpose": "The real hours. They weigh more than the hours that are planned.",
+   "good_answer": [
+    "an act, or 'nothing yet'",
+    "a number of hours"
+   ],
+   "fields": [
+    "acts",
+    "hours"
+   ],
+   "follow_up": [
+    {
+     "if": "planned hours",
+     "ask": "And how many were there really in the last two weeks?"
+    }
+   ],
+   "forecast_first": "The city guesses the hours first (free hours from part 1).",
+   "feeds": [
+    "hours per week in the goal simulator"
+   ]
+  },
+  {
+   "id": "7.3",
+   "part": 7,
+   "text": "What has to stay as it is, whatever happens? For example fixed hours, people who need you, the place where you live.",
+   "seconds": 45,
+   "short_path": false,
+   "purpose": "Limits that no plan may break.",
+   "good_answer": [
+    "one to three limits"
+   ],
+   "fields": [
+    "limits"
+   ],
+   "follow_up": [
+    {
+     "if": "money is named with an amount",
+     "ask": "I note only 'money is tight' or 'money is not the problem', no amount. Which is right?"
+    }
+   ],
+   "forecast_first": null,
+   "feeds": [
+    "limits in the goal simulator"
+   ]
+  },
+  {
+   "id": "7.4",
+   "part": 7,
+   "text": "How sure are you, from 0 to 100, that you will have done it by then? What would make it ten points more?",
+   "seconds": 40,
+   "short_path": false,
+   "purpose": "The visitor's own forecast, kept with its date and compared later.",
+   "good_answer": [
+    "a number",
+    "one thing that would help"
+   ],
+   "fields": [
+    "own_probability",
+    "helper"
+   ],
+   "follow_up": [
+    {
+     "if": "no number",
+     "ask": "More like 20, 50 or 80?"
+    }
+   ],
+   "forecast_first": "The city writes its own number first and shows both.",
+   "feeds": [
+    "forecast log"
+   ]
+  }
+ ]
+}

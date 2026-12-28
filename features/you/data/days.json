@@ -1,0 +1,18 @@
+{
+ "version": "2026-12-23.1",
+ "source": {
+  "name": "American Time Use Survey 2024, table 2",
+  "by": "U.S. Bureau of Labor Statistics",
+  "address": "https://fraser.stlouisfed.org/files/docs/releases/atus/atus_20250626.pdf",
+  "says": "Share of people who did it on an average weekday, and on an average weekend day",
+  "limits": "People in the United States, main activities written down in a diary. Whoever is asked directly says yes more often, and in other countries the shares are others."
+ },
+ "deeds": [
+  { "id": "cook", "week": "On how many of the last seven days did you prepare food?", "day": "Yesterday, did you prepare food?", "name": "Preparing food", "weekday": 0.638, "weekend": 0.615 },
+  { "id": "clean", "week": "On how many of the last seven days did you do housework, such as cleaning or laundry?", "day": "Yesterday, did you do housework, such as cleaning or laundry?", "name": "Housework", "weekday": 0.355, "weekend": 0.406 },
+  { "id": "shop", "week": "On how many of the last seven days did you buy goods?", "day": "Yesterday, did you buy goods?", "name": "Buying goods", "weekday": 0.334, "weekend": 0.418 },
+  { "id": "meet", "week": "On how many of the last seven days did you meet people for its own sake?", "day": "Yesterday, did you meet people for its own sake?", "name": "Meeting people", "weekday": 0.271, "weekend": 0.367 },
+  { "id": "tv", "week": "On how many of the last seven days did you watch television, films or series?", "day": "Yesterday, did you watch television, films or series?", "name": "Television", "weekday": 0.71, "weekend": 0.769 },
+  { "id": "sport", "week": "On how many of the last seven days did you do sport or exercise?", "day": "Yesterday, did you do sport or exercise?", "name": "Sport and exercise", "weekday": 0.225, "weekend": 0.191 }
+ ]
+}

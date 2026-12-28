@@ -1,0 +1,422 @@
+/* Unstyled HTML, typeset with great care. One size of text, one small size, two inks, and blue for everything you can do. */
+.ui {
+  --text: 18px; --line: 24px; --small: 15px; --small-line: 20px; --typed: 16px; --bar: 34px; --edge: 14px; --inside: 16px;
+  --paper: #fff; --ink: #000; --second: #555; --link: #0000ee; --used: #551a8b;
+  --times: "Times New Roman", Times, serif;
+  --lift: 0 0 1px rgb(45 30 15 / .55), 0 1px 4px rgb(45 30 15 / .22);
+  --notch: env(safe-area-inset-top, 0px); --foot: env(safe-area-inset-bottom, 0px); --under-bar: calc(var(--bar) + var(--notch) + var(--edge)); --low: 0px; /* what the page keeps for itself at the bottom */
+  position: fixed; inset: 0; z-index: 10; pointer-events: none; overflow: clip; color-scheme: only light;
+  color: var(--ink); font: 400 var(--text)/var(--line) var(--times); text-align: left; -webkit-text-size-adjust: none; font-kerning: normal; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+}
+.ui *, .ui ::before, .ui ::after { box-sizing: border-box; }
+.ui [hidden] { display: none !important; }
+.ui p, .ui h2, .ui ol, .ui table { margin: 0; padding: 0; font: inherit; }
+.ui hr { height: 1px; margin: 12px 0; border: 0; background: #bbb; }
+.ui table { border-collapse: collapse; }
+.ui .clear { position: absolute; inset: 0; }
+.ui:not(.reading.busy) .clear { display: none; }
+.ui .paper, .ui .clear { pointer-events: auto; }
+.ui .paper { background: var(--paper); box-shadow: var(--lift); animation: laid .16s ease-out; }
+.ui .second { color: var(--second); }
+.ui .unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@keyframes laid { from { opacity: .6; translate: 0 -5px; } } /* never from nothing: when the city needs seconds for its next picture, the first one has to do */
+
+/* Words you can click. */
+.ui .link { all: unset; box-sizing: border-box; color: var(--link); text-decoration: underline 1px; text-underline-offset: .13em; cursor: pointer; white-space: nowrap; }
+.ui .link.visited { color: var(--used); }
+.ui .link.still { cursor: inherit; }
+.ui button.link:active { color: #e00; }
+.ui .link[aria-disabled="true"], .ui button.link[aria-disabled="true"]:active { color: #767676; text-decoration: none; cursor: default; }
+.ui :where(button, input, [role="dialog"]):focus { outline: none; }
+.ui button:focus-visible { outline: 2px solid #000; outline-offset: 4px; }
+.ui kbd { color: var(--ink); font: inherit; font-weight: 700; }
+
+/* Blue is kept for places to go, so chosen text is grey. */
+.ui ::selection { background: #dcdcdc; color: #000; }
+
+/* Addresses. */
+.ui .address { color: var(--ink); white-space: nowrap; }
+.ui .address .code { margin: 0 .3em; color: var(--second); }
+.ui .address .code::before { content: "("; }
+.ui .address .code::after { content: ")"; }
+
+/* The top of the window. The address stands at the same place whether you walk, read, or let a page fill the window. */
+.ui .top { position: absolute; inset: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.ui .where { all: unset; box-sizing: border-box; min-width: 0; max-width: 100%; cursor: text; line-height: var(--bar); }
+.ui .here { max-width: 100%; padding-top: var(--notch); text-align: center; }
+.ui .here .where { display: block; width: 100%; min-width: 220px; padding: 0 var(--inside); }
+.ui .first { display: flex; justify-content: center; gap: 0 22px; padding: 0 var(--inside) 9px; margin-top: -3px !important; color: var(--second); font-size: var(--small); line-height: var(--small-line); white-space: nowrap; }
+.ui.asked .top .where, .ui.busy .first, .ui.asked .ways, .ui.held .facing { display: none; }
+
+/* Typing an address. */
+.ui .asking { width: min(660px, 100vw); text-align: left; }
+.ui .asking input { all: unset; box-sizing: border-box; display: block; width: 100%; height: var(--bar); padding: 0 var(--inside); font: var(--typed)/var(--bar) Courier, monospace; color: var(--ink); cursor: text; user-select: text; -webkit-user-select: text; }
+.ui .here .under { box-shadow: none; animation: none; }
+.ui .under { padding: 0 6px 8px; max-height: calc(var(--seen) - var(--bar) - var(--edge)); overflow: auto; overscroll-behavior: contain; container-type: inline-size; }
+@container (max-width: 340px) { .ui .row:not(.place) > .line { display: none; } } /* better no word than "N." */
+.ui .list { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; }
+.ui .row { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: baseline; gap: 0 18px; padding: 4px calc(var(--inside) - 6px); cursor: pointer; outline: none; }
+.ui .row[aria-selected="true"] { outline: 1px dotted #000; outline-offset: -1px; }
+.ui .row > .line { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--small); }
+.ui .row > .fits { grid-column: 3; max-width: 300px; text-align: right; font-size: var(--small); }
+.ui .row:is(.web, .library) > .link { grid-column: 1 / -1; overflow: hidden; text-overflow: ellipsis; }
+.ui .row:is(.go, .post) > .fits { grid-column: 2 / -1; max-width: none; text-align: left; font-size: inherit; }
+.ui .row.go .code { display: block; overflow: hidden; margin: 0; font-size: var(--small); line-height: var(--small-line); text-overflow: ellipsis; direction: rtl; text-align: left; } /* cut at its beginning, never at its end */
+.ui .under .words { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 8px calc(var(--inside) - 6px) 0; padding-top: 9px; border-top: 1px solid #bbb; }
+
+/* When the host has no room everything around it goes. If even that is not enough, it loses its beginning: who a host belongs to stands at its end. */
+.ui .fits { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ui .fits.lean .second { display: none; }
+.ui .fits.squeezed { direction: rtl; }
+.ui .fits.squeezed .address { direction: ltr; unicode-bidi: isolate; }
+.ui .fits.squeezed .second, .ui .fits.squeezed .host:has(+ .code) { display: none; }
+.ui .fits.squeezed .code { margin: 0; color: var(--ink); }
+.ui .fits.squeezed .code::before, .ui .fits.squeezed .code::after { content: none; }
+
+/* An open page. */
+.ui .page { position: relative; width: 100%; padding-top: var(--notch); animation: none; }
+.ui .strip { display: grid; grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr); align-items: center; gap: 32px; height: var(--bar); padding: 0 var(--inside); }
+.ui .strip > * { --between: 24px; display: flex; align-items: center; gap: var(--between); min-width: 0; height: 100%; }
+.ui .strip .right { justify-content: flex-end; }
+.ui .strip > :is(.left, .right) .link { line-height: var(--bar); }
+.ui .strip .leave { margin-left: calc(-1 * var(--inside)); padding-left: var(--inside); } /* the corner of the window is the easiest place to hit */
+.ui .strip .leave:focus-visible { outline-offset: -4px; }
+.ui .strip .esc { margin-left: calc(11px - var(--between)); }
+.ui .deaf .esc { visibility: hidden; }
+.ui.touch .esc { display: none; }
+.ui .page .asking { width: min(600px, 44vw); container-type: inline-size; }
+.ui .page .asking input { border-bottom: 1px solid #bbb; }
+.ui .page .under { position: absolute; z-index: 1; top: 100%; width: 100cqw; } /* as wide as the field, and below everything the page has to say */
+.ui .years { display: flex; justify-content: space-between; padding: 1px var(--inside) 8px; font-size: var(--small); line-height: var(--small-line); }
+.ui .years .link[aria-current="true"] { color: var(--ink); font-weight: 700; text-decoration: none; }
+.ui .why { padding: 0 var(--inside) 11px; text-align: center; }
+.ui .why .link { margin-left: 14px; }
+.ui .page.filled :is(.years, .why) { position: absolute; top: 100%; left: 0; right: 0; padding-top: 5px; background: var(--paper); box-shadow: var(--lift); clip-path: inset(0 0 -8px); }
+
+/* Messages from the city. */
+.ui .notes { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 8px; max-width: 100%; }
+.ui .note { max-width: 36em; padding: 7px var(--inside); text-wrap: pretty; }
+.ui .note .link { margin-left: 16px; }
+.ui.low .note:not(:last-child), .ui.low:has(.note) .first { display: none; }
+.ui.low:has(.note, .why:not([hidden]), .years:not([hidden])) .said:not(.open) { opacity: 0; }
+.ui.low:has(.said.open) .notes { visibility: hidden; }
+
+/* The bottom left corner: what people say, and what stands in front of you. */
+.ui .corner { position: absolute; left: 0; bottom: var(--low); display: flex; flex-direction: column; align-items: flex-start; gap: 8px; max-width: 100%; padding-bottom: var(--foot); }
+.ui .facing { max-width: min(42em, 100%); }
+.ui .facing p { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, max-content); justify-content: start; align-items: baseline; padding: 5px var(--inside); white-space: nowrap; } /* a long title and a long host share the room, a short one leaves its to the other */
+.ui .facing .verb { margin: 0 12px 0 11px; }
+.ui .facing.far .verb { margin-left: 0; }
+.ui .facing .title { overflow: hidden; text-overflow: ellipsis; }
+.ui .facing .to { display: flex; align-items: baseline; min-width: 0; white-space: pre; }
+.ui .facing .to > .fits { min-width: 0; }
+.ui .facing .to::before { content: " "; }
+.ui .facing ol { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 2px; --row: 26px; max-height: calc(round(down, var(--seen) * .6 - 100px, var(--row)) + var(--row) / 2); padding: 0 var(--inside) 6px; overflow: auto; overscroll-behavior: contain; list-style: none; } /* a list that is too long ends in the middle of a link: so one sees that it goes on */
+.ui .facing li { display: flex; align-items: baseline; gap: 11px; max-width: 100%; }
+.ui .facing li .link { max-width: 23.5em; }
+.ui .facing li .address, .ui .facing li .address * { color: inherit; }
+.ui .said { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; max-width: 30em; }
+.ui .said p { padding: 3px 14px 3px var(--inside); pointer-events: none; transition: opacity .2s; overflow-wrap: anywhere; text-wrap: pretty; }
+.ui .said p:nth-last-child(n + 5) { display: none; }
+.ui .said .past { opacity: 0; }
+.ui .said.open p { display: block; opacity: 1; }
+.ui.low .said p:nth-last-child(n + 2) { display: none; } /* low: little height is left, by a small window, the keyboard of a telephone or a post with many links */
+.ui .said i { margin-right: .3em; }
+.ui .talk { display: flex; align-items: center; gap: 20px; width: min(500px, 100vw); height: var(--bar); padding: 0 var(--inside); }
+.ui .talk input { all: unset; flex: 1; align-self: stretch; min-width: 0; font: inherit; cursor: text; user-select: text; -webkit-user-select: text; }
+.ui .talk.waits { gap: 11px; width: min(300px, 100vw); }
+.ui.held.among .facing { display: block; visibility: hidden; } /* the field stays where it was taken up */
+.ui input::placeholder { color: #767676; opacity: 1; }
+
+/* Slips. */
+.ui .side { position: absolute; top: 0; right: 0; bottom: max(var(--edge), var(--low)); width: 440px; }
+.ui .side .slip { margin-left: auto; }
+.ui .side .slip:not(.wardrobe) { width: 400px; }
+.ui.reading .side { top: calc(var(--bar) + var(--notch) + 1px); }
+.ui .slip { isolation: isolate; max-height: 100%; overflow: auto; overscroll-behavior: contain; padding: 0 var(--inside) 16px; }
+.ui .slip header { display: flex; align-items: baseline; gap: 22px; height: var(--bar); line-height: var(--bar); margin-bottom: 8px; border-bottom: 1px solid #bbb; }
+.ui .slip h2 { flex: 1; }
+.ui .slip th { padding: 4px 22px 4px 0; color: var(--second); font-weight: 400; text-align: left; vertical-align: baseline; white-space: nowrap; }
+.ui .slip td { padding: 4px 0; vertical-align: baseline; }
+.ui .choice { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.ui .choice .link[aria-checked="true"] { color: var(--ink); text-decoration: none; cursor: default; }
+.ui .choice:has(.swatch) { gap: 6px 5px; }
+.ui .choice + .choice { margin: 7px 0 5px; }
+.ui .slip tr.colours > * { padding-top: 6px; padding-bottom: 6px; vertical-align: middle; }
+.ui .swatch { all: unset; box-sizing: border-box; width: 20px; height: 20px; background: var(--colour); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .22); cursor: pointer; }
+.ui .swatch[aria-checked="true"] { outline: 1px solid #000; outline-offset: 2px; }
+.ui .swatch[aria-checked="true"]:focus-visible { outline-width: 3px; }
+.ui .wardrobe input[type="text"] { all: unset; box-sizing: border-box; width: 100%; height: 30px; padding: 0 8px; border: 1px solid #777; font: inherit; user-select: text; -webkit-user-select: text; }
+.ui .wardrobe input[type="text"]:focus { border-color: #000; }
+.ui .wardrobe .face > * { vertical-align: top; padding-bottom: 8px; }
+.ui .wardrobe .small { font-size: var(--small); line-height: var(--small-line); text-wrap: pretty; }
+.ui .wardrobe .small p + p { margin-top: 5px; }
+.ui .acts { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.ui .correcting { display: grid; grid-template-columns: minmax(0, 1fr); gap: 13px; padding-top: 4px; }
+.ui .sliders { display: grid; min-height: 300px; align-content: start; } /* as high as the longest group, so that the slip does not jump */
+.ui .sliders label { display: grid; grid-template-columns: minmax(0, 13.2em) minmax(0, 1fr); align-items: center; gap: 12px; min-height: 28px; cursor: pointer; }
+.ui .sliders input { all: unset; box-sizing: border-box; width: 100%; height: 26px; background: linear-gradient(#000 0 0) center / 100% 1px no-repeat, linear-gradient(#000 0 0) calc(4px + (100% - 8px) * var(--own, .5)) 50% / 1px 9px no-repeat; cursor: pointer; }
+.ui .sliders input::-webkit-slider-thumb { -webkit-appearance: none; width: 9px; height: 19px; background: var(--link); }
+.ui .sliders input::-moz-range-thumb { width: 9px; height: 19px; border: 0; border-radius: 0; background: var(--link); }
+.ui .sliders input:active::-webkit-slider-thumb { background: #e00; }
+.ui .sliders input:focus-visible { outline: 2px solid #000; outline-offset: 1px; }
+
+/* The photo a face is compared with, as a print with its white edge. */
+.ui .print { position: absolute; margin: 0; overflow: hidden; box-shadow: 0 0 0 7px var(--paper), 0 1px 5px 7px rgb(45 30 15 / .4); }
+.ui .print img { position: absolute; max-width: none; }
+.ui .answers { display: flex; gap: 24px; margin-top: 6px !important; }
+.ui .help p { margin-bottom: 8px; }
+
+/* The map. */
+.ui .map { position: absolute; top: var(--under-bar); bottom: max(calc(var(--edge) + var(--foot)), var(--low)); left: 0; right: 0; width: min(calc(var(--seen) - var(--bar) - 2 * var(--edge)), 100vw - 2 * var(--edge)); margin: 0 auto; padding: 0; overflow: hidden; }
+.ui .map header { position: absolute; z-index: 1; top: 0; left: 0; right: 0; box-sizing: content-box; margin: 0; padding: 0 var(--inside); border-color: transparent; pointer-events: none; }
+.ui .map.framed header { background: var(--paper); border-color: #bbb; pointer-events: auto; }
+.ui .map header > * { pointer-events: auto; }
+.ui .map h2 { flex: none; margin-right: auto; }
+.ui .tools { display: flex; gap: 22px; }
+.ui .sheet { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; }
+.ui .sheet path, .ui .furniture path { fill: none; stroke: #000; vector-effect: non-scaling-stroke; }
+.ui .sheet .kerb, .ui .sheet .tree { stroke: #aaa; stroke-width: .75; }
+.ui .sheet .thread { stroke: var(--link); stroke-width: .75; stroke-linejoin: round; }
+.ui .sheet .thread.visited { stroke: var(--used); }
+.ui .sheet .quiet { fill: url(#ui-hatch); stroke: #555; stroke-width: .75; }
+.ui .sheet .hatch { stroke: #777; stroke-width: .5; vector-effect: none; }
+.ui .sheet .free { stroke: #555; stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 0 4; }
+.ui .sheet .shade { stroke-width: 1.5; }
+.ui .sheet .house { fill: #fff; stroke: var(--link); stroke-width: 1.5; }
+.ui .sheet .inner { stroke: #555; stroke-width: .75; }
+.ui .sheet .step { stroke: var(--link); stroke-width: 4; }
+.ui .sheet .visited :is(.house, .step) { stroke: var(--used); }
+.ui .sheet :is(.pointed, .chosen) .house { stroke-width: 3; }
+.ui .sheet .route { stroke: var(--link); stroke-width: 2.5; stroke-linejoin: round; }
+.ui .sheet text { dominant-baseline: central; fill: var(--ink); font: 400 var(--small)/1 var(--times); }
+.ui .sheet .street { text-anchor: middle; text-transform: uppercase; letter-spacing: .3em; stroke: #fff; stroke-width: 4; paint-order: stroke; } /* letters interrupt lines, never the other way round */
+.ui .sheet .square { font-size: var(--text); letter-spacing: .2em; }
+.ui .sheet .year { text-anchor: middle; fill: var(--second); }
+.ui .sheet .name { fill: var(--link); cursor: pointer; }
+.ui .sheet .name.visited { fill: var(--used); }
+.ui .sheet .name.pointed { text-decoration: underline; }
+.ui .sheet .filler { fill: var(--second); stroke: #fff; stroke-width: 5; paint-order: stroke; font-size: calc(var(--small) - 2px); }
+.ui .sheet .away { display: none; }
+.ui .sheet .you { fill: #000; stroke: #fff; stroke-width: 2.5; paint-order: stroke; }
+.ui .sheet .others text { font-style: italic; stroke: #fff; stroke-width: 3; paint-order: stroke; }
+.ui .sheet .others circle { stroke: #fff; stroke-width: 2; paint-order: stroke; }
+.ui .compass { position: absolute; top: calc(var(--bar) + 1px); right: 0; box-sizing: content-box; width: 24px; height: 46px; padding: 9px var(--inside); border: 0 solid transparent; border-width: 0 0 1px 1px; font: 400 var(--small)/1 var(--times); pointer-events: none; }
+.ui :is(.compass, .scale) path { fill: none; stroke: #000; stroke-width: 1; }
+.ui .edges { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: flex-end; pointer-events: none; font-size: var(--small); line-height: var(--small-line); }
+.ui .inset { padding: 9px var(--inside) 11px; border: 0 solid transparent; border-width: 1px 1px 0 0; }
+.ui .inset:last-child { margin-left: auto; padding: 7px 0 7px 8px; border-width: 1px 0 0 1px; }
+.ui .scale { display: block; }
+.ui .framed :is(.inset, .compass) { background: var(--paper); border-color: #bbb; }
+.ui .scale { overflow: visible; font: 400 var(--small)/1 var(--times); }
+.ui .legend td { padding: 0; vertical-align: middle; }
+.ui .legend td:first-child { padding-right: 9px; }
+.ui .sign { display: block; width: 22px; height: 16px; }
+.ui .sign rect { fill: #fff; stroke: var(--link); stroke-width: 1.5; }
+.ui .sign path { stroke: var(--link); stroke-width: 3; }
+.ui .sign.visited :is(rect, path) { stroke: var(--used); }
+.ui .sign.quiet rect { fill: url(#ui-hatch-sign); stroke: #555; stroke-width: .75; }
+.ui .sign.free rect { stroke: #555; stroke-linecap: round; stroke-dasharray: 0 3.4; }
+.ui .sign:is(.quiet, .free) path { display: none; }
+.ui .about { position: absolute; top: 0; left: 0; width: max-content; max-width: min(340px, 100% - 20px); padding: 7px var(--inside) 9px; }
+.ui .about .fits { display: inline-block; max-width: 100%; vertical-align: bottom; }
+.ui .about .answers { margin-top: 3px !important; }
+
+/* Fingers: no keys to name, and nothing smaller than a fingertip. */
+.ui.touch { --bar: 48px; }
+.ui.touch kbd { display: none; }
+.ui.touch button.link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+.ui.touch :is(.done, .back, .verb, .talk .link) { justify-content: flex-end; } /* short words at the right end of a line touch its margin */
+.ui.touch .words .link { min-width: 0; }
+.ui .ways { display: flex; gap: 6px; padding: 0 calc(var(--inside) - 8px); }
+.ui .ways .link { flex: none; justify-content: center; height: var(--bar); padding: 0 8px; }
+.ui:is(.reading, .busy) .ways { display: none; }
+.ui.touch .row { padding-top: 10px; padding-bottom: 10px; }
+.ui.touch .words { justify-content: space-between; gap: 0 18px; padding-top: 2px; }
+.ui.touch:not(.asked) .page.filled { --bar: 34px; } /* a page that fills the window starts 34 pixels down, whoever looks at it */
+.ui.touch .page.filled .strip > :is(.left, .right) .link { min-height: var(--bar); }
+.ui.touch .years .link { justify-content: center; }
+.ui.touch .years .link:last-child { justify-self: start !important; padding-left: 5px; } /* the only word among numbers: it needs the room at its right */
+.ui.touch .swatch { position: relative; width: 34px; height: 34px; }
+.ui.touch .swatch::after { content: ""; position: absolute; inset: -5px; } /* the finger gets the space between them too */
+.ui.touch .choice { gap: 0 18px; }
+.ui.touch .choice:has(.swatch) { gap: 10px; }
+.ui.touch .slip tr.colours > * { padding-top: 9px; padding-bottom: 9px; }
+.ui.touch .slip :is(th, td) { padding-top: 2px; padding-bottom: 2px; vertical-align: middle; }
+.ui.touch .slip tr:is(:has(.choice + .choice), .face) > th { vertical-align: top; line-height: 44px; } /* beside the words, not between the words and their colours */
+.ui.touch .help :is(th, td) { padding-top: 5px; padding-bottom: 5px; }
+.ui.touch .card .body button { min-width: 44px; min-height: 44px; } /* its words come from src/web/sheet.js and carry their own style */
+.ui.touch .wardrobe input[type="text"] { height: 40px; }
+.ui.touch .sliders label { min-height: 44px; }
+.ui.touch .sliders input { height: 44px; }
+.ui.touch .facing p { display: grid; grid-template: "title verb" auto "to verb" auto / minmax(0, 1fr) auto; align-items: center; column-gap: 20px; }
+.ui.touch .facing .verb { grid-area: verb; margin: 0; }
+.ui.touch .facing p:not(:has(.to)) { grid-template: "title verb" auto / minmax(0, 1fr) auto; }
+.ui.touch .facing .title { grid-area: title; }
+.ui.touch .facing.nameless .title::first-letter { text-transform: uppercase; } /* names are written as their owners write them */
+.ui.touch .facing .to { grid-area: to; font-size: var(--small); line-height: var(--small-line); }
+.ui.touch .facing :is(.dash, .particle), .ui.touch .facing .to::before { display: none; }
+.ui.touch :is(.note, .why) > span { display: block; }
+.ui.touch :is(.note, .why) .link { margin: 0; }
+.ui.touch :is(.note, .why) .link ~ .link { margin-left: 24px; }
+.ui.touch .note:has(.link) { padding-bottom: 0; }
+@media (min-width: 701px) { .ui.low .note { max-width: 100%; } .ui.low .note > span { display: inline; margin-right: 24px; } .ui.low .note:has(.link) { padding: 0 var(--inside); } } /* a telephone on its side: one row */
+.ui.touch .why { padding-bottom: 3px; }
+.ui.touch .facing ol { gap: 0; --row: 44px; padding-bottom: 4px; }
+.ui.touch .facing li .link { display: block; max-width: 100%; line-height: 44px; }
+
+/* Fingers need 44 pixels for each year, so on their windows the years stand in a table of decades. */
+@media (max-width: 1420px) {
+  .ui.touch .years { position: absolute; top: 100%; right: 0; left: auto; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); width: min(560px, 100vw); padding: 6px 8px; font-size: var(--text); line-height: 30px; background: var(--paper); box-shadow: var(--lift); clip-path: inset(0 -8px -8px); }
+  .ui.touch .years .link { grid-column: var(--column); justify-self: center; min-width: 0; }
+  .ui.touch .page.filled .years { left: auto; clip-path: inset(0 -8px -8px); } /* below its word there too */
+  .ui.touch .years .century { display: none; }
+}
+
+/* Narrow windows. */
+.ui .tight { display: none; }
+@media (max-width: 1100px) {
+  .ui .browser .roomy { display: none; }
+  .ui .browser .tight { display: inline; }
+  .ui .strip { gap: 20px; }
+  .ui :where(.page:not(:has(.why:not([hidden])))) .strip { grid-template-columns: max-content minmax(0, 1fr) max-content; } /* no room in the middle of the window: then in the middle of what is left. Above a reason there is room, and both share one axis */
+  .ui .strip .middle { justify-content: center; }
+  .ui .strip > :is(.left, .right) { --between: 18px; }
+}
+/* A slip at the side would lie on half of the address. */
+@media (min-width: 701px) and (max-width: 1040px) { .ui:has(.side > :not([hidden])) .here { visibility: hidden; } }
+
+@media (max-width: 800px) { .ui .strip { gap: 14px; } .ui .strip > :is(.left, .right) { --between: 14px; } }
+/* Whoever types needs the room of the words. */
+@media (max-width: 1000px) {
+  .ui.asked .strip .right { display: none; }
+  .ui:where(.asked) .strip { grid-template-columns: max-content minmax(0, 1fr); }
+  .ui .page .asking { width: 100%; }
+}
+
+/* A small telephone on its side has no height to give away: one row, and short words. */
+@media (max-width: 700px) { .ui .strip .roomy { display: none; } .ui .strip .tight { display: inline; } }
+
+/* What does not fit beside the address goes to the bottom edge. */
+@media (max-width: 600px), (max-width: 900px) and (min-height: 501px) {
+  .ui.reading:not(:has(.page.filled)) { --low: calc(var(--bar) + var(--foot) + 8px); }
+  .ui .strip { grid-template: var(--bar) auto / minmax(0, 1fr); gap: 0; height: auto; }
+  .ui .strip .left { position: relative; z-index: 1; } /* where the two rows touch, the way out wins */
+  .ui .strip .back { margin-left: auto; }
+  .ui .strip .where { margin-top: -4px; line-height: calc(var(--bar) - 4px); }
+  .ui .page:not(.filled) .strip .right { display: flex; }
+  .ui .strip .right { position: fixed; bottom: 0; left: 0; right: 0; justify-content: space-evenly; gap: 0; height: calc(var(--bar) + var(--foot)); padding-bottom: var(--foot); background: var(--paper); box-shadow: var(--lift); }
+  .ui .page .asking { width: calc(100vw - 2 * var(--inside)); }
+  .ui .page .asking input { padding: 0; border: 0; }
+  .ui .page .under { left: 0; width: 100vw; }
+  .ui .page .years { position: fixed; top: auto; bottom: calc(var(--bar) + var(--foot) + 1px); left: 0; right: 0; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); width: auto; padding: 6px 8px; font-size: var(--text); line-height: 30px; background: var(--paper); box-shadow: var(--lift); clip-path: none; }
+  .ui .page .years .link { grid-column: var(--column); justify-self: center; min-width: 0; }
+  .ui .years .century { display: none; }
+  .ui .page.filled .strip { grid-template: var(--bar) / auto minmax(0, 1fr) auto; gap: 14px; }
+  .ui .page.filled .strip .left { --between: 10px; }
+  .ui .page.filled .strip .back { margin-left: 0; }
+  .ui .page.filled .strip .where { margin: 0; line-height: var(--bar); }
+  .ui .page.filled .strip .second, .ui .page.filled .strip .host:has(+ .code) { display: none; }
+  .ui .page.filled .strip .code { margin: 0; color: var(--ink); }
+  .ui .page.filled .strip .code::before, .ui .page.filled .strip .code::after { content: none; }
+  .ui :is(.here, .page:not(.filled)) .where:has(.code) { text-align: center; }
+  .ui :is(.here, .page:not(.filled)) .code ~ .rest { display: none; }
+  .ui :is(.here, .page:not(.filled)) .where .code { display: block; overflow: hidden; margin: -10px 0 0; padding-bottom: 8px; font-size: var(--small); line-height: var(--small-line); text-overflow: ellipsis; direction: rtl; }
+  .ui .page.filled .strip .right { position: static; gap: var(--between); height: 100%; padding: 0; box-shadow: none; }
+  .ui .page.filled .browser, .ui .page.filled:not(.aged) .when { display: none; } /* an old copy always says that it is one */
+  .ui .page.filled .years { position: absolute; top: 100%; bottom: auto; }
+  .ui .strip .roomy { display: none; }
+  .ui .strip .tight { display: inline; }
+  .ui .page:not(.filled) .fill .roomy { display: inline; } /* down there is room for the whole words */
+  .ui .page:not(.filled) .fill .tight { display: none; }
+}
+@media (max-width: 700px) {
+  .ui .here { width: 100%; }
+  .ui .asking { width: 100vw; }
+  .ui .row:not(.place) > .line { display: none; }
+  .ui .row > .fits { max-width: 46vw; }
+  .ui .row:is(.go, .post) > .fits { max-width: none; }
+  .ui .first { flex-wrap: wrap; white-space: normal; }
+  .ui :is(.note, .why) > span { display: block; }
+  .ui :is(.note, .why) .link { margin-left: 0; }
+  .ui :is(.note, .why) .link ~ .link { margin-left: 24px; }
+  .ui .corner { right: 0; align-items: stretch; padding-bottom: 0; bottom: max(var(--covered), var(--low)); gap: 0; }
+  .ui .corner > .facing { max-width: none; }
+  .ui .corner .said { margin-bottom: 8px; }
+  .ui.busy .said:not(.open) { opacity: 0; } /* a slip takes half of the window: what people say waits, and can be read under Talk */
+  .ui .talk { width: 100%; }
+  .ui .ways { justify-content: space-evenly; gap: 0; padding: 0 8px var(--foot); }
+  .ui .page.filled.aged .strip { gap: 10px; }
+  .ui :is(.page.filled.aged, .page.filled:has(.asking:not([hidden]))) .strip .back { display: none; }
+  .ui .side, .ui.reading .side { z-index: 3; top: auto; left: 0; right: 0; bottom: 0; display: flex; align-items: flex-end; width: auto; height: 58%; } /* room for the one who dresses, or for the page */
+  .ui:not(.reading) .side:not(:has(.wardrobe:not([hidden]))) { top: calc(var(--bar) + var(--notch) + 1px); height: auto; }
+  .ui .side .slip, .ui .side .slip:not(.wardrobe) { width: 100%; padding-bottom: calc(10px + var(--foot)); scroll-padding-top: 54px; } /* what is brought into view must not end up under the header */
+  .ui .slip header { position: sticky; z-index: 1; top: 0; background: var(--paper); }
+  .ui.busy .corner > .facing { display: none; }
+  .ui:is(.low, :has(.why:not([hidden]))):has(.side > :not([hidden])) .notes, .ui:has(.card:not([hidden])) .notes { visibility: hidden; } /* a slip and a reason fill it, and a card can be of any height: the notes wait until it has gone */
+  .ui .wardrobe table { width: 100%; table-layout: fixed; }
+  .ui .wardrobe th { width: 84px; padding-right: 0; }
+  .ui.touch .slip.wardrobe tr:has(.choice + .choice) > th { padding-top: 7px; line-height: 40px; }
+  .ui.touch .wardrobe .link { min-height: 40px; }
+  .ui .wardrobe .choice { flex-wrap: nowrap; overflow-x: auto; margin: 0 calc(-1 * var(--inside)) 0 -4px; padding: 5px var(--inside) 5px 4px; scrollbar-width: none; }
+  .ui .wardrobe .choice > * { flex: none; }
+  .ui.touch .slip tr.colours > * { padding-top: 2px; padding-bottom: 2px; }
+  .ui .choice + .choice { margin-top: 0; margin-bottom: 0; }
+  .ui .map .edges { height: calc(64px + var(--foot)); padding-bottom: var(--foot); background: var(--paper); border-top: 1px solid #bbb; }
+  .ui .map .inset:last-child { border: 0; background: none; }
+  .ui .map .compass { z-index: 1; top: auto; right: auto; left: 0; bottom: var(--foot); padding: 7px var(--inside); border: 0; }
+  .ui .map .about { top: auto; bottom: calc(64px + var(--foot)); right: 0; width: auto; max-width: none; transform: none !important; }
+}
+
+@media (max-width: 480px) { .ui .note { width: calc(100vw - 2 * var(--edge)); } } /* upright, all news is as wide as the window; elsewhere as wide as its words */
+
+/* The smallest telephones. Fields keep 16 pixels: below that an iPhone enlarges the whole page when somebody types. */
+@media (max-width: 365px) {
+  .ui { --text: 16px; --line: 22px; --small: 14px; --small-line: 18px; --inside: 12px; }
+  .ui .slip header { gap: 14px; }
+  .ui .page.filled .strip .back { display: none; } /* the host needs the room more */
+  .ui.touch .row { padding-top: 11px; padding-bottom: 11px; }
+  .ui .said.open p:nth-last-child(n + 3) { display: none; }
+}
+
+@media (max-width: 700px), (max-height: 500px) { .ui .map .inset:first-child { display: none; } } /* it would cover the plan; Help says what blue and purple mean */
+
+/* A small window is all map, and whoever types there needs all of it. */
+@media (max-width: 700px), (max-height: 620px) {
+  .ui.asked .said { opacity: 0; }
+  .ui.asked .notes { visibility: hidden; }
+  .ui .slip.map { inset: 0; width: auto; }
+  .ui .map header { padding-top: var(--notch); }
+  .ui:has(> .map:not([hidden])) .top > :is(.here, .page) { visibility: hidden; } /* it lies under the map */
+}
+/* Whoever talks in a window that is not high reads back four lines, over a page two, and there the news afterwards: its time only runs while it can be read. */
+@media (max-height: 640px) { .ui .said.open p:nth-last-child(n + 5), .ui.reading .said p:nth-last-child(n + 3) { display: none; } }
+@media (max-height: 720px) { .ui.reading:has(.said.open) .notes { visibility: hidden; } }
+@media (min-width: 2200px) and (min-height: 1200px) {
+  .ui { --text: 21px; --line: 28px; --small: 17px; --small-line: 23px; --typed: 19px; --edge: 18px; --inside: 20px; }
+}
+/* No slip cuts through the words of another. Under an open page everything starts where its line, its table of years or the suggestions end; beside or above a slip there is room for news. */
+.ui .page { anchor-name: --line; }
+.ui .page .under { anchor-name: --list; }
+.ui .page .years { anchor-name: --years; }
+.ui .page .why { anchor-name: --why; }
+@supports (top: anchor(--line bottom)) {
+  .ui { --page-ends: max(anchor(--line bottom), anchor(--years bottom, 0px), anchor(--why bottom, 0px)); }
+  .ui.reading .notes { position: absolute; left: 0; right: 0; top: calc(max(var(--page-ends), anchor(--list bottom, 0px)) + 8px); }
+  .ui .page.filled .why { top: max(100%, anchor(--years bottom, 0px)); }
+  @media (min-width: 701px) and (min-height: 621px) { .ui.reading .map { top: calc(var(--page-ends) + var(--edge)); } }
+  @media (min-width: 701px) { .ui.reading .side { top: calc(var(--page-ends) + 1px); } }
+  .ui.reading .corner { position: fixed; bottom: max(var(--covered), var(--low), calc(anchor(--years-below top, -8px) + 8px)); }
+}
+@media (min-width: 701px) { .ui:has(.side > :not([hidden])) :is(.notes, .corner) { max-width: calc(100% - 440px); margin-right: 440px; } }
+@media (max-width: 600px), (max-width: 900px) and (min-height: 501px) { .ui .page:not(.filled) .years { anchor-name: --years-below; } }
+
+/* High contrast, as Windows has it: a map and the colours of clothes are pictures and stay as they are. Paper loses its shadow there and gets an edge. */
+@media (forced-colors: active) {
+  .ui .paper { outline: 1px solid; }
+  .ui :is(.map, .swatch) { forced-color-adjust: none; }
+  .ui .swatch { box-shadow: inset 0 0 0 1px #888; }
+  .ui .swatch[aria-checked="true"] { outline-color: CanvasText; }
+}
+@media (prefers-reduced-motion: reduce) { .ui *, .ui .paper { animation: none; transition: none; } }
+.ui.calm *, .ui.calm .paper { animation: none; transition: none; }

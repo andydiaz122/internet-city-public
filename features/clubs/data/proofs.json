@@ -1,0 +1,1179 @@
+{
+ "about": {
+  "what": "Ways to prove something to the door of a club in the internet city. The door does its own checking and believes nothing that the visitor's program says.",
+  "date": "2026-12-23",
+  "howToRead": {
+   "kind": "binding = the visitor controls something. fact = something is recorded about a name. both = one check gives both. people = members decide. A fact alone never opens a door: it needs a binding.",
+   "tie": "How well a binding holds a register to the visitor. record = same iD, same account, or reached at the telephone or street in the register. person = a member knows the person. name = the surname fits, a namesake passes. skill = two members heard the skill, nobody checked the name. The door shows this word.",
+   "verdict": "build first | build second | build later | by hand | wait | do not use alone | do not build",
+   "aboutLines": "Lines of JavaScript for the check itself, without the page. An estimate, except where status names a file that was run.",
+   "askAgainAfterDays": "When the badge fades and the door asks again. A proposal."
+  },
+  "whatTheDoorKeeps": "yes or no, method, date, date of fading, and a hash (over club, method and the lasting number of the account). The hash stops one person from taking two seats and cannot be compared between two doors. The account name, the mail, the PDF and the register record are thrown away.",
+  "honestLimit": "The door is the computer of whoever opens it. To look for itself it has to learn the name of the account, the address of the website, the number or the signed lines of the mail. The visitor is told so before the knock. Only paper-code-in-town, member-vouching, live-exam and written-answer avoid this.",
+  "commonRules": [
+   "Addresses given by a visitor are read only through safeFetch and urlPolicy of the city.",
+   "The code is the first 80 bits of a hash of the public key that the visitor has for this place alone, 16 letters of base32. It has no window and may stay where it is: without the key, which signs for one club and one person at its door, it is of no use.",
+   "A code can be passed on to a real holder (relay). Defence: bound to a key, one seat per lasting number, and a plain sentence next to the code that says what it is for.",
+   "If a source does not answer, the door says \"not checked today\" and keeps the old badge until it fades. It never says \"refused\"."
+  ],
+  "licences": {
+   "ror": "CC0 (https://zenodo.org/records/25205091, opened)",
+   "crossref": "Bibliographic metadata: facts, not subject to copyright; own data CC0 (https://www.crossref.org/documentation/retrieve-metadata/, opened)",
+   "colorado_delaware_connecticut_washington": "Public Domain, Washington contractors ODC PDDL (description of each data set, opened)",
+   "act_australia": "CC BY 4.0 (description of the data set, opened)",
+   "orcid": "Terms for the public interface: non-commercial (https://info.orcid.org/public-client-terms-of-service/, opened)",
+   "new_york_attorneys": "No licence named; described as public information under 22 NYCRR 118 (opened)"
+  }
+ },
+ "methods": [
+  {
+   "id": "code-github",
+   "kind": "binding",
+   "verdict": "build first",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this GitHub account now. The age of the account and its public work can then be read as facts.",
+   "steps": [
+    "Visitor types the account name. Door accepts only letters, digits and hyphens, at most 39 characters.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor puts the code into the field \"Bio\" of the profile.",
+    "Door reads the address and looks for the whole code in \"bio\". It also reads \"created_at\", \"public_repos\" and the number \"id\".",
+    "Door keeps: yes or no, date, method, and a keyed hash of the number \"id\" (names can change hands, the number does not).",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://api.github.com/users/{name}",
+   "needsKey": false,
+   "cost": "0 dollars. 60 questions an hour for each internet address without a key, so 1,000 people take about 17 hours. The city already uses the same 60 questions for its GitHub page.",
+   "coverage": "People with a GitHub account. Share of all people: unknown.",
+   "forgery": "A cheat cannot compute this. He must buy or steal the account, or talk its owner into placing the code for him. A new account costs nothing, so the control alone is worth little: ask for age and for work in projects of other people.",
+   "reveals": "The account name and everything public on it. The same account shown at two doors links the two visits.",
+   "terms": "GitHub Terms of Service, section H: too many questions can end the access; GitHub decides what is too many. https://docs.github.com/en/site-policy/github-terms/github-terms-of-service (opened)",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Address answered 200 without a key on 23 Dec 2026 and carries the field \"bio\". The round trip with a placed code was not run, because that needs an account."
+  },
+  {
+   "id": "ssh-key-signature",
+   "kind": "binding",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor holds a private key whose public half stands on a GitHub account. Same strength as the code in the profile, but nothing is ever published.",
+   "steps": [
+    "Visitor types the account name.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor runs: printf %s \"CODE\" | ssh-keygen -Y sign -n city-club -f ~/.ssh/id_ed25519 and pastes the answer.",
+    "Door reads the public keys of the account from the address.",
+    "Door checks that the key inside the signature is one of them, that the purpose is \"city-club\", and that the signature fits the code.",
+    "Door keeps: yes or no, date, method, keyed hash of the account."
+   ],
+   "address": "https://github.com/{name}.keys",
+   "needsKey": false,
+   "cost": "0 dollars. This page is not part of the counted interface; its own limit is unknown.",
+   "coverage": "People who use GitHub over SSH. Share unknown. Useful for programmers only.",
+   "forgery": "The private key. A cheat can still pass the code to a real holder and ask for a signature; the purpose \"city-club\" stands in the command, so the holder can see what he signs.",
+   "reveals": "The account name to the door. Nothing to the public.",
+   "terms": "Public page of GitHub; same terms as above.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 22
+   },
+   "status": "Built and run on 23 Dec 2026 with a throwaway key made by ssh-keygen (clubs-work/sshsig.mjs): right key accepted; key not on the list, message of another club and other purpose refused. Tested with an Ed25519 and an RSA key. The page of keys answered 200 without a key."
+  },
+  {
+   "id": "code-bluesky",
+   "kind": "binding",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this Bluesky account now.",
+   "steps": [
+    "Visitor types the handle. Door turns it into the lasting number (did) with com.atproto.identity.resolveHandle.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor puts the code into the description of the profile.",
+    "Door reads the profile and looks for the code in \"description\"; it also reads \"createdAt\" and \"postsCount\".",
+    "Door keeps: yes or no, date, method, keyed hash of the did.",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor={handle}",
+   "needsKey": false,
+   "cost": "0 dollars. Limit not found.",
+   "coverage": "People with a Bluesky account. Share unknown.",
+   "forgery": "A cheat cannot compute this. He must buy or steal the account, or talk its owner into placing the code for him. New accounts cost nothing.",
+   "reveals": "The account and everything public on it.",
+   "terms": "Not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Both addresses answered 200 without a key on 23 Dec 2026. Round trip with a placed code not run."
+  },
+  {
+   "id": "code-mastodon",
+   "kind": "binding",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this account on this server. It says nothing more, because anybody can run a server and invent accounts, dates and counts on it.",
+   "steps": [
+    "Visitor types name@server. Door refuses server names that point into a home or office network (safeFetch and urlPolicy of the city do this).",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor puts the code into the profile text.",
+    "Door reads the account and looks for the code in \"note\" after removing the markup.",
+    "Door keeps: yes or no, date, method, keyed hash of name@server.",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://{server}/api/v1/accounts/lookup?acct={name}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "People with a Mastodon account. More useful where a university or a professional body runs the server itself, because then the server name is the fact.",
+   "forgery": "On an open server: nothing but a free account. On a server of a university: an account there, or the server itself.",
+   "reveals": "The account and its server.",
+   "terms": "Each server has its own. Not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Interface answered 200 without a key on 23 Dec 2026. Round trip not run."
+  },
+  {
+   "id": "code-orcid",
+   "kind": "binding",
+   "verdict": "build first",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this ORCID record now. It is the binding that the three facts below need (orcid-institution-asserted, authorship-crossref, dissertation-doi).",
+   "steps": [
+    "Visitor types the iD. Door checks its last character (ISO 7064, mod 11-2).",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor adds a public link in \"Websites & social links\" whose name is the code, or writes the code into the biography.",
+    "Door asks with the header Accept: application/json and looks in \"researcher-urls\" and \"biography\".",
+    "Door keeps: yes or no, date, method, keyed hash of the iD.",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://pub.orcid.org/v3.0/{iD}/person",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Researchers. Records with a verified institutional mail domain: about 2.9 million in September 2024, according to ORCID.",
+   "forgery": "A cheat cannot compute this. He must buy or steal the account, or talk its owner into placing the code for him. A new record costs nothing and can claim anything, so the control alone proves no degree.",
+   "reveals": "The iD, usually with real name and list of works. Strong link between doors.",
+   "terms": "ORCID Public Client Terms of Service cover the anonymous interface: non-commercial use only, not in connection with a product that earns money, no constant polling. https://info.orcid.org/public-client-terms-of-service/ (opened). A world that takes money needs another way.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 35
+   },
+   "status": "Address answered 200 without a key on 23 Dec 2026. Round trip not run."
+  },
+  {
+   "id": "code-own-website",
+   "kind": "binding",
+   "verdict": "build first",
+   "askAgainAfterDays": 180,
+   "proves": "The visitor can change a file on this website.",
+   "steps": [
+    "Visitor types the address of the site.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor puts the code into the file /.well-known/city-door.txt or into a tag <meta name=\"city-door\" content=\"CODE\">.",
+    "Door reads this file and then the first page through safeFetch (8 seconds and at most 400,000 bytes each) and compares.",
+    "Door follows no redirect: only the host that was named is asked. Otherwise a site that forwards everything could pass for another, and the knocker could send the computer at the door anywhere.",
+    "Door keeps: yes or no, date, method, keyed hash of the host."
+   ],
+   "address": "https://{host}/.well-known/city-door.txt",
+   "needsKey": false,
+   "cost": "0 dollars for the door. The visitor already pays for the site, or uses a free one.",
+   "coverage": "People and firms with their own site.",
+   "forgery": "Break into the site, or be one of several people who can edit it.",
+   "reveals": "The site, and through it often name and address.",
+   "terms": "None: the visitor invites the door.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 20
+   },
+   "status": "Not run against a real site. It uses only functions the city already has (server/fetch.mjs, server/urlPolicy.mjs)."
+  },
+  {
+   "id": "domain-dns-txt",
+   "kind": "binding",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor can change the name records of this domain. That is stronger than a file on the site: it is the owner or the network administrator.",
+   "steps": [
+    "Visitor types the domain.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor sets a TXT record at _city-door.{domain} with the code.",
+    "Door asks with dns.resolveTxt and compares.",
+    "For \"in business since\": door reads the first registration date from RDAP and says that this is the age of the name, not of the firm.",
+    "Door keeps: yes or no, date, method, keyed hash of the domain."
+   ],
+   "address": "DNS, record _city-door.{domain}; age: https://rdap.org/domain/{domain}",
+   "needsKey": false,
+   "cost": "0 dollars for the door. A domain costs its owner a yearly fee.",
+   "coverage": "Owners of a domain. RDAP did not answer for .edu names on 23 Dec 2026.",
+   "forgery": "Access to the account at the registrar. An old domain can be bought, so its age is weak.",
+   "reveals": "The domain.",
+   "terms": "DNS is public. Terms of rdap.org not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 15
+   },
+   "status": "dns.resolveTxt works in Node 22 (used here for DKIM and for _atproto records). Round trip with an own domain not run."
+  },
+  {
+   "id": "domain-page-university",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 180,
+   "proves": "Somebody at this university lets the visitor write on a page under its domain. It does not say in which role: student, staff, guest or alumnus.",
+   "steps": [
+    "Visitor gives the address of a personal page, for example a staff page that they can edit.",
+    "Door takes the host and asks ROR which organisation has this domain. Type must contain \"education\".",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor writes the code on the page.",
+    "Door reads the page through safeFetch and compares.",
+    "Door shows to the founder: name of the organisation from ROR, words \"has a page there\", never \"is a professor there\"."
+   ],
+   "address": "https://api.ror.org/v2/organizations?query.advanced=domains:{domain}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "People with an editable page at a university. In ROR the field \"domains\" is filled for some organisations only; how many was not measured.",
+   "forgery": "An account at the university, an old account that was never closed, or a page that lets anybody write (wiki, comment field). Refuse hosts with open wikis by hand.",
+   "reveals": "University, page, usually the name.",
+   "terms": "ROR data: CC0 (https://zenodo.org/records/25205091, opened).",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 40
+   },
+   "status": "ROR answered 200 without a key on 23 Dec 2026 and gave MIT for mit.edu. Round trip not run."
+  },
+  {
+   "id": "domain-page-firm",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 180,
+   "proves": "The firm's own website names a person, and the visitor can change that page or a page next to it.",
+   "steps": [
+    "As above with a page of a firm, for example the team page.",
+    "If the visitor cannot edit the page: use dkim-mail with the same domain instead, and let the founder compare the name in the mail with the name on the page.",
+    "Door never says \"works there\" by itself; it says \"a page of this domain carried the code on this date\"."
+   ],
+   "address": "the page the visitor names",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Small firms and offices; in large firms nobody can edit the page for this purpose.",
+   "forgery": "Register a domain that looks like the firm. The door must show the domain in plain letters and mark names younger than one year.",
+   "reveals": "Firm, page, name.",
+   "terms": "None: the visitor invites the door.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Not run against a real firm."
+  },
+  {
+   "id": "bluesky-domain-handle",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 90,
+   "proves": "The owner of a domain gave this name to this Bluesky account, for example name.newspaper.com. With the code in the same profile: the visitor is that account.",
+   "steps": [
+    "Do code-bluesky first.",
+    "Door reads the TXT record _atproto.{handle}, or the file https://{handle}/.well-known/atproto-did. It must name the same did.",
+    "Door reads https://plc.directory/{did}. The list \"alsoKnownAs\" must contain at://{handle}. Both directions must fit.",
+    "Door shows the domain in plain letters."
+   ],
+   "address": "DNS _atproto.{handle} and https://plc.directory/{did}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Few people: only where an employer, university or newspaper hands out such names. Share unknown.",
+   "forgery": "A look-alike domain. Or the domain owner himself.",
+   "reveals": "Account and organisation.",
+   "terms": "Not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Checked on 23 Dec 2026 with a newspaper that uses its own domain as handle: both directions fit."
+  },
+  {
+   "id": "mastodon-verified-link",
+   "kind": "both",
+   "verdict": "build later",
+   "askAgainAfterDays": 180,
+   "proves": "A web page and a Mastodon account point to each other. The value comes from the page (for example a staff page), not from the green tick.",
+   "steps": [
+    "Do code-mastodon first.",
+    "Door reads the fields of the profile and takes the link.",
+    "Door does not believe \"verified_at\", which is only the word of that server. It reads the linked page itself through safeFetch and looks for a link with rel=\"me\" back to the profile.",
+    "Then the rule for the page applies (domain-page-university or domain-page-firm)."
+   ],
+   "address": "https://{server}/api/v1/accounts/lookup?acct={name} (fields[].value, fields[].verified_at)",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Unknown, probably small.",
+   "forgery": "Same as for the page. A home-made server can write any date into verified_at.",
+   "reveals": "Account and page.",
+   "terms": "Each server has its own.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "The fields were seen in a live answer on 23 Dec 2026. The backward link was not checked on a real page."
+  },
+  {
+   "id": "orcid-institution-asserted",
+   "kind": "fact",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The university or employer itself wrote this degree or job into the ORCID record, not the person.",
+   "steps": [
+    "Do code-orcid first.",
+    "Door reads /educations, /employments or /qualifications of the record.",
+    "Accept an entry only if all three hold: source.source-client-id is there; source.source-orcid is empty; source.assertion-origin-orcid is empty.",
+    "If source.assertion-origin-name is there, this organisation stands behind the entry; otherwise the client named in source.source-name.",
+    "The organisation behind the entry must be the one named in the entry, or a service that the club has put on its list.",
+    "Compare field and level by words in \"role-title\" and \"department-name\"; show them to the founder if unclear."
+   ],
+   "address": "https://pub.orcid.org/v3.0/{iD}/educations and /employments",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Small. In the one record looked at closely, 1 of 7 entries came from an organisation and 6 from the person. The share over all records was not measured.",
+   "forgery": "Access to the university's ORCID connection. The common mistake is on the door's side: entries that the person added with a search tool have a client as source, but the origin is the person.",
+   "reveals": "The iD, the institution, dates, role.",
+   "terms": "As code-orcid: non-commercial.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Fields seen in a live record on 23 Dec 2026; the third case (search tools) is described in the ORCID documentation on GitHub."
+  },
+  {
+   "id": "orcid-verified-public-email",
+   "kind": "fact",
+   "verdict": "build later",
+   "askAgainAfterDays": 180,
+   "proves": "ORCID sent a mail to this address and the person opened it. If the domain belongs to a university, the person had an account there at that time.",
+   "steps": [
+    "Do code-orcid first.",
+    "Visitor makes the mail address public for a moment.",
+    "Door reads /email and needs \"verified\": true and a domain that ROR gives to a university.",
+    "Door keeps only the domain, not the address. Visitor hides the address again."
+   ],
+   "address": "https://pub.orcid.org/v3.0/{iD}/email",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Under 5 percent of users show an address, according to ORCID. The verified domains alone, which more people show, are not in the public answer of version 3.0.",
+   "forgery": "An old address: \"verified\" has no end date.",
+   "reveals": "The mail address for a moment. dkim-mail reveals the same and is fresher.",
+   "terms": "As code-orcid: non-commercial.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 20
+   },
+   "status": "Field \"verified\" seen in the live interface on 23 Dec 2026."
+  },
+  {
+   "id": "authorship-crossref",
+   "kind": "fact",
+   "verdict": "build second",
+   "askAgainAfterDays": 1000,
+   "proves": "A publisher registered works on which this ORCID iD was confirmed by signing in at ORCID, not only typed in.",
+   "steps": [
+    "Do code-orcid first.",
+    "Door asks for works with this iD.",
+    "In every work, door finds the author with the same iD and needs \"authenticated-orcid\": true.",
+    "Rule of a club: at least N such works, in journals or on subjects that the founder names, and at least one older than two years."
+   ],
+   "address": "https://api.crossref.org/works?filter=orcid:{iD},has-authenticated-orcid:true",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "3,368,806 works carry a confirmed iD, 23,369,994 carry any iD, of 190,256,295 works (counted 23 Dec 2026). So most authors have no such work, above all older ones.",
+   "forgery": "A paper mill or a publisher that registers rubbish. Therefore ask for a named list of journals or let the founder look.",
+   "reveals": "iD and all works.",
+   "terms": "Bibliographic metadata are facts and not subject to copyright, abstracts are (https://www.crossref.org/documentation/retrieve-metadata/, opened).",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Address and field seen live on 23 Dec 2026."
+  },
+  {
+   "id": "authorship-openalex",
+   "kind": "fact",
+   "verdict": "do not use alone",
+   "askAgainAfterDays": 1000,
+   "proves": "A program at OpenAlex believes that these works belong to one author. That is a guess, not a statement of anybody.",
+   "steps": [
+    "Use it only to help the founder: subjects, number of works, years.",
+    "Never let it open a door by itself."
+   ],
+   "address": "https://api.openalex.org/authors/orcid:{iD}",
+   "needsKey": false,
+   "cost": "0 dollars for looking up one author; without a key 1,000 credits a day for other questions.",
+   "coverage": "Broad.",
+   "forgery": "None needed: the program itself mixes people. For the sample record it had 291 works against 228 in ORCID, and a university in another country that the ORCID record does not name.",
+   "reveals": "iD and works.",
+   "terms": "Not opened in this lane; see the lane on evidence.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 15
+   },
+   "status": "Answered 200 without a key on 23 Dec 2026."
+  },
+  {
+   "id": "dissertation-doi",
+   "kind": "fact",
+   "verdict": "build first",
+   "askAgainAfterDays": 3650,
+   "proves": "A university's repository registered a doctoral thesis and named this ORCID iD as its author.",
+   "steps": [
+    "Do code-orcid first.",
+    "Visitor gives the DOI of the thesis.",
+    "Door reads the record at DataCite. Needs: resourceTypeGeneral is Dissertation; one creator with the same iD; the client that registered it is on the list of university repositories.",
+    "Refuse places where anybody can upload (Zenodo, Figshare, OSF): the first hit in our test was such a place.",
+    "If the thesis carries no iD: the founder compares the name, and the door says \"name fits\", not \"proved\".",
+    "Bachelor and master theses are also called dissertations in places: look for the degree in the title page or description, or ask."
+   ],
+   "address": "https://api.datacite.org/dois/{doi}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "DataCite: 951,261 dissertations, 75,746 of them with an iD of the author. Crossref: 1,117,050 dissertations, share with iD not measured. Counted 23 Dec 2026. So: good for young doctors, poor for older ones.",
+   "forgery": "Access to the repository of a university.",
+   "reveals": "iD, title, name, university, year. It is a public record anyway.",
+   "terms": "Terms of DataCite not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Address and fields seen live on 23 Dec 2026. The list of university clients does not exist yet; build it from client names that ROR knows."
+  },
+  {
+   "id": "github-org-member",
+   "kind": "fact",
+   "verdict": "build second",
+   "askAgainAfterDays": 90,
+   "proves": "An organisation on GitHub accepted this account, and the person shows it.",
+   "steps": [
+    "Do code-github or ssh-key-signature first.",
+    "Door asks the address: answer 204 means yes, 404 means no or hidden.",
+    "The name of the organisation proves nothing by itself: anybody can found \"Harvard-Medical\". Accept only organisations that the founder names, or whose verified domain is known."
+   ],
+   "address": "https://api.github.com/orgs/{org}/public_members/{name}",
+   "needsKey": false,
+   "cost": "0 dollars; counts against the 60 questions an hour.",
+   "coverage": "Only people who made their membership public.",
+   "forgery": "An owner of the organisation lets the cheat in.",
+   "reveals": "Account and organisation.",
+   "terms": "As code-github.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 12
+   },
+   "status": "Both answers (204 and 404) seen live on 23 Dec 2026."
+  },
+  {
+   "id": "github-work-in-project",
+   "kind": "fact",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "Work of this account was taken into a project that belongs to other people.",
+   "steps": [
+    "Do code-github or ssh-key-signature first.",
+    "Founder names the projects, or a rule such as \"a project of somebody else with at least 100 stars\".",
+    "Door asks for commits of this author in the main line of this project.",
+    "Rule of a club: at least N commits, the first older than one year."
+   ],
+   "address": "https://api.github.com/repos/{owner}/{project}/commits?author={name}&per_page=100",
+   "needsKey": false,
+   "cost": "0 dollars; counts against the 60 questions an hour.",
+   "coverage": "People who work on open projects.",
+   "forgery": "The mail address in a commit can be invented, but only somebody with write access can put the commit into that project. In an own project a cheat can forge everything: never count own projects.",
+   "reveals": "Account and work.",
+   "terms": "As code-github.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Commit interface answered 200 on 23 Dec 2026."
+  },
+  {
+   "id": "github-commit-signature",
+   "kind": "binding",
+   "verdict": "do not build",
+   "askAgainAfterDays": 365,
+   "proves": "GitHub found that a commit was signed with a key that stands on this account.",
+   "steps": [
+    "Visitor puts the code into a commit message, signs it and pushes it.",
+    "Door reads commit.verification: verified, reason, and compares the message with the code.",
+    "Trap, from memory and not checked here: commits made in the browser are signed by GitHub's own key and also count as verified."
+   ],
+   "address": "https://api.github.com/repos/{owner}/{project}/commits/{sha}",
+   "needsKey": false,
+   "cost": "0 dollars; counts against the 60 questions an hour.",
+   "coverage": "People who sign commits. Share unknown.",
+   "forgery": "Same as control of the account.",
+   "reveals": "Account; and it leaves a public commit for ever.",
+   "terms": "As code-github.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 20
+   },
+   "status": "Field seen live on 23 Dec 2026. ssh-key-signature gives the same and leaves no trace, so this one is not needed."
+  },
+  {
+   "id": "dkim-mail",
+   "kind": "both",
+   "verdict": "build first",
+   "askAgainAfterDays": 180,
+   "proves": "The mail server of this domain sent a mail with this code in the subject from this address a short time ago. So the visitor has a working mail account at this university, court, hospital or firm.",
+   "steps": [
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself. For a mail the place is not known beforehand, so a random word stands for it.",
+    "Visitor writes a mail FROM the address to be proved TO another mailbox of their own, with the code as subject and nothing in it. The city needs no mail server.",
+    "In the other mailbox the visitor opens \"show original\", copies the text and pastes it. Their own computer cuts everything that the signature does not cover, and the text as well: only the signed lines go to the door.",
+    "Door checks: From, Subject and Date stand there exactly once; the subject is the code and nothing else; a DKIM signature whose domain d= is the domain of the From address or its parent; all three are listed in h=; no length limit l=; date at most 48 hours old when the visitor tries it, 180 days at the door; the part before the @ is not noreply, info, support or the like.",
+    "Door reads the public key from DNS ({selector}._domainkey.{d}) and checks the signature. The hash of the body is checked where the whole mail is, at the visitor's computer.",
+    "The rule must name domains. Without this any mailbox would do, and the door refuses such a rule. A kind of place (education, healthcare, company and so on) could be asked from ROR; the city does not do that yet, and the door refuses a rule that names one.",
+    "Joined with a register, a mail could tie by NAME ONLY, and a namesake would pass. The city does not do that: a register is tied by register-callback or by a voucher.",
+    "Door keeps: yes or no, date, method, the domain, hash of the address."
+   ],
+   "address": "DNS, record {selector}._domainkey.{domain}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Everybody with a mail account at an organisation that signs with its own domain. A firm on Microsoft 365 that has only the starting address signs as name.onmicrosoft.com; own domains must be set up first (https://learn.microsoft.com/en-us/defender-office-365/email-authentication-dkim-configure, opened). Such mails fail. The large free providers prove nothing but a free account.",
+   "forgery": "An account at that domain, or the private key of its mail server. A cheat can ask a real holder to send the code. Two traps without any hacking: a cheat writes the code as subject to a professor who is on holiday, and the automatic answer carries it, signed by the university (so the subject must be the bare code, without \"Automatic reply:\"); or a web form of the university sends mail with a subject of his choice (so machine addresses are refused). Old keys that a provider publishes after use would make old mail worthless, so only fresh mail counts.",
+   "reveals": "The address at the moment of checking, and with it often the name. Role is not proved: students, staff, guests and alumni can look the same.",
+   "terms": "None: the visitor brings his own mail. The employer may forbid private use of the account; say so on the page.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 62
+   },
+   "status": "Built and run on 23 Dec 2026. The rules of the door (clubs-work/mail-proof.mjs, 26 lines): 19 of 19 made-up mails judged right, 2 genuine and 17 forged. The signature check (clubs-work/dkim.mjs, 36 lines) also ran with 3 real public mails from a mailing list: all 3 accepted. With a changed subject 2 were refused; the third stayed valid because its sender does not sign the subject, which is why the door must look into h=. Withdrawn keys seen: 3 old selectors of Gmail are empty now."
+  },
+  {
+   "id": "signed-pdf-diploma",
+   "kind": "fact",
+   "verdict": "build later",
+   "askAgainAfterDays": 3650,
+   "proves": "The PDF was signed by the holder of this certificate and nothing was changed since. If the certificate names a university or its diploma service: the diploma is genuine. It does not prove that the visitor is the person on it.",
+   "steps": [
+    "Visitor drops the PDF on his own page. The file goes to the door only for the check and is not stored.",
+    "Door finds /ByteRange and /Contents of the last signature. The byte range must begin at 0, leave out only the signature, and end at the end of the file. Text added later means refused.",
+    "Door reads the CMS packet inside /Contents: hash of the covered bytes must equal the attribute messageDigest, and the signature over the attributes must fit the certificate of the signer.",
+    "Door follows the chain of certificates with crypto.X509Certificate up to a root that is on its own list. Dates must hold for the time of signing; without a trusted time stamp the door takes the date of today.",
+    "Door shows the founder the name of the signer from the certificate, and the name, degree and year that the visitor typed. The founder sees the PDF only if the visitor allows it.",
+    "Bind it to the visitor: name on the diploma against the name in a dkim-mail or a register-callback."
+   ],
+   "address": "none: the file is checked in the door itself",
+   "needsKey": false,
+   "cost": "0 dollars for the door. Some universities charge the graduate for the file; prices not looked up.",
+   "coverage": "Unknown and uneven. Seen on pages: Augusta University writes that each of its electronic diplomas is digitally signed by CeCredential Trust; the University of Michigan writes that its electronic diploma is a signed and certified PDF; CeCredential names Adobe's certified document service. My eQuals (Australia and New Zealand, all public universities) writes \"tamper-evident\"; whether the PDF itself is signed was not found. European Digital Credentials carry an electronic seal of the institution, in a format of their own. MIT gives a Blockcerts file, not a signed PDF.",
+   "forgery": "The private key of the university or of its service. Or a genuine diploma of somebody else with the same name.",
+   "reveals": "Name, degree, date, sometimes student number. More than the club needs. orcid-institution-asserted or dkim-mail reveal less.",
+   "terms": "The list of roots that Adobe trusts was not readable (403). The door needs its own short list of roots, kept by hand.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 120
+   },
+   "status": "A first checker of 40 lines was built and run on 23 Dec 2026 (clubs-work/pdfsig.mjs) with a made-up diploma under a made-up chain of three certificates: genuine accepted; one letter changed, text added at the end, unknown root, and five years later all refused; an independent program (pdfsig from poppler) agreed on the genuine one. NOT tested: a real diploma, time stamps, RSA-PSS, several signatures, withdrawn certificates. Node has no function for CMS packets, so that part is our own code."
+  },
+  {
+   "id": "open-badge-2",
+   "kind": "fact",
+   "verdict": "build later",
+   "askAgainAfterDays": 365,
+   "proves": "The website of an issuer still says today that this badge belongs to this mail address.",
+   "steps": [
+    "Visitor gives the address of the badge (\"assertion\").",
+    "Door reads it through safeFetch. Needs: verification type HostedBadge or hosted; the address of the document is its own \"id\"; no \"revoked\"; \"expires\" not passed.",
+    "Door reads the badge class and the issuer from the links. All three must lie on the host of the issuer.",
+    "Door computes sha256 of (mail address + salt) and compares it with recipient.identity. The mail address comes from a dkim-mail of the same visitor, never from a typed field.",
+    "The issuer must be on the list of the club."
+   ],
+   "address": "the address of the badge",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Holders of badges from course platforms. Share unknown.",
+   "forgery": "Anybody can be an issuer on his own website, so the list of issuers is the whole security.",
+   "reveals": "Mail address, badge, issuer.",
+   "terms": "Specification opened: https://www.imsglobal.org/sites/default/files/Badges/OBv2p0Final/index.html",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 50
+   },
+   "status": "Specification read; no live badge checked."
+  },
+  {
+   "id": "open-badge-3",
+   "kind": "fact",
+   "verdict": "build later",
+   "askAgainAfterDays": 365,
+   "proves": "An issuer signed the statement that this person reached this achievement.",
+   "steps": [
+    "Visitor gives the file (.jwt, .json, or a PNG or SVG picture with the text inside).",
+    "If it is a signed token (three parts with points): the algorithm must be RS256 or ES256, taken from the door's own list and never from the token alone.",
+    "Door fetches the key from the address in \"kid\". This address must lie on the domain of the issuer. A key that only stands inside the token (\"jwk\") proves nothing about who the issuer is.",
+    "Check signature, validFrom, validUntil and credentialStatus.",
+    "If it is the other form (proof inside the JSON, for example eddsa-rdfc-2022): refuse with a clear sentence. That form needs a sorting of RDF data which Node does not have.",
+    "Issuer on the list of the club; person bound through a dkim-mail (identityHash) or a key."
+   ],
+   "address": "the address in \"kid\" of the token",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Small today; not measured.",
+   "forgery": "Any website can issue. The list of issuers is the whole security.",
+   "reveals": "What the badge says; often the mail address.",
+   "terms": "Specification opened: https://www.imsglobal.org/spec/ob/v3p0/",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 60
+   },
+   "status": "The signature part was tested with other tokens (see sd-jwt). No live badge checked."
+  },
+  {
+   "id": "w3c-vc-2",
+   "kind": "fact",
+   "verdict": "build later",
+   "askAgainAfterDays": 365,
+   "proves": "The same as open-badge-3, for any kind of statement. It is a common envelope, not a source of truth.",
+   "steps": [
+    "As open-badge-3. Accept only the forms that are secured as a signed token (JOSE) or SD-JWT."
+   ],
+   "address": "https://www.w3.org/TR/vc-data-model-2.0/",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Unknown.",
+   "forgery": "As open-badge-3.",
+   "reveals": "Everything in the document, unless it is an SD-JWT.",
+   "terms": "W3C Recommendation of 15 May 2025 (opened).",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 60
+   },
+   "status": "Specification opened; no live credential checked."
+  },
+  {
+   "id": "sd-jwt",
+   "kind": "both",
+   "verdict": "build later",
+   "askAgainAfterDays": 365,
+   "proves": "An issuer signed a list of statements, and the visitor shows only some of them, together with a fresh signature by the key that belongs to the document.",
+   "steps": [
+    "Door gives a fresh random number and its own name.",
+    "Wallet of the visitor answers with issuer token, chosen statements and a key-binding token.",
+    "Door checks the token of the issuer, the hash of every shown statement, then the key-binding token: number, name of the door, time, and hash of what was shown.",
+    "Issuer on the list of the club; its key from its own domain."
+   ],
+   "address": "none for the check; the key lies at the issuer",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Almost nobody has a diploma in this form today. The European wallets are meant to use it; not opened here.",
+   "forgery": "The key of the issuer, or the key in the wallet of the visitor.",
+   "reveals": "Only the chosen statements. This is the best form for the city: the door can learn \"doctorate in statistics\" and no name.",
+   "terms": "RFC 9901, November 2025 (opened).",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 40
+   },
+   "status": "Built and run on 23 Dec 2026 (clubs-work/sdjwt.mjs, 26 lines): all 8 examples printed in RFC 9901 verify; the 3 with key binding are accepted for the right door and refused with a wrong number. No real wallet tested."
+  },
+  {
+   "id": "digital-credentials-api-mdl",
+   "kind": "both",
+   "verdict": "wait",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor holds a driving licence or identity card in the phone; the door can ask for single fields, for example \"over 18\".",
+   "steps": [
+    "Page calls navigator.credentials.get() with a request for one field.",
+    "Phone asks the person and answers with an encrypted, signed packet.",
+    "Door decrypts and checks the chain up to the root of the state."
+   ],
+   "address": "https://developer.chrome.com/blog/digital-credentials-api-shipped",
+   "needsKey": true,
+   "cost": "Money: none found. Work: registration with Google with test videos and a certificate; Apple gives a right per app on request and wants a privacy policy.",
+   "coverage": "Chrome since version 141, Safari 26; licences only from states that take part. Share unknown.",
+   "forgery": "The phone and face or finger of the holder.",
+   "reveals": "With one field: one bit. But it proves age or name, never a profession.",
+   "terms": "A world that anybody runs at home cannot register everywhere. That breaks the rule \"without keys or contracts\".",
+   "buildable": {
+    "withNodeOnly": false,
+    "aboutLines": 400
+   },
+   "status": "Documentation opened on 23 Dec 2026: Google asks a \"Relying Party\" to pass a sandbox, record a video and go live by registration; Apple describes a request for an app. Whether Apple lets a plain website ask without registration was not found. Node has no function for the packets (CBOR, COSE)."
+  },
+  {
+   "id": "npi-registry",
+   "kind": "fact",
+   "verdict": "build first",
+   "askAgainAfterDays": 90,
+   "proves": "A person with this name is registered in the United States as a provider of health care, with this field (\"taxonomy\"), state and licence number as given by the person.",
+   "steps": [
+    "Visitor types the ten-digit number. Door checks the last digit.",
+    "Door asks the address. result_count must be 1, enumeration_type NPI-1, status A.",
+    "Door compares the field code with the list of the club, for example 207R00000X for internal medicine.",
+    "A register shows that such a person exists. It does not show that the visitor is this person. Names and numbers in it are public, so anybody can type them. Always join it with a binding: register-callback (same record), member-vouching (a member knows the person), dkim-mail (only the name fits) or live-exam (only the skill was heard).",
+    "Bind: register-callback with the practice telephone or address from the record. Weaker: a voucher. Weakest, and not built: dkim-mail from a place of health care with the same surname; a namesake would pass."
+   ],
+   "address": "https://npiregistry.cms.hhs.gov/api/?version=2.1&number={npi}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Everybody in the US who bills for health care. Not only physicians: also nurses, therapists, dentists. Other countries: none.",
+   "forgery": "For the fact: nothing, the numbers are public. That is why it never opens a door alone.",
+   "reveals": "Name, address and telephone of the practice, sex, field. The door throws all of it away after the check.",
+   "terms": "Public record of a US agency; its terms were not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Answered 200 without a key on 23 Dec 2026; an unknown number gives result_count 0. The licence number in it is what the person wrote; it is no proof of a valid licence. For that use state-licence-open-data."
+  },
+  {
+   "id": "bar-register",
+   "kind": "fact",
+   "verdict": "build first",
+   "askAgainAfterDays": 90,
+   "proves": "New York: a person with this name and registration number is a registered attorney, with year of admission, law school, firm, telephone and status.",
+   "steps": [
+    "Visitor types the registration number.",
+    "Door asks the address of New York. Good are \"Currently registered\" and \"Due to reregister within 30 days of birthday\". Not good: Suspended, Delinquent, Resigned, Disbarred, Deceased and others.",
+    "A register shows that such a person exists. It does not show that the visitor is this person. Names and numbers in it are public, so anybody can type them. Always join it with a binding: register-callback (same record), member-vouching (a member knows the person), dkim-mail (only the name fits) or live-exam (only the skill was heard).",
+    "Bind: register-callback with the telephone or street from the record, or a voucher. The register names the firm but not its domain, so a mail ties by name only.",
+    "Other states: the founder looks the person up by hand on the page of the bar, as every client may. The program only shows the link. It does not read those pages by machine."
+   ],
+   "address": "https://data.ny.gov/resource/eqw2-r5nb.json?registration_number={number}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "New York: 436,443 rows on 23 Dec 2026, of them 292,021 currently registered and 44,609 due to register again. No other US state with an open interface for lawyers was found in this lane.",
+   "forgery": "For the fact: nothing, the numbers are public.",
+   "reveals": "Name, firm, telephone, law school.",
+   "terms": "New York: open data page, \"public information pursuant to 22 NYCRR 118\", no licence named. Indiana forbids robots and anything but a normal browser (https://www.in.gov/courts/policies/tou-roll-of-attorneys). District of Columbia forbids commercial use of member data (https://dcbar.org/terms-conditions). California: no clause about robots found on the page of terms; its robots.txt closes only some paths. Illinois: terms exist, page not found. Connecticut: blocked by a wall (403). Washington State: endless redirect, not read. Florida: robots.txt closes only /private/; terms not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 20
+   },
+   "status": "New York answered 200 without a key on 23 Dec 2026 with fields name, company, street, phone, status, updated the same day."
+  },
+  {
+   "id": "state-licence-open-data",
+   "kind": "fact",
+   "verdict": "build first",
+   "askAgainAfterDays": 90,
+   "proves": "A person with this name holds a licence of this trade in this state, with status and dates: nurses, physicians, engineers, architects, accountants, electricians, plumbers.",
+   "steps": [
+    "Visitor types state, trade and licence number.",
+    "Door asks the open data page of the state. Licence and status must be on the list of the rule word by word (\"Active\", in Connecticut also \"ACTIVE IN RENEWAL\"); end date in the future.",
+    "A register shows that such a person exists. It does not show that the visitor is this person. Names and numbers in it are public, so anybody can type them. Always join it with a binding: register-callback (same record), member-vouching (a member knows the person), dkim-mail (only the name fits) or live-exam (only the skill was heard).",
+    "Bind: in Connecticut a letter to the street in the register (register-callback). Colorado, Delaware, Washington and the Australian Capital Territory give no street and no telephone, so there only a voucher, a mail (name only) or live-exam (skill only) is left. The door shows how strong the tie is."
+   ],
+   "address": "https://data.colorado.gov/resource/7s5z-vewr.json ; https://data.delaware.gov/resource/pjnv-eaih.json ; https://data.ct.gov/resource/ngch-56tr.json ; https://data.wa.gov/resource/qxh8-f4bd.json ; https://www.data.act.gov.au/resource/piuu-cqvu.json",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Active licences on 23 Dec 2026. Colorado: 91,364 registered nurses, 29,219 physicians, 33,650 engineers, 16,731 accountants, 10,870 journeyman and 6,852 master electricians. Connecticut: 12,745 engineers (active or active in renewal), 6,400 electricians (unlimited journeyperson, active). Delaware: 2,095 journeyperson and 1,710 master electricians. More than half of all rows are ended licences: Colorado holds 143,809 expired nurses. Delaware files 12,337 expired permits of house owners under \"Electrical Examiners\". So the rule must name licence and status word by word. Other states: not searched.",
+   "forgery": "For the fact: nothing, the numbers are public.",
+   "reveals": "Name, town, licence.",
+   "terms": "Colorado, Delaware, Connecticut and Washington (health): \"Public Domain\" in the description of each data set. Washington (contractors): ODC Public Domain Dedication. Australian Capital Territory: CC BY 4.0, so name the source.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 60
+   },
+   "status": "All five answered 200 without a key on 23 Dec 2026."
+  },
+  {
+   "id": "register-callback",
+   "kind": "binding",
+   "verdict": "build first",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor can be reached at the telephone or postal address that the official register gives for this person. This turns a fact into a proof.",
+   "steps": [
+    "Do npi-registry, bar-register or another register with a telephone or an address first.",
+    "The door makes a code by chance, 16 letters long. It names no club and is good for 10 days.",
+    "By telephone: founder calls the number FROM THE REGISTER, never a number that the visitor gives, asks for the person, and the person reads the code aloud.",
+    "By letter: founder posts a letter with the code to the address from the register. The visitor types it at the door.",
+    "Founder presses \"right\" or \"wrong\". The door stores that a human checked it, and which way."
+   ],
+   "address": "telephone or post",
+   "needsKey": false,
+   "cost": "Telephone: about 3 minutes of the founder (estimate). Letter in the US: 0.82 dollars for a stamp, so 820 dollars per 1,000 people, paid by the founder or by the applicant. https://www.usps.com/ship/first-class-mail.htm (opened)",
+   "coverage": "Registers with telephone or street: NPI, New York attorneys, Connecticut licences (street only).",
+   "forgery": "Somebody inside that office who answers the telephone or opens the post.",
+   "reveals": "Name and place of work to the founder. The office learns that somebody called: say only \"a call about a registration code\".",
+   "terms": "None found. Do not use the numbers for anything else.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Not tried. The fields were seen live on 23 Dec 2026: telephone and address in NPI and New York, street in Connecticut; none in Colorado, Delaware and Washington (health)."
+  },
+  {
+   "id": "faa-airmen",
+   "kind": "fact",
+   "verdict": "by hand",
+   "askAgainAfterDays": 365,
+   "proves": "A person with this name holds a pilot certificate of the United States, with level and ratings.",
+   "steps": [
+    "Founder opens the page of the FAA and types the name, as anybody may.",
+    "The page is public, so asking for something that stands on it proves nothing. The tie comes from a voucher or from live-exam by another pilot of the club.",
+    "A register shows that such a person exists. It does not show that the visitor is this person. Names and numbers in it are public, so anybody can type them. Always join it with a binding: register-callback (same record), member-vouching (a member knows the person), dkim-mail (only the name fits) or live-exam (only the skill was heard)."
+   ],
+   "address": "https://amsrvs.registry.faa.gov/airmeninquiry/",
+   "needsKey": false,
+   "cost": "0 dollars; about 5 minutes of the founder (estimate).",
+   "coverage": "US certificates. People who asked for it are left out of the file for download, and that file has no certificate numbers.",
+   "forgery": "Knowing the name.",
+   "reveals": "Name and ratings.",
+   "terms": "A form for people. No interface for programs was found, so the program does not fill it in.",
+   "buildable": {
+    "withNodeOnly": false,
+    "aboutLines": 0
+   },
+   "status": "Pages opened on 23 Dec 2026; the form was not used."
+  },
+  {
+   "id": "professional-engineer",
+   "kind": "fact",
+   "verdict": "build second",
+   "askAgainAfterDays": 90,
+   "proves": "A person with this name holds a licence as professional engineer in this state.",
+   "steps": [
+    "Use state-licence-open-data with the trade PE (Colorado), PROFESSIONAL ENGINEER (Connecticut) or the Engineers Public Register (Australian Capital Territory).",
+    "Bind as there: letter in Connecticut, otherwise voucher or live-exam."
+   ],
+   "address": "as state-licence-open-data",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Active: Colorado 33,650, Connecticut 12,745. Other states not searched. The national body NCEES was not opened.",
+   "forgery": "For the fact: nothing.",
+   "reveals": "Name, town, licence.",
+   "terms": "As state-licence-open-data.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 10
+   },
+   "status": "Rows counted live on 23 Dec 2026."
+  },
+  {
+   "id": "code-lichess",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 180,
+   "proves": "The visitor controls this Lichess account; the account has these ratings, this age, and maybe a title.",
+   "steps": [
+    "Visitor types the name.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor puts the code into the biography of the profile.",
+    "Door reads \"profile.bio\" for the code, then \"perfs.rapid.rating\" and \"perfs.classical.rating\" with the number of games (\"games\", at least 50) and without the mark \"prov\" (still uncertain), \"createdAt\", \"title\".",
+    "Door refuses accounts with \"tosViolation\" or \"disabled\".",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://lichess.org/api/user/{name}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Players on Lichess.",
+   "forgery": "A chess program can earn the rating, a friend can lend the account. For a club that is enough; for a title ask FIDE and a live game.",
+   "reveals": "Account and all games.",
+   "terms": "The pages with terms and documentation stand behind a robot check (403), so they were not read. Ask rarely.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 30
+   },
+   "status": "Answered 200 without a key on 23 Dec 2026 with \"title\", \"perfs\", \"createdAt\". \"bio\" and \"prov\" were seen too. \"tosViolation\" and \"disabled\" are from memory and were not seen in the samples."
+  },
+  {
+   "id": "fide-rating",
+   "kind": "fact",
+   "verdict": "build second",
+   "askAgainAfterDays": 90,
+   "proves": "The world chess federation lists a player with this number, title, rating and federation.",
+   "steps": [
+    "Visitor types the FIDE number.",
+    "Door asks Lichess, which keeps a copy of the list, or reads the monthly list of FIDE.",
+    "A register shows that such a person exists. It does not show that the visitor is this person. Names and numbers in it are public, so anybody can type them. Always join it with a binding: register-callback (same record), member-vouching (a member knows the person), dkim-mail (only the name fits) or live-exam (only the skill was heard).",
+    "Bind: a title on a Lichess account that the visitor controls (code-lichess), or a live game with a member."
+   ],
+   "address": "https://lichess.org/api/fide/player/{number} ; list: https://ratings.fide.com/download_lists.phtml",
+   "needsKey": false,
+   "cost": "0 dollars. The list of FIDE is 43.81 MB as text.",
+   "coverage": "Players with a FIDE number.",
+   "forgery": "For the fact: nothing.",
+   "reveals": "Name, year of birth, federation. Federation comes near to nationality: do not let clubs ask for it.",
+   "terms": "No terms found at FIDE; terms of Lichess not readable.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 15
+   },
+   "status": "Lichess answered 200 without a key on 23 Dec 2026. The list of FIDE is dated 22 Dec 2026 and was not downloaded."
+  },
+  {
+   "id": "race-results",
+   "kind": "fact",
+   "verdict": "by hand",
+   "askAgainAfterDays": 730,
+   "proves": "Somebody with this name finished this race in this time.",
+   "steps": [
+    "Visitor gives the public address of the result.",
+    "Founder looks at it. The program shows the link and does not read the page.",
+    "A register shows that such a person exists. It does not show that the visitor is this person. Names and numbers in it are public, so anybody can type them. Always join it with a binding: register-callback (same record), member-vouching (a member knows the person), dkim-mail (only the name fits) or live-exam (only the skill was heard).",
+    "For a running club this is enough together with one meeting or one talk."
+   ],
+   "address": "https://runsignup.com/Rest/races?format=json (list of races)",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Races whose organiser publishes results.",
+   "forgery": "The name of another runner. Little to gain.",
+   "reveals": "Name, age group, sex, town. Results often show health-near data; do not store them.",
+   "terms": "RunSignup: the programming interface is under an Apache licence, the content is not (https://runsignup.com/API, opened).",
+   "buildable": {
+    "withNodeOnly": false,
+    "aboutLines": 0
+   },
+   "status": "The list of races answered 200 without a key on 23 Dec 2026. The results were not asked for."
+  },
+  {
+   "id": "code-wikipedia",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this Wikipedia account; it has this many edits since this date.",
+   "steps": [
+    "Visitor types the name.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor writes the code on his own user page and saves.",
+    "Door checks that the last change of the page with the code was made by the same account: others may edit user pages.",
+    "Door reads \"editcount\" and \"registration\".",
+    "Visitor removes the code. It stays in the history of the page for ever: say so before."
+   ],
+   "address": "https://en.wikipedia.org/w/api.php?action=query&list=users&ususers={name}&usprop=editcount|registration|groups&format=json",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "Editors with an account.",
+   "forgery": "A cheat must buy or steal the account, or talk its owner into placing the code for him.",
+   "reveals": "The account and every edit, which can show interests and working hours.",
+   "terms": "Terms of the Wikimedia interface not opened in this lane.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 35
+   },
+   "status": "Address answered 200 without a key on 23 Dec 2026."
+  },
+  {
+   "id": "code-inaturalist",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this iNaturalist account; it has this many observations.",
+   "steps": [
+    "Visitor types the name.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor writes the code into the notes of one of his own observations. The profile text is not in the public answer, so it cannot be used.",
+    "Door reads this observation: the account must be the same, \"description\" must hold the code.",
+    "Door reads the account: observations_count, created_at, and refuses \"spam\" or \"suspended\".",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://api.inaturalist.org/v1/observations/{number} and https://api.inaturalist.org/v1/users/{id}",
+   "needsKey": false,
+   "cost": "0 dollars.",
+   "coverage": "People who record plants and animals there.",
+   "forgery": "A cheat must buy or steal the account, or talk its owner into placing the code for him. Observations can be uploaded from pictures of others.",
+   "reveals": "Account and places of the observations, which can show the home. The door reads only the count.",
+   "terms": "Not opened.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Both answered 200 without a key on 23 Dec 2026. Seen: the account has no field for the profile text; the observation has \"description\". Round trip not run."
+  },
+  {
+   "id": "code-stackexchange",
+   "kind": "both",
+   "verdict": "build second",
+   "askAgainAfterDays": 365,
+   "proves": "The visitor controls this Stack Exchange account; it has this reputation on this site.",
+   "steps": [
+    "Visitor gives the number of the account and the site.",
+    "The visitor's computer has a key of its own for this place. The code is a short hash of its public half, 16 letters long, always the same, and names no club. The knock brings the key and a signature for this club; the door works out the code itself.",
+    "Visitor puts the code into the field for the website address of the profile, as https://example.org/#CODE.",
+    "Door reads \"website_url\", \"reputation\", \"badge_counts\".",
+    "The code stays where it is until the door has looked, and can stay for the next door. Nobody else can use it."
+   ],
+   "address": "https://api.stackexchange.com/2.3/users/{id}?site={site}",
+   "needsKey": false,
+   "cost": "0 dollars; 300 questions a day for each internet address, so 1,000 people take four days.",
+   "coverage": "Active answerers on these sites.",
+   "forgery": "A cheat must buy or steal the account, or talk its owner into placing the code for him.",
+   "reveals": "Account and answers.",
+   "terms": "Limits opened: https://api.stackexchange.com/docs/throttle",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 25
+   },
+   "status": "Address answered 200 without a key on 23 Dec 2026."
+  },
+  {
+   "id": "nsc-degreeverify",
+   "kind": "fact",
+   "verdict": "do not build",
+   "askAgainAfterDays": 3650,
+   "proves": "The US clearing house confirms degree, school and date for a named person.",
+   "steps": [
+    "Applicant or founder orders it on the website and pays.",
+    "The founder reads the answer. The person must have agreed."
+   ],
+   "address": "https://www.studentclearinghouse.org/verify/",
+   "needsKey": true,
+   "cost": "19.95 dollars for one degree plus a surcharge of the school; 4.95 dollars for one enrolment. 1,000 people: at least 19,950 dollars.",
+   "coverage": "Schools that take part, United States.",
+   "forgery": "Degree of a namesake; needs the date of birth.",
+   "reveals": "Name, date of birth, degree, school.",
+   "terms": "Contract and account.",
+   "buildable": {
+    "withNodeOnly": false,
+    "aboutLines": 0
+   },
+   "status": "Prices read on 23 Dec 2026. Nothing ordered."
+  },
+  {
+   "id": "persona-stripe-identity",
+   "kind": "fact",
+   "verdict": "do not build",
+   "askAgainAfterDays": 3650,
+   "proves": "A firm compared an identity card with a face. It proves name and age, not a profession.",
+   "steps": [
+    "Person photographs card and face for the firm.",
+    "The door asks the firm with a key."
+   ],
+   "address": "https://stripe.com/identity ; https://withpersona.com",
+   "needsKey": true,
+   "cost": "Stripe: 1.50 dollars each, first 50 free, so 1,425 dollars per 1,000 people. Persona: from 250 dollars a month on a yearly contract, 500 included, then 1.50 dollars each, so about 1,000 dollars for 1,000 people in one month.",
+   "coverage": "Countries whose cards the firm reads.",
+   "forgery": "A borrowed card and a mask or a made-up video.",
+   "reveals": "Face, card, name, birthday to a firm. That breaks the promise that what the city learns stays with the visitor.",
+   "terms": "Contract and key.",
+   "buildable": {
+    "withNodeOnly": false,
+    "aboutLines": 0
+   },
+   "status": "Prices read on 23 Dec 2026. No account made."
+  },
+  {
+   "id": "member-vouching",
+   "kind": "people",
+   "verdict": "build first",
+   "askAgainAfterDays": 365,
+   "proves": "A member who has something to lose says: I know this person, and he or she is what the door asks for.",
+   "steps": [
+    "The member makes an invitation with one sentence: how I know this person. It works once and ends after 14 days.",
+    "A member can stand for three people at a time. Each place comes back after 90 days without trouble.",
+    "If the new member is excluded within 90 days, the voucher loses two of the three places for 90 days. If it happens three times, he cannot vouch any more. He is not excluded himself.",
+    "Everybody in the club sees who vouched for whom. Nobody outside sees it.",
+    "For clubs with a qualification: two vouchers, and at least one of them passed the door by a proof, not by vouching."
+   ],
+   "address": "none",
+   "needsKey": false,
+   "cost": "0 dollars; a few minutes of a member.",
+   "coverage": "Everybody who knows a member. It repeats the circle of the first five: say this in the club and keep a second way in.",
+   "forgery": "A member who lies or sells his places. The loss of places limits it to three before anybody notices.",
+   "reveals": "Nothing to the door except who knows whom. That is also personal: it stays in the club.",
+   "terms": "None.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 60
+   },
+   "status": "Model: Lobsters shows who invited whom and can take the right to invite away (https://lobste.rs/about, opened). The numbers three, 90 and 14 are proposals."
+  },
+  {
+   "id": "live-exam",
+   "kind": "people",
+   "verdict": "build first",
+   "askAgainAfterDays": 3650,
+   "proves": "Two members talked ten minutes with this person about the subject and found that he or she knows it.",
+   "steps": [
+    "The club keeps a list of 20 questions without a textbook answer, for example \"what do you look at first when ...\".",
+    "Two members and the visitor sit at a table in the city at a fixed time, by voice or in writing. The program draws three questions.",
+    "Each member decides alone: yes, no, or not sure. Two times yes opens the door. Otherwise one more talk with other members after 30 days.",
+    "Only the two answers are kept, with the names of the two members. No recording."
+   ],
+   "address": "none",
+   "needsKey": false,
+   "cost": "0 dollars; 2 times 10 minutes of members.",
+   "coverage": "Everybody, also people without any paper: craftsmen, self-taught people, people from countries without registers.",
+   "forgery": "A language model that whispers. In writing this cannot be seen; by voice it costs seconds of delay. Ask about own work, and ask again.",
+   "reveals": "What the person says.",
+   "terms": "None. Two people of different opinion must not become a taste test: the questions are the same for all.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 80
+   },
+   "status": "Not tried."
+  },
+  {
+   "id": "written-answer",
+   "kind": "people",
+   "verdict": "build first",
+   "askAgainAfterDays": 3650,
+   "proves": "The visitor gave 20 minutes and wrote 100 to 200 words on the present topic of the club. Two members read it without the name.",
+   "steps": [
+    "The door shows the topic and one good and one bad example.",
+    "Visitor writes; the text waits one night.",
+    "Two members read it without name and proofs: \"I would like to sit at a table with this person\", yes or no. A no needs a reason that the visitor sees.",
+    "The answer becomes the first message at the first table."
+   ],
+   "address": "none",
+   "needsKey": false,
+   "cost": "0 dollars; 2 times 2 minutes of members.",
+   "coverage": "Everybody who can write in the language of the club.",
+   "forgery": "A language model writes such a text in seconds. So this is a filter for effort and fit, not a proof of knowledge.",
+   "reveals": "What the visitor writes.",
+   "terms": "None.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 40
+   },
+   "status": "Not tried."
+  },
+  {
+   "id": "paper-code-in-town",
+   "kind": "both",
+   "verdict": "build first",
+   "askAgainAfterDays": 180,
+   "proves": "The visitor, or a friend, stood in front of this notice board this month. For a club of a town that is the right fact: it asks for presence, not for an address.",
+   "steps": [
+    "Founder prints a sheet with a short code and hangs it up in the library, bakery or school, with the permission of the house. New code every month.",
+    "Visitor types the code at the door.",
+    "Each code opens the door at most 20 times, so that a photo on the internet does little harm.",
+    "For parents: together with member-vouching. The door never asks for a child, a school class or a birthday."
+   ],
+   "address": "a wall",
+   "needsKey": false,
+   "cost": "A sheet of paper a month.",
+   "coverage": "Everybody in the town.",
+   "forgery": "A photo of the sheet. The limit of 20 and the change every month keep it small.",
+   "reveals": "That the visitor was in this town.",
+   "terms": "Permission of the house.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 15
+   },
+   "status": "Not tried."
+  },
+  {
+   "id": "founder-judgement",
+   "kind": "people",
+   "verdict": "build first",
+   "askAgainAfterDays": 3650,
+   "proves": "Nothing. The host says yes. Clubs may work this way, and the door says so openly.",
+   "steps": [
+    "Visitor writes two sentences.",
+    "Host answers within seven days, otherwise the door opens for a guest seat of 14 days.",
+    "Badge in the club: \"let in by the host\"."
+   ],
+   "address": "none",
+   "needsKey": false,
+   "cost": "0 dollars; one minute of the host.",
+   "coverage": "Everybody.",
+   "forgery": "Talking nicely.",
+   "reveals": "What the visitor writes.",
+   "terms": "None. This is where discrimination can hide: the door counts refusals and shows the host his own number; the visitor can report.",
+   "buildable": {
+    "withNodeOnly": true,
+    "aboutLines": 20
+   },
+   "status": "Not tried."
+  }
+ ]
+}

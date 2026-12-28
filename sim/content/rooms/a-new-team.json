@@ -1,0 +1,263 @@
+{
+  "format": "room/1",
+  "id": "a-new-team",
+  "title": "A new team",
+  "language": "en",
+  "invented": true,
+  "about": "Before you begin somewhere, you meet the two you would sit with. There used to be four of them.",
+  "purpose": "get-to-know",
+  "after": {"room": "more-money", "says": "A week later"},
+  "called": "the first day",
+  "does": ["listen"],
+  "for": ["first-day"],
+  "you": {
+    "seat": "the low chair by the window",
+    "role": "somebody who may be going to work with these two",
+    "task": "Find out whether you would like to work with them. They are doing the same with you.",
+    "seated": true
+  },
+  "place": {
+    "set": "meeting",
+    "about": "A small meeting room with a table and four chairs, one of them set low. A calendar with a lake on it, a wall with strokes and yellow notes, a plant that has had too much water, four hooks by the door with two coats. A Tuesday morning, half past ten.",
+    "hour": 10.5,
+    "noise": 0.15,
+    "listeners": 0
+  },
+  "people": [
+    "owen",
+    "ilse"
+  ],
+  "cast": {
+    "who-left": {
+      "old": "owen",
+      "new": "ilse"
+    }
+  },
+  "parts": [
+    {
+      "webs": [
+        "who-left"
+      ],
+      "begins": "who-left",
+      "seconds": 150
+    },
+    {
+      "webs": [
+        "who-left"
+      ],
+      "people": [
+        "ilse"
+      ],
+      "seconds": 80,
+      "cut": {
+        "text": "Owen is outside with the phone.",
+        "hour": 10.7
+      }
+    },
+    {
+      "webs": [
+        "who-left"
+      ],
+      "seconds": 235,
+      "cut": {
+        "text": "Three minutes later. All three of you again.",
+        "hour": 10.75
+      }
+    }
+  ],
+  "given": {
+    "stays-owen": false,
+    "nobody-told-them": false,
+    "fell-out": false,
+    "best-behaviour": false,
+    "asks-straight": false,
+    "letter-came": false
+  },
+  "moments": [
+    {
+      "id": "passed-over",
+      "times": 1,
+      "plain": true
+    }
+  ],
+  "toKnow": [
+    {
+      "who": "old",
+      "is": "whether you would say it when it gets too much",
+      "heard": [
+        "who-left/said-no-once",
+        "who-left/bad-at-no",
+        "who-left/says-out-loud",
+        "who-left/would-not-say",
+        "who-left/not-phone"
+      ],
+      "asked": [
+        "who-left/last-no",
+        "who-left/would-you-tell-me"
+      ]
+    },
+    {
+      "who": "new",
+      "is": "what you would change",
+      "heard": [
+        "who-left/would-change",
+        "who-left/slow-first"
+      ],
+      "asked": [
+        "who-left/throw-out-first",
+        "who-left/nobody-needed"
+      ]
+    }
+  ],
+  "guess": [
+    {
+      "count": "openings",
+      "ask": "How many moments will there be in which you could say something?"
+    }
+  ],
+  "asks": [
+    {
+      "id": "harder",
+      "ask": "What is harder for you?",
+      "choices": [
+        {
+          "id": "first-word",
+          "says": "To be the first to say something",
+          "set": {
+            "given.stays-owen": false
+          }
+        },
+        {
+          "id": "saying-no",
+          "says": "To say no",
+          "set": {
+            "given.stays-owen": true,
+            "parts": [
+              {
+                "webs": [
+                  "who-left"
+                ],
+                "begins": "who-left",
+                "seconds": 150
+              },
+              {
+                "webs": [
+                  "who-left"
+                ],
+                "people": [
+                  "owen"
+                ],
+                "seconds": 80,
+                "cut": {
+                  "text": "Ilse has gone for milk.",
+                  "hour": 10.7
+                }
+              },
+              {
+                "webs": [
+                  "who-left"
+                ],
+                "seconds": 235,
+                "cut": {
+                  "text": "Three minutes later. All three of you again.",
+                  "hour": 10.75
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "ask": "Which sentence do you not want to hear?",
+      "card": "dread"
+    }
+  ],
+  "vary": [
+    {
+      "id": "nobody-told-them",
+      "title": "Nobody has told them that you are coming",
+      "unwanted": true,
+      "set": {
+        "given.nobody-told-them": true
+      }
+    },
+    {
+      "id": "fell-out",
+      "title": "They have had words this morning",
+      "unwanted": true,
+      "set": {
+        "given.fell-out": true
+      }
+    },
+    {
+      "id": "best-behaviour",
+      "title": "They are on their best behaviour",
+      "set": {
+        "given.best-behaviour": true
+      }
+    },
+    {
+      "id": "owen-stays",
+      "title": "It is Owen who stays with you",
+      "set": {
+        "given.stays-owen": true,
+        "parts": [
+          {
+            "webs": [
+              "who-left"
+            ],
+            "begins": "who-left",
+            "seconds": 150
+          },
+          {
+            "webs": [
+              "who-left"
+            ],
+            "people": [
+              "owen"
+            ],
+            "seconds": 80,
+            "cut": {
+              "text": "Ilse has gone for milk.",
+              "hour": 10.7
+            }
+          },
+          {
+            "webs": [
+              "who-left"
+            ],
+            "seconds": 235,
+            "cut": {
+              "text": "Three minutes later. All three of you again.",
+              "hour": 10.75
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "owen-or-me",
+      "title": "One of them asks whose side you are on",
+      "set": {
+        "given.asks-straight": true
+      }
+    },
+    {
+      "id": "drilling",
+      "title": "Somebody is drilling next door",
+      "unwanted": true,
+      "set": {
+        "place.noise": 0.65
+      }
+    },
+    {
+      "id": "letter",
+      "title": "There is post from upstairs",
+      "set": {
+        "given.letter-came": true
+      }
+    }
+  ]
+}

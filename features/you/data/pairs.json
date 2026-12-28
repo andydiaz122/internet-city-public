@@ -1,0 +1,17 @@
+{
+ "version": "2026-12-23.1",
+ "note": "Ten pairs, both things from one shelf of the city, so the subject falls out and what is left is what kind of thing it is. The titles are invented. Which of the two stands first is drawn by lot for every visitor, so somebody who knows nothing can only toss a coin.",
+ "marks": { "make": "something to do yourself", "explain": "an explanation", "past": "a story from the past", "new": "something new", "pictures": "pictures", "reading": "something to read" },
+ "pairs": [
+  { "id": "pair-1", "shelf": "space", "things": [{ "text": "A new picture of a dying star", "marks": ["new", "pictures"] }, { "text": "Why the sky is dark at night", "marks": ["explain", "reading"] }] },
+  { "id": "pair-2", "shelf": "cooking", "things": [{ "text": "Bread in four steps", "marks": ["make", "reading"] }, { "text": "How pepper came over the sea", "marks": ["past", "reading"] }] },
+  { "id": "pair-3", "shelf": "engineering", "things": [{ "text": "A lamp from scrap wood, in pictures", "marks": ["make", "pictures"] }, { "text": "What holds a bridge up, in pictures", "marks": ["explain", "pictures"] }] },
+  { "id": "pair-4", "shelf": "history", "things": [{ "text": "One day in a harbour town, 1890", "marks": ["past", "reading"] }, { "text": "The same street, photographed for a hundred years", "marks": ["past", "pictures"] }] },
+  { "id": "pair-5", "shelf": "software", "things": [{ "text": "Write a small game this evening", "marks": ["make", "reading"] }, { "text": "What the new browsers can do", "marks": ["new", "reading"] }] },
+  { "id": "pair-6", "shelf": "art", "things": [{ "text": "Where blue paint once came from", "marks": ["past", "reading"] }, { "text": "Draw a hand in five lines", "marks": ["make", "pictures"] }] },
+  { "id": "pair-7", "shelf": "music", "things": [{ "text": "The records of this week", "marks": ["new", "reading"] }, { "text": "What makes a chord sound sad", "marks": ["explain", "reading"] }] },
+  { "id": "pair-8", "shelf": "film", "things": [{ "text": "The first trick shots", "marks": ["past", "pictures"] }, { "text": "What is new in the cinema", "marks": ["new", "pictures"] }] },
+  { "id": "pair-9", "shelf": "science", "things": [{ "text": "An experiment for the kitchen table", "marks": ["make", "reading"] }, { "text": "Why ice is slippery", "marks": ["explain", "reading"] }] },
+  { "id": "pair-10", "shelf": "design", "things": [{ "text": "The chairs of this year", "marks": ["new", "pictures"] }, { "text": "How to read a map", "marks": ["explain", "pictures"] }] }
+ ]
+}

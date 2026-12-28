@@ -1,0 +1,44 @@
+{
+  "format": "room/1",
+  "id": "a-first-date-with-ruben",
+  "title": "A first date with Ruben",
+  "language": "en",
+  "invented": true,
+  "about": "Dinner for two with a man who teaches frightened grown-ups to swim. When it goes quiet, he talks.",
+  "purpose": "get-to-know",
+  "called": "the date",
+  "for": ["first-date"],
+  "you": {"seat": "the chair that can see the door", "role": "yourself", "task": "Have dinner with somebody you hardly know. You owe each other nothing but the evening. Whether he would like a second one was drawn before your first word, like a card, and the talk hardly moves it.", "seated": true},
+  "place": {"set": "bar", "about": "The table for two at Ines's, the small bar on the square. A piano along the wall, a candle that leans, a cat on the bench outside. A weekday in late October, eight o'clock. You were here first. The door opens, and a man with an umbrella looks at your table.", "hour": 20, "noise": 0.25, "listeners": 0},
+  "people": [{"life": "ruben", "reacts": {"any": [], "joke": [], "news": [], "soft": [], "dry": [], "story": [], "object": []}}],
+  "cast": {"an-evening-with-ruben": {"teacher": "ruben"}, "the-call-at-ten": {"teacher": "ruben"}},
+  "parts": [
+    {"webs": ["an-evening-with-ruben"], "begins": "an-evening-with-ruben", "seconds": 240},
+    {"webs": ["an-evening-with-ruben"], "begins": "an-evening-with-ruben", "seconds": 250, "cut": {"text": "Twenty minutes later. The main course.", "hour": 20.7}},
+    {"webs": ["the-call-at-ten", "an-evening-with-ruben"], "begins": "the-call-at-ten", "seconds": 95, "cut": {"text": "Ten to ten.", "hour": 21.83}}
+  ],
+  "no": "ends",
+  "given": {"ruben-met-through-friends": false, "ruben-met-in-writing": false, "ruben-met-once": false, "ruben-was-late": false, "ruben-talks-about-her": false, "ruben-is-tired": false, "ruben-leaves-early": false, "ruben-had-a-good-day": false},
+  "guess": [{"count": "quiet-after", "ask": "After how many minutes will you have nothing left to say?"}],
+  "moments": [{"id": "short-answer", "times": 1}],
+  "asks": [
+    {"id": "how-you-met", "ask": "How did the two of you meet?", "choices": [
+      {"id": "in-writing", "says": "We wrote to each other for two weeks", "set": {"wish.base": 0.43, "given.ruben-met-in-writing": true}},
+      {"id": "through-friends", "says": "Friends thought we should", "set": {"wish.base": 0.58, "given.ruben-met-through-friends": true}},
+      {"id": "once", "says": "Five minutes, somewhere loud", "set": {"wish.base": 0.35, "given.ruben-met-once": true}}
+    ]},
+    {"id": "the-sentence", "ask": "Which question or sentence do you not want to hear tonight?", "card": "dread"},
+    {"id": "more-afraid-of", "ask": "What are you more afraid of?", "choices": [
+      {"id": "silence", "says": "Silence", "set": {"moments": [{"id": "short-answer", "times": 1}]}},
+      {"id": "too-much", "says": "Talking too much", "set": {"moments": [{"id": "praised", "times": 3}]}}
+    ]}
+  ],
+  "vary": [
+    {"id": "he-is-late", "title": "He is twenty minutes late", "set": {"given.ruben-was-late": true}},
+    {"id": "the-bar-is-full", "title": "The bar is full", "set": {"place.noise": 0.75}},
+    {"id": "he-has-had-a-good-day", "title": "He has had a good day", "set": {"given.ruben-had-a-good-day": true, "trust": {"ruben": 0.4}, "warmth": {"ruben": 0.2}}},
+    {"id": "he-talks-about-her", "title": "He keeps talking about the mother of his daughter", "unwanted": true, "set": {"given.ruben-talks-about-her": true}},
+    {"id": "he-is-tired", "title": "He is tired", "unwanted": true, "set": {"given.ruben-is-tired": true, "temper": {"ruben": {"talk": -0.3, "uptake": -0.2}}}},
+    {"id": "he-has-to-go", "title": "He has to go at half past nine", "unwanted": true, "set": {"given.ruben-leaves-early": true, "parts.1.seconds": 190, "parts.2.seconds": 60, "parts.2.cut": {"text": "Twenty past nine.", "hour": 21.33}}}
+  ]
+}

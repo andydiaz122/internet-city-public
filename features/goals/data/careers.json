@@ -1,0 +1,2143 @@
+{
+  "made": "2026-12-23",
+  "readMe": "Goal descriptions are examples. A missing share means no estimate is available here. Only US government sources are used for rates. The source index for a step points to its title, URL, year and licence.",
+  "sources": [
+    [
+      "NCES 2014-001rev, STEM attrition: college students' paths into and out of fields",
+      "https://nces.ed.gov/pubs2014/2014001rev.pdf",
+      2014,
+      0
+    ],
+    [
+      "BLS Occupational Outlook Handbook, accountants and auditors",
+      "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm",
+      null,
+      0
+    ],
+    [
+      "NCES Digest 2022, table 505.80",
+      "https://nces.ed.gov/programs/digest/d22/tables/dt22_505.80.asp",
+      2022,
+      0
+    ],
+    [
+      "NCES 2015-337, first five years of public school teachers",
+      "https://nces.ed.gov/pubs2015/2015337.pdf",
+      2015,
+      0
+    ],
+    [
+      "GAO-26-107320, air traffic control workforce",
+      "https://files.gao.gov/reports/GAO-26-107320/index.html",
+      2024,
+      0
+    ],
+    [
+      "BJS, state and local law enforcement training academies 2022",
+      "https://bjs.ojp.gov/document/slletar22st.pdf",
+      2022,
+      0
+    ],
+    [
+      "NSF Science and Engineering Indicators 2018, table 3-16",
+      "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/901/tables/tt03-16.pdf",
+      2018,
+      0
+    ],
+    [
+      "NCES Fast Facts, graduation rates",
+      "https://nces.ed.gov/fastfacts/display.asp?id=40",
+      2022,
+      0
+    ],
+    [
+      "NSF National Survey of College Graduates 2023 (NSF 25-322), table 1-3",
+      "https://ncses.nsf.gov/pubs/nsf25322/assets/data-tables/tables/nsf25322-tab001-003.pdf",
+      2025,
+      0
+    ],
+    [
+      "US Census Bureau, Business Formation Statistics, November 2026 release",
+      "https://www.census.gov/econ/bfs/pdf/bfs_current.pdf",
+      2026,
+      0
+    ],
+    [
+      "US Bureau of Labor Statistics, The Economics Daily, survival of establishments born in 2013",
+      "https://www.bls.gov/opub/ted/2024/34-7-percent-of-business-establishments-born-in-2013-were-still-operating-in-2023.htm",
+      2024,
+      0
+    ],
+    [
+      "National Endowment for the Arts, Artists in the Workforce brief, 2026, music majors",
+      "https://www.arts.gov/sites/default/files/a4-report-202606.pdf",
+      2026,
+      0
+    ],
+    [
+      "Federal Election Commission, 2023-24 congressional candidates, table 1",
+      "https://www.fec.gov/resources/campaign-finance-statistics/2024/tables/congressional/ConCand1_2024_24m.pdf",
+      2025,
+      0
+    ]
+  ],
+  "licences": [
+    [
+      "US government work, public domain in the US",
+      null
+    ]
+  ],
+  "careers": [
+    {
+      "id": "physician",
+      "name": "physician",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "doctor",
+        "medical doctor",
+        "MD",
+        "surgeon"
+      ],
+      "steps": [
+        {
+          "id": "premed-courses",
+          "name": "Finish the science courses",
+          "kind": "gate",
+          "gate": "course: grades",
+          "words": ""
+        },
+        {
+          "id": "send-application",
+          "name": "Apply at all",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "md-admission",
+          "name": "Get a place at a US medical school (MD)",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "medical-school",
+          "name": "Finish medical school",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "usmle-step-1",
+          "name": "Pass USMLE Step 1",
+          "kind": "gate",
+          "side": true,
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "usmle-step-2",
+          "name": "Pass USMLE Step 2 CK",
+          "kind": "gate",
+          "side": true,
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "residency-match",
+          "name": "Get a residency place",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "residency",
+          "name": "Complete residency",
+          "kind": "work",
+          "gate": "training at work",
+          "words": ""
+        },
+        {
+          "id": "usmle-step-3",
+          "name": "Pass USMLE Step 3",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "board-certification",
+          "name": "Board certification (optional)",
+          "kind": "gate",
+          "side": true,
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Finish the science courses → Apply at all → Get a place at a US medical school (MD) → Finish medical school → Get a residency place → Complete residency → Pass USMLE Step 3."
+    },
+    {
+      "id": "registered-nurse",
+      "name": "registered nurse",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "nurse",
+        "RN"
+      ],
+      "steps": [
+        {
+          "id": "nursing-admission",
+          "name": "Get into a nursing programme",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "nursing-programme",
+          "name": "Finish the nursing programme",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "nclex-rn",
+          "name": "Pass the NCLEX-RN",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "first-job",
+          "name": "First job as a nurse",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into a nursing programme → Finish the nursing programme → Pass the NCLEX-RN → First job as a nurse."
+    },
+    {
+      "id": "dentist",
+      "name": "dentist",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "dental surgeon",
+        "DDS",
+        "DMD"
+      ],
+      "steps": [
+        {
+          "id": "dental-admission",
+          "name": "Get into dental school",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "dental-school",
+          "name": "Finish dental school",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "inbde",
+          "name": "Pass the written national exam (INBDE)",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "clinical-exam",
+          "name": "Pass the clinical licensing exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into dental school → Finish dental school → Pass the written national exam (INBDE) → Pass the clinical licensing exam."
+    },
+    {
+      "id": "veterinarian",
+      "name": "veterinarian",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "vet",
+        "animal doctor",
+        "DVM"
+      ],
+      "steps": [
+        {
+          "id": "vet-admission",
+          "name": "Get into veterinary school",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "vet-school",
+          "name": "Finish veterinary school",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "navle",
+          "name": "Pass the NAVLE",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "state-exam",
+          "name": "State exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into veterinary school → Finish veterinary school → Pass the NAVLE → State exam."
+    },
+    {
+      "id": "pharmacist",
+      "name": "pharmacist",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "PharmD"
+      ],
+      "steps": [
+        {
+          "id": "pharmd-admission",
+          "name": "Get into a PharmD programme",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "pharmd",
+          "name": "Finish the PharmD",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "naplex",
+          "name": "Pass the NAPLEX",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "mpje",
+          "name": "Pass the pharmacy law exam (MPJE)",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into a PharmD programme → Finish the PharmD → Pass the NAPLEX → Pass the pharmacy law exam (MPJE)."
+    },
+    {
+      "id": "clinical-psychologist",
+      "name": "clinical psychologist",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "psychologist",
+        "therapist with a doctorate"
+      ],
+      "steps": [
+        {
+          "id": "doctoral-admission",
+          "name": "Get into a doctoral programme",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "doctorate",
+          "name": "Finish the doctorate",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "internship-match",
+          "name": "Match to an internship",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "supervised-hours",
+          "name": "Supervised hours",
+          "kind": "time",
+          "words": ""
+        },
+        {
+          "id": "eppp",
+          "name": "Pass the EPPP",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into a doctoral programme → Finish the doctorate → Match to an internship → Supervised hours → Pass the EPPP."
+    },
+    {
+      "id": "lawyer",
+      "name": "lawyer",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "attorney",
+        "solicitor",
+        "barrister"
+      ],
+      "steps": [
+        {
+          "id": "law-admission",
+          "name": "Get into law school",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "law-school",
+          "name": "Come back for the second year of law school",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "bar-exam",
+          "name": "Pass the bar exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "lawyer-job",
+          "name": "A lawyer's job",
+          "kind": "gate",
+          "side": true,
+          "gate": "hiring",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into law school → Come back for the second year of law school → Pass the bar exam."
+    },
+    {
+      "id": "certified-public-accountant",
+      "name": "certified public accountant",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "CPA",
+        "accountant with a licence"
+      ],
+      "steps": [
+        {
+          "id": "accounting-degree",
+          "name": "Stay in a business subject at college",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": "A bachelor degree plus about 30 more credit hours. Counted is who had not left the subject, whether or not they had the degree yet.",
+          "per": "person",
+          "of": "bachelor students who entered any business subject 2003-2009 and had not left it by 2009",
+          "year": "2003-2009",
+          "years": [
+            4,
+            5,
+            null
+          ],
+          "share": 0.5,
+          "confidence": "low",
+          "src": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "cpa-exam",
+          "name": "Pass all four sections of the CPA exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "cpa-experience",
+          "name": "Supervised experience",
+          "kind": "time",
+          "words": ""
+        }
+      ],
+      "oneLine": "Stay in a business subject at college → Pass all four sections of the CPA exam → Supervised experience."
+    },
+    {
+      "id": "actuary",
+      "name": "actuary",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "FSA",
+        "FCAS",
+        "ASA",
+        "ACAS"
+      ],
+      "steps": [
+        {
+          "id": "preliminary-exams",
+          "name": "First exams",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "associate",
+          "name": "Become an associate",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "fellowship-exams",
+          "name": "Become a fellow",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "First exams → Become an associate → Become a fellow."
+    },
+    {
+      "id": "architect",
+      "name": "architect",
+      "kind": "career",
+      "country": "US",
+      "steps": [
+        {
+          "id": "architecture-degree",
+          "name": "Professional degree",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "axp",
+          "name": "Recorded experience (AXP)",
+          "kind": "time",
+          "words": ""
+        },
+        {
+          "id": "are",
+          "name": "Pass the exam (ARE), six parts",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Professional degree → Recorded experience (AXP) → Pass the exam (ARE), six parts."
+    },
+    {
+      "id": "professional-engineer",
+      "name": "professional engineer",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "licensed engineer",
+        "PE",
+        "civil engineer"
+      ],
+      "steps": [
+        {
+          "id": "engineering-degree",
+          "name": "Stay in engineering at college",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "fe-exam",
+          "name": "Pass the FE exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "engineer-experience",
+          "name": "Four years of work",
+          "kind": "time",
+          "words": ""
+        },
+        {
+          "id": "pe-exam",
+          "name": "Pass the PE exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Stay in engineering at college → Pass the FE exam → Four years of work → Pass the PE exam."
+    },
+    {
+      "id": "airline-pilot",
+      "name": "airline pilot",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "pilot",
+        "captain",
+        "first officer"
+      ],
+      "steps": [
+        {
+          "id": "private-certificate",
+          "name": "Private pilot certificate",
+          "kind": "gate",
+          "gate": "training at work",
+          "words": ""
+        },
+        {
+          "id": "commercial-certificate",
+          "name": "Instrument rating and commercial certificate",
+          "kind": "gate",
+          "gate": "training at work",
+          "words": ""
+        },
+        {
+          "id": "build-hours",
+          "name": "Build flight hours",
+          "kind": "time",
+          "words": ""
+        },
+        {
+          "id": "atp-certificate",
+          "name": "Pass the flight test for airline pilots",
+          "kind": "gate",
+          "gate": "training at work",
+          "words": ""
+        },
+        {
+          "id": "airline-job",
+          "name": "Be hired by an airline",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        }
+      ],
+      "oneLine": "Private pilot certificate → Instrument rating and commercial certificate → Build flight hours → Pass the flight test for airline pilots → Be hired by an airline."
+    },
+    {
+      "id": "public-school-teacher",
+      "name": "teacher",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "school teacher",
+        "public school teacher"
+      ],
+      "steps": [
+        {
+          "id": "teaching-degree",
+          "name": "Stay in the subject",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": "A bachelor degree in education (other ways exist). Counted is who had not left the subject, whether or not they had the degree yet.",
+          "per": "person",
+          "of": "bachelor students who entered education 2003-2009 and had not left it by 2009",
+          "year": "2003-2009",
+          "years": [
+            4,
+            null,
+            null
+          ],
+          "share": 0.38,
+          "confidence": "high",
+          "note": "Only one of the ways in: people who already hold another bachelor degree can take an alternative route (BLS).",
+          "src": [
+            0
+          ]
+        },
+        {
+          "id": "teacher-tests",
+          "name": "Pass the licence tests",
+          "kind": "gate",
+          "side": true,
+          "gate": "examination",
+          "words": ""
+        },
+        {
+          "id": "first-classroom",
+          "name": "Get a first classroom",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Be hired as a regular classroom teacher.",
+          "per": "person",
+          "of": "people with a bachelor degree in education, four years after it",
+          "year": "graduates of 2015-16",
+          "years": [
+            null,
+            null,
+            4
+          ],
+          "share": 0.898,
+          "low": 0.756,
+          "high": 0.898,
+          "confidence": "high",
+          "src": [
+            2
+          ]
+        },
+        {
+          "id": "first-five-years",
+          "name": "Stay for five years",
+          "kind": "time",
+          "side": true,
+          "gate": "staying in the occupation",
+          "words": "The years in which most who leave do so.",
+          "per": "person",
+          "of": "public school teachers who began in 2007-08",
+          "year": "2007-2012",
+          "years": [
+            5,
+            5,
+            5
+          ],
+          "share": 0.83,
+          "confidence": "high",
+          "src": [
+            3
+          ]
+        }
+      ],
+      "oneLine": "Stay in the subject → Get a first classroom."
+    },
+    {
+      "id": "electrician",
+      "name": "electrician",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "journeyman electrician",
+        "wireman"
+      ],
+      "steps": [
+        {
+          "id": "find-apprenticeship",
+          "name": "Find an apprenticeship",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "apprenticeship",
+          "name": "Finish the apprenticeship",
+          "kind": "work",
+          "gate": "training at work",
+          "words": ""
+        },
+        {
+          "id": "journeyman-exam",
+          "name": "Pass the journeyman exam",
+          "kind": "gate",
+          "gate": "examination",
+          "words": ""
+        }
+      ],
+      "oneLine": "Find an apprenticeship → Finish the apprenticeship → Pass the journeyman exam."
+    },
+    {
+      "id": "air-traffic-controller",
+      "name": "air traffic controller",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "controller"
+      ],
+      "steps": [
+        {
+          "id": "atsa",
+          "name": "Qualify and take the skills test",
+          "kind": "gate",
+          "gate": "examination",
+          "words": "Meet the entry rules and take the ATSA test.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "share": 0.3061,
+          "confidence": "high",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "offer",
+          "name": "Get a tentative offer",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Score high enough to be offered a place.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "share": 0.2792,
+          "confidence": "high",
+          "note": "32 percent of test takers were removed for their score; others scored enough and were not offered a place.",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "accept",
+          "name": "Accept the offer",
+          "kind": "gate",
+          "words": "Say yes.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "share": 0.927,
+          "confidence": "high",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "clearance",
+          "name": "Medical and security checks",
+          "kind": "gate",
+          "words": "Pass both; it can take many months.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "share": 0.5471,
+          "confidence": "high",
+          "note": "Nobody's health is guessed here: use the average for everyone.",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "start-academy",
+          "name": "Start at the academy",
+          "kind": "gate",
+          "words": "Begin the course in Oklahoma City.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "share": 0.8582,
+          "confidence": "high",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "academy",
+          "name": "Pass the academy",
+          "kind": "work",
+          "gate": "training at work",
+          "words": "Pass the course and its final tests.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "share": 0.6584,
+          "confidence": "high",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "certification",
+          "name": "Be certified at a facility",
+          "kind": "work",
+          "gate": "training at work",
+          "words": "On-the-job training until certified.",
+          "per": "person",
+          "of": "people without earlier experience who applied to the FAA in the years 2017 to 2022; share of those at this stage",
+          "year": "2017-2022",
+          "years": [
+            2,
+            null,
+            6
+          ],
+          "share": 0.8651,
+          "confidence": "high",
+          "note": "Counts people still in training as successes: an upper bound.",
+          "src": [
+            4
+          ]
+        }
+      ],
+      "oneLine": "Qualify and take the skills test → Get a tentative offer → Accept the offer → Medical and security checks → Start at the academy → Pass the academy → Be certified at a facility."
+    },
+    {
+      "id": "police-officer",
+      "name": "police officer",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "policeman",
+        "policewoman",
+        "cop"
+      ],
+      "steps": [
+        {
+          "id": "selection",
+          "name": "Be selected",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "academy",
+          "name": "Finish the academy",
+          "kind": "work",
+          "gate": "training at work",
+          "words": "Law, driving, firearms, fitness and patrol.",
+          "per": "person",
+          "of": "recruits who started at a US state or local academy in 2022",
+          "year": 2022,
+          "share": 0.8494,
+          "groups": [
+            {
+              "id": "south",
+              "name": "South",
+              "pass": 0.817
+            },
+            {
+              "id": "west",
+              "name": "West",
+              "pass": 0.864
+            },
+            {
+              "id": "northeast",
+              "name": "Northeast",
+              "pass": 0.875
+            },
+            {
+              "id": "midwest",
+              "name": "Midwest",
+              "pass": 0.908
+            }
+          ],
+          "confidence": "high",
+          "note": "5.1 percent left by themselves, 8.2 percent were removed; injury, fitness and firearms together about 3.7 percent.",
+          "src": [
+            5
+          ]
+        },
+        {
+          "id": "field-training",
+          "name": "Field training",
+          "kind": "work",
+          "gate": "training at work",
+          "words": ""
+        }
+      ],
+      "oneLine": "Be selected → Finish the academy → Field training."
+    },
+    {
+      "id": "professor-science",
+      "name": "professor",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "science professor",
+        "tenure-track professor",
+        "academic scientist",
+        "biology professor",
+        "university researcher"
+      ],
+      "steps": [
+        {
+          "id": "enter-doctorate",
+          "name": "Get into a doctoral programme",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "finish-doctorate",
+          "name": "Finish the doctorate",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "tenure-track-post",
+          "name": "Hold a tenured or tenure-track post",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Win one of the open professorships, often after one or more postdoctoral posts.",
+          "per": "person",
+          "of": "all employed holders of a US science, engineering or health doctorate, 3 to 5 years after it, whether or not they wanted such a post",
+          "year": 2015,
+          "years": [
+            3,
+            null,
+            5
+          ],
+          "share": 0.177,
+          "low": 0.081,
+          "high": 0.231,
+          "groups": [
+            {
+              "id": "biology",
+              "name": "biology",
+              "pass": 0.081
+            },
+            {
+              "id": "engineering",
+              "name": "engineering",
+              "pass": 0.113
+            },
+            {
+              "id": "physical-sciences",
+              "name": "physical sciences",
+              "pass": 0.161
+            },
+            {
+              "id": "psychology",
+              "name": "psychology",
+              "pass": 0.224
+            },
+            {
+              "id": "mathematics",
+              "name": "mathematics",
+              "pass": 0.231
+            },
+            {
+              "id": "computer-science",
+              "name": "computer science",
+              "pass": 0.233
+            },
+            {
+              "id": "health",
+              "name": "health",
+              "pass": 0.306
+            },
+            {
+              "id": "social-sciences",
+              "name": "social sciences",
+              "pass": 0.38
+            }
+          ],
+          "confidence": "high",
+          "note": "In 1993 the same figure was 27.0 per cent. People who never applied are in the denominator, so the chance of someone who tries is higher; by how much is unknown.",
+          "src": [
+            6
+          ]
+        },
+        {
+          "id": "tenure",
+          "name": "Get tenure",
+          "kind": "gate",
+          "gate": "doing the job",
+          "near": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into a doctoral programme → Finish the doctorate → Hold a tenured or tenure-track post → Get tenure."
+    },
+    {
+      "id": "professor-humanities",
+      "name": "history professor",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "humanities professor",
+        "professor of literature",
+        "professor of philosophy",
+        "academic historian"
+      ],
+      "steps": [
+        {
+          "id": "enter-doctorate",
+          "name": "Get into a doctoral programme",
+          "kind": "gate",
+          "gate": "course: grades",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "finish-doctorate",
+          "name": "Finish the doctorate",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": ""
+        },
+        {
+          "id": "tenure-track-post",
+          "name": "Hold a tenure-track post",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "tenure",
+          "name": "Get tenure",
+          "kind": "gate",
+          "gate": "doing the job",
+          "near": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into a doctoral programme → Finish the doctorate → Hold a tenure-track post → Get tenure."
+    },
+    {
+      "id": "software-engineer",
+      "name": "software engineer",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "software developer",
+        "programmer",
+        "web developer",
+        "coder",
+        "app developer"
+      ],
+      "steps": [
+        {
+          "id": "bachelor-degree",
+          "name": "Finish a bachelor's degree",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": "Finish a four-year degree at the college where you started.",
+          "per": "person",
+          "of": "US students who began a bachelor's degree full-time for the first time in autumn 2014, all subjects",
+          "year": 2020,
+          "years": [
+            4,
+            null,
+            6
+          ],
+          "share": 0.64,
+          "low": 0.29,
+          "high": 0.68,
+          "groups": [
+            {
+              "id": "public-college",
+              "name": "public college",
+              "pass": 0.63
+            },
+            {
+              "id": "private-non-profit-college",
+              "name": "private non-profit college",
+              "pass": 0.68
+            },
+            {
+              "id": "private-for-profit-college",
+              "name": "private for-profit college",
+              "pass": 0.29
+            }
+          ],
+          "confidence": "high",
+          "note": "All subjects together. A rate for this subject alone was not found. Students who change college and finish there count as not finished, so the true share is higher.",
+          "src": [
+            7
+          ]
+        },
+        {
+          "id": "first-job",
+          "name": "Work in the field",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Get hired for a job that uses the degree.",
+          "per": "person",
+          "of": "employed people in the US whose highest degree is in computer or information science, any age (2,775,000)",
+          "year": 2023,
+          "share": 0.651,
+          "low": 0.631,
+          "high": 0.673,
+          "confidence": "moderate",
+          "note": "A share of all working ages, not the chance of this year's graduates, and it says nothing about how long the search took. A further 9 per cent call their job unrelated to the degree.",
+          "src": [
+            8
+          ]
+        },
+        {
+          "id": "without-degree",
+          "name": "Get the first job without a degree",
+          "kind": "gate",
+          "side": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Finish a bachelor's degree → Work in the field."
+    },
+    {
+      "id": "quant-data-scientist",
+      "name": "data scientist",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "quantitative researcher",
+        "quant",
+        "statistician",
+        "machine learning researcher",
+        "quantitative analyst"
+      ],
+      "steps": [
+        {
+          "id": "bachelor-degree",
+          "name": "Finish a bachelor's degree",
+          "kind": "work",
+          "gate": "course: staying",
+          "words": "Finish a four-year degree at the college where you started.",
+          "per": "person",
+          "of": "US students who began a bachelor's degree full-time for the first time in autumn 2014, all subjects",
+          "year": 2020,
+          "years": [
+            4,
+            null,
+            6
+          ],
+          "share": 0.64,
+          "low": 0.29,
+          "high": 0.68,
+          "groups": [
+            {
+              "id": "public-college",
+              "name": "public college",
+              "pass": 0.63
+            },
+            {
+              "id": "private-non-profit-college",
+              "name": "private non-profit college",
+              "pass": 0.68
+            },
+            {
+              "id": "private-for-profit-college",
+              "name": "private for-profit college",
+              "pass": 0.29
+            }
+          ],
+          "confidence": "high",
+          "note": "All subjects together. A rate for this subject alone was not found. Students who change college and finish there count as not finished, so the true share is higher.",
+          "src": [
+            7
+          ]
+        },
+        {
+          "id": "job-in-field",
+          "name": "Work in a science or engineering job",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Get hired for a job that uses mathematics or statistics.",
+          "per": "person",
+          "of": "employed people in the US whose highest degree is in mathematics or statistics, any age (782,000)",
+          "year": 2023,
+          "share": 0.381,
+          "high": 0.492,
+          "groups": [
+            {
+              "id": "degree-in-computer-science-instead",
+              "name": "degree in computer science instead",
+              "pass": 0.651
+            }
+          ],
+          "confidence": "moderate",
+          "note": "Science or engineering occupation is wider than data scientist; the share who are data scientists is smaller and unknown.",
+          "src": [
+            8
+          ]
+        },
+        {
+          "id": "top-firm-internship",
+          "name": "Get an internship at a top trading firm",
+          "kind": "gate",
+          "side": true,
+          "gate": "hiring",
+          "words": ""
+        }
+      ],
+      "oneLine": "Finish a bachelor's degree → Work in a science or engineering job."
+    },
+    {
+      "id": "vc-founder",
+      "name": "startup founder",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "founder",
+        "entrepreneur with venture capital",
+        "start a startup",
+        "tech founder",
+        "build a unicorn"
+      ],
+      "steps": [
+        {
+          "id": "found-company",
+          "name": "Found the company and build something to show",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "investor-meeting",
+          "name": "Meet the managers of one fund",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "partner-review",
+          "name": "Be discussed by all partners",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "due-diligence",
+          "name": "Pass into the detailed check",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "term-sheet",
+          "name": "Get an offer",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "deal-closed",
+          "name": "Close the deal",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "no-loss",
+          "name": "End without a loss for the investors",
+          "kind": "work",
+          "gate": "own business",
+          "words": ""
+        },
+        {
+          "id": "large-success",
+          "name": "Return more than five times the money",
+          "kind": "work",
+          "gate": "own business",
+          "words": ""
+        }
+      ],
+      "oneLine": "Found the company and build something to show → Meet the managers of one fund → Be discussed by all partners → Pass into the detailed check → Get an offer → Close the deal → End without a loss for the investors → Return more than five times the money."
+    },
+    {
+      "id": "small-business-owner",
+      "name": "small business owner",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "open a cafe",
+        "open a shop",
+        "own a restaurant",
+        "self-employed",
+        "run my own business",
+        "start a company"
+      ],
+      "steps": [
+        {
+          "id": "first-payroll",
+          "name": "Get from the application to the first employee",
+          "kind": "work",
+          "gate": "own business",
+          "words": "Apply for a tax number, open, and pay a first wage within two years.",
+          "per": "application",
+          "of": "US applications for an employer number, November 2026 (513,508)",
+          "year": 2026,
+          "years": [
+            0,
+            null,
+            2
+          ],
+          "share": 0.072,
+          "low": 0.053,
+          "high": 0.257,
+          "confidence": "moderate",
+          "note": "Derived: 36,942 projected formations divided by 513,508 applications. Many applicants never plan to employ anybody. Without employees there is no gate and no count.",
+          "src": [
+            9
+          ]
+        },
+        {
+          "id": "one-year",
+          "name": "Survive the first year",
+          "kind": "work",
+          "gate": "own business",
+          "words": "Sell enough to cover the costs.",
+          "per": "organisation",
+          "of": "private US establishments that the statistics count as born in 2013",
+          "year": 2024,
+          "years": [
+            1,
+            1,
+            1
+          ],
+          "share": 0.796,
+          "confidence": "high",
+          "src": [
+            10
+          ]
+        },
+        {
+          "id": "five-years",
+          "name": "Survive to year five",
+          "kind": "work",
+          "gate": "own business",
+          "words": "Keep customers, cash and staff.",
+          "per": "organisation",
+          "of": "establishments alive after one year",
+          "year": 2024,
+          "years": [
+            4,
+            4,
+            4
+          ],
+          "share": 0.636,
+          "confidence": "high",
+          "note": "50.6 per cent of all births are alive after five years.",
+          "src": [
+            10
+          ]
+        },
+        {
+          "id": "ten-years",
+          "name": "Survive to year ten",
+          "kind": "work",
+          "side": true,
+          "gate": "own business",
+          "words": "Renew the business.",
+          "per": "organisation",
+          "of": "establishments alive after five years",
+          "year": 2024,
+          "years": [
+            5,
+            5,
+            5
+          ],
+          "share": 0.686,
+          "confidence": "high",
+          "src": [
+            10
+          ]
+        }
+      ],
+      "oneLine": "Get from the application to the first employee → Survive the first year → Survive to year five."
+    },
+    {
+      "id": "novelist",
+      "name": "novelist",
+      "kind": "career",
+      "country": "US and UK",
+      "names": [
+        "author",
+        "writer",
+        "published author",
+        "get my novel published",
+        "write novels"
+      ],
+      "steps": [
+        {
+          "id": "draft",
+          "name": "Write 50,000 words in one month",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "agent-query",
+          "name": "One query to one agent",
+          "kind": "gate",
+          "side": true,
+          "gate": "art and invention",
+          "near": true,
+          "not": [
+            "practice_music"
+          ],
+          "words": ""
+        },
+        {
+          "id": "first-sale",
+          "name": "Sell the first novel to a publisher",
+          "kind": "gate",
+          "gate": "art and invention",
+          "near": true,
+          "not": [
+            "practice_music"
+          ],
+          "words": ""
+        },
+        {
+          "id": "live-from-it",
+          "name": "Live from writing alone",
+          "kind": "gate",
+          "words": ""
+        }
+      ],
+      "oneLine": "Write 50,000 words in one month → Sell the first novel to a publisher → Live from writing alone."
+    },
+    {
+      "id": "musician",
+      "name": "musician",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "professional musician",
+        "orchestra musician",
+        "singer",
+        "band",
+        "violinist",
+        "music producer",
+        "rock star"
+      ],
+      "steps": [
+        {
+          "id": "music-degree-to-artist",
+          "name": "Work as an artist after a music degree",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Earn your main income by playing, singing or composing.",
+          "per": "person",
+          "of": "US workers with a bachelor's degree in music, all ages",
+          "year": 2024,
+          "share": 0.14,
+          "high": 0.37,
+          "confidence": "high",
+          "src": [
+            11
+          ]
+        },
+        {
+          "id": "orchestra-audition",
+          "name": "Win one audition at a major orchestra",
+          "kind": "gate",
+          "side": true,
+          "gate": "art and invention",
+          "words": ""
+        },
+        {
+          "id": "streaming-10k",
+          "name": "Make 10,000 dollars a year on Spotify",
+          "kind": "gate",
+          "side": true,
+          "gate": "art and invention",
+          "near": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Work as an artist after a music degree."
+    },
+    {
+      "id": "actor",
+      "name": "actor",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "actress",
+        "film actor",
+        "stage actor",
+        "movie star",
+        "act in films"
+      ],
+      "steps": [
+        {
+          "id": "drama-degree-to-artist",
+          "name": "Work as an artist after a drama degree",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Earn your main income on stage, in film or in a neighbouring art.",
+          "per": "person",
+          "of": "US workers with a bachelor's degree in drama or theatre, all ages",
+          "year": 2024,
+          "share": 0.14,
+          "high": 0.17,
+          "confidence": "high",
+          "src": [
+            11
+          ]
+        },
+        {
+          "id": "beyond-one-year",
+          "name": "Have a career longer than one year",
+          "kind": "work",
+          "side": true,
+          "gate": "staying in the occupation",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "health-plan",
+          "name": "Earn enough for the union's health plan",
+          "kind": "gate",
+          "side": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Work as an artist after a drama degree."
+    },
+    {
+      "id": "film-director",
+      "name": "film director",
+      "kind": "career",
+      "country": "world",
+      "names": [
+        "movie director",
+        "filmmaker",
+        "direct films",
+        "documentary maker"
+      ],
+      "steps": [
+        {
+          "id": "film-degree-to-artist",
+          "name": "Work as an artist after a film degree",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": "Earn your main income in film, photography or a neighbouring art.",
+          "per": "person",
+          "of": "US workers with a bachelor's degree in film, video or photographic arts, all ages",
+          "year": 2024,
+          "share": 0.17,
+          "high": 0.26,
+          "confidence": "high",
+          "src": [
+            11
+          ]
+        },
+        {
+          "id": "first-feature",
+          "name": "Direct a first feature film",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "festival",
+          "name": "Be chosen by a top festival",
+          "kind": "gate",
+          "side": true,
+          "gate": "art and invention",
+          "near": true,
+          "not": [
+            "practice_music"
+          ],
+          "words": ""
+        },
+        {
+          "id": "second-feature",
+          "name": "Direct a second feature",
+          "kind": "work",
+          "gate": "art and invention",
+          "near": true,
+          "not": [
+            "practice_music"
+          ],
+          "words": ""
+        }
+      ],
+      "oneLine": "Work as an artist after a film degree → Direct a first feature film → Direct a second feature."
+    },
+    {
+      "id": "pro-athlete",
+      "name": "professional athlete",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "football player",
+        "NFL player",
+        "NBA player",
+        "basketball player",
+        "baseball player",
+        "pro sports"
+      ],
+      "steps": [
+        {
+          "id": "college-team",
+          "name": "Play for a college",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "drafted",
+          "name": "Be drafted by a major league",
+          "kind": "gate",
+          "words": ""
+        }
+      ],
+      "oneLine": "Play for a college → Be drafted by a major league."
+    },
+    {
+      "id": "chess-grandmaster",
+      "name": "chess grandmaster",
+      "kind": "career",
+      "country": "world",
+      "names": [
+        "grandmaster",
+        "GM",
+        "chess master",
+        "chess professional"
+      ],
+      "steps": [
+        {
+          "id": "master-level",
+          "name": "Reach master level (rating 2200)",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "title",
+          "name": "Fulfil the rules for the title",
+          "kind": "gate",
+          "words": ""
+        }
+      ],
+      "oneLine": "Reach master level (rating 2200) → Fulfil the rules for the title."
+    },
+    {
+      "id": "video-creator",
+      "name": "youtuber",
+      "kind": "career",
+      "country": "world",
+      "names": [
+        "video creator",
+        "content creator",
+        "streamer",
+        "influencer",
+        "tiktoker",
+        "live from youtube"
+      ],
+      "steps": [
+        {
+          "id": "monetise",
+          "name": "Get into the programme that pays",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "live-from-it",
+          "name": "Earn over 100,000 dollars a year",
+          "kind": "work",
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into the programme that pays → Earn over 100,000 dollars a year."
+    },
+    {
+      "id": "journalist",
+      "name": "journalist",
+      "kind": "career",
+      "country": "UK",
+      "names": [
+        "reporter",
+        "newspaper writer",
+        "news anchor",
+        "correspondent"
+      ],
+      "steps": [
+        {
+          "id": "working",
+          "name": "Be in work after the course",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "journalism-job",
+          "name": "Work in journalism",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        }
+      ],
+      "oneLine": "Be in work after the course → Work in journalism."
+    },
+    {
+      "id": "game-developer",
+      "name": "game developer",
+      "kind": "career",
+      "country": "UK and world",
+      "names": [
+        "game designer",
+        "make video games",
+        "indie developer",
+        "game programmer"
+      ],
+      "steps": [
+        {
+          "id": "course-to-industry",
+          "name": "Get into the industry after a games course",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "own-game",
+          "name": "Release your own game that earns over 100,000 dollars",
+          "kind": "work",
+          "side": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Get into the industry after a games course."
+    },
+    {
+      "id": "member-of-congress",
+      "name": "member of congress",
+      "kind": "career",
+      "country": "US",
+      "names": [
+        "congressman",
+        "congresswoman",
+        "representative",
+        "politician",
+        "senator"
+      ],
+      "steps": [
+        {
+          "id": "become-candidate",
+          "name": "Become a candidate with money",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "win-seat",
+          "name": "Win the seat",
+          "kind": "gate",
+          "words": "Win the primary election and then the general election.",
+          "per": "person",
+          "of": "House candidates of 2023-24 with financial activity who were not already members (1,445)",
+          "year": 2024,
+          "years": [
+            null,
+            null,
+            2
+          ],
+          "share": 0.043,
+          "confidence": "high",
+          "note": "Numerator from the Congressional Research Service (62 new members), denominator from the Federal Election Commission. It mixes safe seats, hopeless seats and open seats.",
+          "src": [
+            12
+          ]
+        }
+      ],
+      "oneLine": "Become a candidate with money → Win the seat."
+    },
+    {
+      "id": "member-of-parliament",
+      "name": "member of parliament",
+      "kind": "career",
+      "country": "UK",
+      "names": [
+        "MP",
+        "politician",
+        "house of commons"
+      ],
+      "steps": [
+        {
+          "id": "be-selected",
+          "name": "Be selected as a candidate by a party",
+          "kind": "gate",
+          "words": ""
+        },
+        {
+          "id": "win-seat",
+          "name": "Win the seat",
+          "kind": "gate",
+          "words": ""
+        }
+      ],
+      "oneLine": "Be selected as a candidate by a party → Win the seat."
+    },
+    {
+      "id": "astronaut",
+      "name": "astronaut",
+      "kind": "career",
+      "country": "US and Europe",
+      "names": [
+        "go to space",
+        "nasa astronaut",
+        "space traveller",
+        "cosmonaut"
+      ],
+      "steps": [
+        {
+          "id": "qualify",
+          "name": "Meet the conditions",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "first-interview",
+          "name": "Be invited to the first interview",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "second-interview",
+          "name": "Be called back",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "chosen",
+          "name": "Be chosen",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "training",
+          "name": "Finish the training",
+          "kind": "time",
+          "side": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Meet the conditions → Be invited to the first interview → Be called back → Be chosen."
+    },
+    {
+      "id": "management-consultant",
+      "name": "management consultant",
+      "kind": "career",
+      "country": "US and world",
+      "names": [
+        "consultant",
+        "mckinsey",
+        "strategy consultant",
+        "work at bain",
+        "work at bcg"
+      ],
+      "steps": [
+        {
+          "id": "elite-firm",
+          "name": "Be hired by one named strategy firm",
+          "kind": "gate",
+          "side": true,
+          "gate": "hiring",
+          "words": ""
+        },
+        {
+          "id": "any-firm",
+          "name": "Work as a consultant anywhere",
+          "kind": "gate",
+          "gate": "hiring",
+          "words": ""
+        }
+      ],
+      "oneLine": "Work as a consultant anywhere."
+    },
+    {
+      "id": "marathon-sub4",
+      "name": "run a marathon under four hours",
+      "kind": "goal",
+      "country": "US",
+      "names": [
+        "sub-4 marathon",
+        "marathon",
+        "run a marathon"
+      ],
+      "steps": [
+        {
+          "id": "reach-start",
+          "name": "Train and reach the start",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "under-four-hours",
+          "name": "Finish under four hours",
+          "kind": "gate",
+          "words": ""
+        }
+      ],
+      "oneLine": "Train and reach the start → Finish under four hours."
+    },
+    {
+      "id": "speak-japanese",
+      "name": "speak japanese",
+      "kind": "goal",
+      "country": "US",
+      "names": [
+        "learn japanese",
+        "learn a language",
+        "speak chinese",
+        "speak spanish",
+        "become fluent"
+      ],
+      "steps": [
+        {
+          "id": "class-hours",
+          "name": "Study to a professional working level",
+          "kind": "time",
+          "words": ""
+        }
+      ],
+      "oneLine": "Study to a professional working level."
+    },
+    {
+      "id": "form-habit",
+      "name": "form a habit",
+      "kind": "goal",
+      "country": "several",
+      "names": [
+        "daily habit",
+        "exercise every day",
+        "floss daily",
+        "meditate daily",
+        "drink more water"
+      ],
+      "steps": [
+        {
+          "id": "until-automatic",
+          "name": "Repeat until it is automatic",
+          "kind": "work",
+          "words": ""
+        }
+      ],
+      "oneLine": "Repeat until it is automatic."
+    },
+    {
+      "id": "lose-weight",
+      "name": "lose weight",
+      "kind": "goal",
+      "country": "UK",
+      "names": [
+        "lose ten kilos",
+        "get to a healthy weight",
+        "diet"
+      ],
+      "steps": [
+        {
+          "id": "lose-five-percent",
+          "name": "Lose five per cent within a year",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "keep-two-years",
+          "name": "Keep it off for two years",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "normal-weight",
+          "name": "Reach a normal weight within a year",
+          "kind": "work",
+          "side": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Lose five per cent within a year → Keep it off for two years."
+    },
+    {
+      "id": "save-money",
+      "name": "save money",
+      "kind": "goal",
+      "country": "US and UK",
+      "names": [
+        "emergency fund",
+        "save three months of expenses",
+        "save for a house",
+        "build savings"
+      ],
+      "steps": [
+        {
+          "id": "start-saving",
+          "name": "Pay in once the account is open",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "three-months",
+          "name": "Have three months of expenses set aside",
+          "kind": "work",
+          "side": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Pay in once the account is open."
+    },
+    {
+      "id": "quit-smoking",
+      "name": "quit smoking",
+      "kind": "goal",
+      "country": "US",
+      "names": [
+        "stop smoking",
+        "give up cigarettes"
+      ],
+      "steps": [
+        {
+          "id": "attempt",
+          "name": "Try to stop",
+          "kind": "work",
+          "words": ""
+        },
+        {
+          "id": "six-months",
+          "name": "Stay off for six months",
+          "kind": "work",
+          "words": ""
+        }
+      ],
+      "oneLine": "Try to stop → Stay off for six months."
+    },
+    {
+      "id": "finish-online-course",
+      "name": "finish an online course",
+      "kind": "goal",
+      "country": "world",
+      "names": [
+        "online course",
+        "learn to code online",
+        "mooc",
+        "get a certificate online"
+      ],
+      "steps": [
+        {
+          "id": "enter",
+          "name": "Open the course after signing up",
+          "kind": "work",
+          "gate": "course: staying",
+          "near": true,
+          "words": ""
+        },
+        {
+          "id": "complete",
+          "name": "Complete it",
+          "kind": "work",
+          "gate": "course: staying",
+          "near": true,
+          "words": ""
+        }
+      ],
+      "oneLine": "Open the course after signing up → Complete it."
+    },
+    {
+      "id": "write-book-draft",
+      "name": "write a book",
+      "kind": "goal",
+      "country": "world",
+      "names": [
+        "finish a novel draft",
+        "write a novel in a month",
+        "nanowrimo"
+      ],
+      "steps": [
+        {
+          "id": "fifty-thousand",
+          "name": "Write 50,000 words in one month",
+          "kind": "work",
+          "words": ""
+        }
+      ],
+      "oneLine": "Write 50,000 words in one month."
+    }
+  ]
+}

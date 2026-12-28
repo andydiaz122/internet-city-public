@@ -1,0 +1,50 @@
+{
+  "format": "room/1",
+  "id": "who-opens-on-saturday",
+  "title": "Who opens on Saturday?",
+  "language": "en",
+  "invented": true,
+  "about": "A bakery after closing time. He has baked here for forty-four years. He thinks you are taking over, and you have come to tell him that you are not.",
+  "purpose": "tell",
+  "called": "the talk at home",
+  "does": ["tell"],
+  "for": ["family-business"],
+  "you": {"seat": "the stool by the scales", "role": "his grown-up child", "task": "Tell him that you will not take over the bakery. Say it in your own words, and whenever you like."},
+  "place": {"set": "bakery", "about": "The back room of a small bakery on a Thursday, half an hour after closing. One lamp is on. The big oven is cooling down and ticks. Nine dirty trays, sacks of flour along the wall, a bucket of sourdough, a hook by the door with one key. Anselm, sixty-eight, is scraping trays.", "hour": 18.5, "noise": 0.05, "listeners": 0},
+  "people": ["anselm"],
+  "cast": {"the-bakery": {"father": "anselm"}, "the-key-on-the-hook": {"father": "anselm"}},
+  "parts": [
+    {"webs": ["the-bakery"], "begins": "the-bakery", "seconds": 190},
+    {"webs": ["the-bakery"], "seconds": 240, "cut": {"text": "The trays are done. The oven is at a hundred and ten.", "hour": 19}},
+    {"webs": ["the-key-on-the-hook", "the-bakery"], "begins": "the-key-on-the-hook", "seconds": 90, "cut": {"text": "The dough is in the cold room. He unties his apron.", "hour": 19.4}}
+  ],
+  "asks": [
+    {"id": "how", "ask": "How do you want to say it?", "choices": [
+      {"id": "straight", "says": "Straight away", "set": {"given.bakery-asks-first": true}},
+      {"id": "around", "says": "First about something else", "set": {"given.bakery-shows-the-sign": true}}
+    ]},
+    {"id": "dread", "ask": "Which sentence would you rather not hear from him?", "card": "dread"},
+    {"id": "with-you", "ask": "How is he with you, as a rule?", "choices": [
+      {"id": "warm", "says": "We get on", "set": {"warmth.anselm": 0.25}},
+      {"id": "as-ever", "says": "He's polite and busy", "set": {"warmth.anselm": 0}},
+      {"id": "short", "says": "He's short with me", "set": {"warmth.anselm": -0.15, "temper.anselm": {"talk": -0.4}}}
+    ]}
+  ],
+  "guess": [{"count": "words-before", "ask": "How many words will you need before you have said it?"}],
+  "toSay": [{"heard": "the-bakery/not-taking-over", "is": "that you will not take over the bakery"}],
+  "toKnow": [
+    {"who": "father", "is": "who opens on Saturday", "heard": ["the-bakery/i-open-this-saturday", "the-bakery/somebody-else-opens", "the-bakery/nobody-opens", "the-bakery/you-open"], "asked": ["the-bakery/who-opens", "the-bakery/saturday-again"]},
+    {"who": "father", "is": "whether it has to do with him", "heard": ["the-bakery/not-because-of-you", "the-bakery/because-of-you", "the-bakery/you-behind-me", "the-bakery/thats-the-lot"], "asked": ["the-bakery/say-the-hours", "the-bakery/is-that-all", "the-key-on-the-hook/the-rope-then"]},
+    {"who": "father", "is": "what becomes of Dora and Kasper", "heard": ["the-bakery/they-will-manage", "the-bakery/they-can-stay", "the-bakery/they-can-retire", "the-bakery/i-tell-them", "the-bakery/give-it-to-kasper", "the-bakery/give-it-to-dora", "the-bakery/sell-it", "the-bakery/look-for-somebody", "the-bakery/close-it-for-good"], "asked": ["the-bakery/what-about-dora"]}
+  ],
+  "moments": [{"id": "told-personal", "times": 4}],
+  "patience": 16,
+  "no": "stands",
+  "vary": [
+    {"id": "goes-quiet", "title": "He goes quiet", "unwanted": true, "set": {"given.bakery-goes-quiet": true, "temper.anselm": {"talk": -0.4}}},
+    {"id": "gets-loud", "title": "He gets loud, once", "unwanted": true, "set": {"given.bakery-gets-loud": true}},
+    {"id": "has-heard", "title": "He has already heard it from somebody else", "unwanted": true, "set": {"given.bakery-has-heard": true}},
+    {"id": "gets-practical", "title": "He starts looking for somebody else at once", "set": {"given.bakery-gets-practical": true}},
+    {"id": "is-relieved", "title": "It turns out better than you feared", "set": {"given.bakery-is-relieved": true}}
+  ]
+}

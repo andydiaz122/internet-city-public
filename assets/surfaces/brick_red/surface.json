@@ -1,0 +1,8 @@
+{
+ "tile": 1.15,
+ "albedo": "albedo.jpg",
+ "normal": "normal.jpg",
+ "roughnessMap": "roughness.jpg",
+ "normalScale": 1.1,
+ "source": "Poly Haven red_brick_03 (CC0)"
+}

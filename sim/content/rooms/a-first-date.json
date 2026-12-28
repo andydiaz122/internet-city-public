@@ -1,0 +1,48 @@
+{
+  "format": "room/1",
+  "id": "a-first-date",
+  "title": "A first evening with Liv",
+  "language": "en",
+  "invented": true,
+  "about": "A table for two and somebody you do not know yet. You know three things about her: she works with voices, the trains here are announced in hers, and she has come by one.",
+  "purpose": "get-to-know",
+  "called": "the date",
+  "for": ["first-date"],
+  "you": {"seat": "the chair by the window", "role": "somebody on a first date", "task": "Spend an evening with her. You do not have to win anything: whether she would like a second evening was drawn before your first word, like a card, and the talk hardly moves it."},
+  "place": {"set": "bar", "about": "A small bar on the square of a small town on a canal. A table for two by the window, a big ginkgo outside that is losing its leaves, the station across the square. A weekday evening at eight, late in October. The other tables are a murmur.", "hour": 20, "noise": 0.25, "listeners": 0},
+  "people": [{"life": "liv", "reacts": {"joke": [], "news": [], "soft": [], "dry": [], "story": [], "object": [], "any": []}}],
+  "cast": {"an-evening-with-liv": {"her": "liv"}, "the-last-train": {"her": "liv"}},
+  "parts": [
+    {"webs": ["an-evening-with-liv"], "begins": "an-evening-with-liv", "seconds": 270},
+    {"webs": ["an-evening-with-liv"], "seconds": 345, "cut": {"text": "After the soup.", "hour": 20.8}},
+    {"webs": ["an-evening-with-liv", "the-last-train"], "begins": "the-last-train", "seconds": 240, "cut": {"text": "Ten o'clock. The other tables have gone.", "hour": 22}}
+  ],
+  "wish": {"base": 0.43},
+  "no": "ends",
+  "given": {"liv-you-first": false, "liv-we-wrote": false, "liv-five-minutes": false, "liv-met-by-a-friend": false, "liv-elsewhere": false, "liv-laughs": false, "liv-leaves-early": false},
+  "moments": [{"id": "short-answer", "times": 2}],
+  "toKnow": [
+    {"who": "her", "is": "whether you would like to see her again", "heard": ["an-evening-with-liv/again", "an-evening-with-liv/not-for-me", "the-last-train/tuesday-then", "the-last-train/after-christmas"], "asked": ["the-last-train/soft-yes"]}
+  ],
+  "guess": [{"count": "questions", "ask": "How many questions will you ask her?"}],
+  "asks": [
+    {"id": "how-met", "ask": "How did the two of you meet?", "choices": [
+      {"id": "we-wrote", "says": "We wrote to each other for two weeks.", "set": {"wish.base": 0.43, "given.liv-we-wrote": true, "given.liv-five-minutes": false, "given.liv-met-by-a-friend": false}},
+      {"id": "five-minutes", "says": "Five minutes, on an evening with a bell.", "set": {"wish.base": 0.35, "given.liv-five-minutes": true, "given.liv-we-wrote": false, "given.liv-met-by-a-friend": false}},
+      {"id": "a-friend", "says": "A friend of both of us arranged it.", "set": {"wish.base": 0.58, "given.liv-met-by-a-friend": true, "given.liv-we-wrote": false, "given.liv-five-minutes": false}}
+    ]},
+    {"id": "who-first", "ask": "Who is there first?", "choices": [
+      {"id": "she-is", "says": "She is sitting there already.", "set": {"given.liv-you-first": false}},
+      {"id": "you-are", "says": "I am. She comes in.", "set": {"given.liv-you-first": true}}
+    ]},
+    {"id": "the-sentence", "ask": "Which sentence or question do you not want to hear tonight?", "card": "dread"}
+  ],
+  "vary": [
+    {"id": "five-minutes-with-a-bell", "title": "You have met once, for five minutes, with a bell", "set": {"wish.base": 0.35, "given.liv-five-minutes": true}},
+    {"id": "a-friend-arranged-it", "title": "A friend of both of you arranged it", "set": {"wish.base": 0.58, "given.liv-met-by-a-friend": true}},
+    {"id": "full-tonight", "title": "The bar is full and loud", "set": {"place.noise": 0.6}},
+    {"id": "she-is-somewhere-else", "title": "She is not quite there tonight", "unwanted": true, "set": {"given.liv-elsewhere": true}},
+    {"id": "she-leaves-early", "title": "She has to get the early train", "unwanted": true, "set": {"given.liv-leaves-early": true, "parts.0.seconds": 150, "parts.1.seconds": 170, "parts.2.seconds": 150}},
+    {"id": "she-laughs", "title": "She laughs at the wrong moment", "unwanted": true, "set": {"given.liv-laughs": true}}
+  ]
+}

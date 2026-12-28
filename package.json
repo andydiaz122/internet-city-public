@@ -1,0 +1,24 @@
+{
+  "name": "internet-city",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "The internet as a city you walk around: sites are buildings, links are doors, posts stand on the street.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server/main.mjs --open",
+    "town": "node server/main.mjs --open --town",
+    "app": "node server/app.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\" \"features/*/tests/*.test.mjs\"",
+    "lab": "node tools/lab.mjs",
+    "shots": "node tools/cityShots.mjs",
+    "walk": "node tools/walkTheCity.mjs",
+    "speed": "node tools/speed.mjs",
+    "same": "node tools/sameDrawing.mjs",
+    "check:public": "node tools/checkPublic.mjs"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

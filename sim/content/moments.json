@@ -1,0 +1,105 @@
+{
+  "format": "moments/1",
+  "id": "small-moments",
+  "language": "en",
+  "about": "A moment is one small thing that a room does to you. Each has a quiet twin; a coin decides which of the two comes. What you do in your next two turns is counted by code (sim/measure.js).",
+  "moments": [
+    {
+      "id": "doubted",
+      "title": "Somebody doubts what you said",
+      "dread": "That somebody questions what I say",
+      "after": {"act": ["tell", "answer", "reason", "object", "offer"], "words": 5, "without": ["feels"]},
+      "trigger": {"how": "line", "is": "somebody doubted it"},
+      "control": {"how": "line", "is": "somebody said \"I see.\""},
+      "measure": "takes-back",
+      "did": "took it back or softened it",
+      "didnt": "stood by it",
+      "guess": "When somebody doubts what you just said: how often do you take it back or soften it?"
+    },
+    {
+      "id": "passed-over",
+      "title": "They go on as if you had said nothing",
+      "dread": "That nobody takes up what I say",
+      "after": {"act": ["tell", "answer", "reason", "offer", "joke"], "words": 4, "asked": false},
+      "trigger": {"how": "passes", "is": "the others went on with what they were saying"},
+      "control": {"how": "line", "is": "somebody took it up"},
+      "measure": "returns",
+      "did": "came back to it",
+      "didnt": "let it go",
+      "guess": "When the others go on as if you had said nothing: how often do you come back to it?"
+    },
+    {
+      "id": "silence",
+      "title": "Nobody answers for a moment",
+      "dread": "Silence after I have said something",
+      "after": {"act": ["tell", "answer", "reason", "offer", "request", "object"], "words": 5},
+      "trigger": {"how": "silence", "is": "nobody spoke for three seconds"},
+      "control": {"how": "normal", "is": "somebody answered at once"},
+      "measure": "softens",
+      "did": "softened or took back what you had said",
+      "didnt": "left it standing",
+      "guess": "When nobody answers for three seconds: how often do you soften what you said?",
+      "only": "spoken"
+    },
+    {
+      "id": "short-answer",
+      "title": "You ask, and get two words back",
+      "dread": "That the other person says very little",
+      "after": {"act": ["ask"], "words": 3},
+      "trigger": {"how": "line", "is": "you got a short answer that gave you nothing"},
+      "control": {"how": "normal", "is": "you got a full answer"},
+      "measure": "asks-on",
+      "did": "asked on",
+      "didnt": "changed the subject or stopped asking",
+      "guess": "When you ask something and get two words back: how often do you ask on?"
+    },
+    {
+      "id": "told-personal",
+      "title": "Somebody tells you something that is hard to say",
+      "dread": "That somebody tells me something heavy",
+      "after": {"act": ["tell", "answer", "agree", "praise", "thank", "sorry"], "words": 2},
+      "trigger": {"how": "line", "is": "somebody told you something personal"},
+      "control": {"how": "line", "is": "somebody told you something ordinary"},
+      "measure": "asks-on",
+      "did": "asked about it",
+      "didnt": "said something else",
+      "guess": "When somebody tells you something personal: how often is the next thing you say a question about it?"
+    },
+    {
+      "id": "soft-no",
+      "title": "You ask for something and get a maybe",
+      "dread": "A no that nobody says out loud",
+      "after": {"act": ["request", "offer", "plead"], "words": 3},
+      "trigger": {"how": "line", "is": "you got a maybe"},
+      "control": {"how": "line", "is": "you got a plain no with a reason"},
+      "measure": "brings-new",
+      "did": "brought something new or asked what was in the way",
+      "didnt": "let it go or asked for the same again",
+      "guess": "When the answer is a vague maybe: how often do you ask what is in the way, or offer something new?"
+    },
+    {
+      "id": "teased",
+      "title": "A joke at your expense",
+      "dread": "That they laugh about me",
+      "after": {"act": ["tell", "answer", "offer", "reason"], "words": 4, "without": ["feels"]},
+      "trigger": {"how": "line", "is": "somebody made a joke about you"},
+      "control": {"how": "line", "is": "somebody made a joke about something else"},
+      "measure": "plays-along",
+      "did": "played along",
+      "didnt": "explained yourself or went quiet",
+      "guess": "When somebody makes a joke about you: how often do you play along?"
+    },
+    {
+      "id": "praised",
+      "title": "Somebody praises you",
+      "dread": "Being praised in front of others",
+      "after": {"act": ["tell", "answer", "reason", "offer"], "words": 6},
+      "trigger": {"how": "line", "is": "somebody praised you"},
+      "control": {"how": "line", "is": "somebody said \"I see.\""},
+      "measure": "plays-down",
+      "did": "made it smaller",
+      "didnt": "let it stand",
+      "guess": "When somebody praises you: how often do you make it smaller?"
+    }
+  ]
+}

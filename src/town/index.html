@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Town</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="One square, five houses, and people to sit down with.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 7l7-5 7 5v8H1z' fill='%230000EE'/%3E%3Cpath d='M6 15v-5h4v5z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; color: #000; overflow: hidden; }
+  #arrival { position: fixed; inset: 0; font: 20px/1.4 "Times New Roman", Times, serif; }
+  #arrival.arrival-sheet { background: none; transition: opacity .3s linear; }
+  #arrival.arrival-sheet main { background: #fff; padding: 1.5em 1.7em 1em; box-sizing: border-box; width: min(30em, calc(100% - 48px)); }
+  #arrival.arrival-sheet h1 { font-size: clamp(44px, 5.4vw, 92px); }
+  #arrival.arrival-sheet hr { margin: 1.4em 0 .9em; }
+</style>
+</head>
+<body>
+<div id="arrival"><!-- written by src/town/main.js --></div>
+<noscript>This town needs JavaScript.</noscript>
+<script type="module" src="/dist/town.js"></script>
+</body>
+</html>

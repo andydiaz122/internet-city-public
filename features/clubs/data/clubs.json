@@ -1,0 +1,771 @@
+{
+ "about": {
+  "what": "24 clubs that somebody can found in the internet city. Every rule is written in proofs from proofs.json and was checked by clubs-work/door.mjs.",
+  "date": "2026-12-23",
+  "rule": "A tree of all, any and single proofs. ruleText is made by the program from the tree, so that no condition stays hidden.",
+  "readByAPerson": "Words in the rule that the founder typed. The program cannot judge them. A second person reads them before the door opens.",
+  "aliveFrom": "Smallest number of people with which the club is worth opening. An estimate from the kind of subject, not measured.",
+  "founder": "The founder goes through the own door like everybody else. If not, the club shows: the founder has not passed this door.",
+  "names": "Names and first topics were invented for this list. No real club, person or firm is meant."
+ },
+ "clubs": [
+  {
+   "id": "tenancy-lawyers",
+   "name": "The Notice Desk",
+   "forWhom": "Attorneys registered in New York who handle flats and houses, for tenants or for owners",
+   "rule": {
+    "all": [
+     {
+      "proof": "bar-register",
+      "with": {
+       "state": [
+        "NY"
+       ],
+       "status": [
+        "Currently registered",
+        "Due to reregister within 30 days of birthday"
+       ]
+      }
+     },
+     {
+      "any": [
+       {
+        "proof": "register-callback"
+       },
+       {
+        "proof": "member-vouching",
+        "with": {
+         "vouchers": 1
+        }
+       }
+      ]
+     },
+     {
+      "proof": "written-answer",
+      "with": {
+       "yes": 2,
+       "about": "one notice to quit that failed, without client or case number"
+      }
+     }
+    ]
+   },
+   "ruleText": "bar-register (state: NY; status: Currently registered or Due to reregister within 30 days of birthday) AND [register-callback OR member-vouching (vouchers: 1)] AND written-answer (yes: 2; about: one notice to quit that failed, without client or case number)",
+   "readByAPerson": [
+    "one notice to quit that failed, without client or case number"
+   ],
+   "firstTopic": "Which defect in a notice to quit still ends a case in your county, and which one do judges now forgive?",
+   "whyItWorksWithFivePeople": "Five people sit in five courts. The question has five right answers, and no book has them side by side.",
+   "aliveFrom": 2,
+   "alone": "The founder keeps a list of decisions of one court, one sentence each.",
+   "care": "No client, no case number, no talk about fees. The page says: this is talk among colleagues, not advice."
+  },
+  {
+   "id": "statistics-doctorates",
+   "name": "Residuals",
+   "forWhom": "People with a doctorate in statistics or biostatistics",
+   "rule": {
+    "all": [
+     {
+      "proof": "code-orcid"
+     },
+     {
+      "any": [
+       {
+        "proof": "dissertation-doi",
+        "with": {
+         "subjectWords": [
+          "statistic",
+          "probability"
+         ]
+        }
+       },
+       {
+        "proof": "orcid-institution-asserted",
+        "with": {
+         "level": [
+          "doctorate"
+         ],
+         "subjectWords": [
+          "statistic"
+         ]
+        }
+       },
+       {
+        "all": [
+         {
+          "proof": "authorship-crossref",
+          "with": {
+           "works": 3,
+           "subjectWords": [
+            "statistic"
+           ]
+          }
+         },
+         {
+          "proof": "live-exam",
+          "with": {
+           "yes": 2,
+           "about": "the own thesis"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "ruleText": "code-orcid AND [dissertation-doi (subjectWords: statistic or probability) OR orcid-institution-asserted (level: doctorate; subjectWords: statistic) OR [authorship-crossref (works: 3; subjectWords: statistic) AND live-exam (yes: 2; about: the own thesis)]]",
+   "readByAPerson": [
+    "statistic",
+    "probability",
+    "statistic",
+    "statistic",
+    "the own thesis"
+   ],
+   "firstTopic": "The sentence in your thesis that you would take back today.",
+   "whyItWorksWithFivePeople": "Five theses are five evenings. Everybody is once the expert and four times the listener.",
+   "aliveFrom": 3,
+   "alone": "The founder writes the page about the own thesis and leaves it on the table.",
+   "care": "Older doctors rarely have a thesis with an iD. The third way is for them."
+  },
+  {
+   "id": "one-book-slowly",
+   "name": "One Book, Slowly",
+   "forWhom": "Readers of long novels, one chapter a week",
+   "rule": {
+    "proof": "written-answer",
+    "with": {
+     "yes": 1,
+     "about": "100 words on the chapter of this week"
+    }
+   },
+   "ruleText": "written-answer (yes: 1; about: 100 words on the chapter of this week)",
+   "readByAPerson": [
+    "100 words on the chapter of this week"
+   ],
+   "firstTopic": "Middlemarch, first chapters: what does Dorothea think she is marrying?",
+   "whyItWorksWithFivePeople": "One table is a full reading circle. The chapter sets the pace, so nobody has to invent a subject.",
+   "aliveFrom": 1,
+   "alone": "A reading diary, one page for each chapter. The next reader finds it on the table.",
+   "care": "Only books that are in the public domain are shown in the city."
+  },
+  {
+   "id": "joiners",
+   "name": "The Offcut Shelf",
+   "forWhom": "Joiners and cabinet makers, with or without a certificate",
+   "rule": {
+    "any": [
+     {
+      "proof": "live-exam",
+      "with": {
+       "yes": 2,
+       "about": "a joint of the own work"
+      }
+     },
+     {
+      "proof": "member-vouching",
+      "with": {
+       "vouchers": 2
+      }
+     }
+    ]
+   },
+   "ruleText": "live-exam (yes: 2; about: a joint of the own work) OR member-vouching (vouchers: 2)",
+   "readByAPerson": [
+    "a joint of the own work"
+   ],
+   "firstTopic": "A joint that failed, and what the wood had been telling you.",
+   "whyItWorksWithFivePeople": "One failed joint with two pictures fills an evening. Five workshops have five different machines.",
+   "aliveFrom": 2,
+   "alone": "The founder shows one mistake a week with a picture.",
+   "care": "Craft has registers only in some places. A talk is fairer than a paper."
+  },
+  {
+   "id": "electricians",
+   "name": "Called Out at Night",
+   "forWhom": "Licensed electricians in Colorado, Connecticut and Delaware",
+   "rule": {
+    "all": [
+     {
+      "proof": "state-licence-open-data",
+      "with": {
+       "register": [
+        "CO",
+        "CT",
+        "DE"
+       ],
+       "licences": [
+        "JW",
+        "ME",
+        "ELECTRICAL UNLIMITED JOURNEYPERSON",
+        "ELECTRICAL UNLIMITED CONTRACTOR",
+        "Journeyperson Electrician",
+        "Master Electrician"
+       ],
+       "status": [
+        "Active",
+        "ACTIVE IN RENEWAL"
+       ]
+      }
+     },
+     {
+      "any": [
+       {
+        "proof": "member-vouching",
+        "with": {
+         "vouchers": 1
+        }
+       },
+       {
+        "proof": "live-exam",
+        "with": {
+         "yes": 2,
+         "about": "the last fault found"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "ruleText": "state-licence-open-data (register: CO or CT or DE; licences: JW or ME or ELECTRICAL UNLIMITED JOURNEYPERSON or ELECTRICAL UNLIMITED CONTRACTOR or Journeyperson Electrician or Master Electrician; status: Active or ACTIVE IN RENEWAL) AND [member-vouching (vouchers: 1) OR live-exam (yes: 2; about: the last fault found)]",
+   "readByAPerson": [
+    "the last fault found"
+   ],
+   "firstTopic": "The fault you find most often behind work that the owner did himself.",
+   "whyItWorksWithFivePeople": "Five people in three states see houses from the same decades. One picture of a junction box starts the talk.",
+   "aliveFrom": 2,
+   "alone": "The founder writes down one fault a week.",
+   "care": "The list of Delaware also holds permits for house owners. They are not electricians; the rule names the licences one by one."
+  },
+  {
+   "id": "town-parents",
+   "name": "Quarter Past Eight",
+   "forWhom": "Parents and others who bring children to school in one town",
+   "rule": {
+    "all": [
+     {
+      "proof": "paper-code-in-town"
+     },
+     {
+      "proof": "member-vouching",
+      "with": {
+       "vouchers": 1
+      }
+     }
+    ]
+   },
+   "ruleText": "paper-code-in-town AND member-vouching (vouchers: 1)",
+   "readByAPerson": [],
+   "firstTopic": "The crossing in front of the school at a quarter past eight: what exactly goes wrong, and who decides about it?",
+   "whyItWorksWithFivePeople": "Five parents of one school can stand at the crossing together the next morning.",
+   "aliveFrom": 2,
+   "alone": "The founder collects the answers of the town hall on one page.",
+   "care": "No names, pictures, classes or birthdays of children. The door asks for the notice board, never for a child."
+  },
+  {
+   "id": "second-start",
+   "name": "Second Start",
+   "forWhom": "People who are changing their occupation",
+   "rule": {
+    "proof": "written-answer",
+    "with": {
+     "yes": 1,
+     "about": "what I leave, what I learn, what I will have done by Sunday"
+    }
+   },
+   "ruleText": "written-answer (yes: 1; about: what I leave, what I learn, what I will have done by Sunday)",
+   "readByAPerson": [
+    "what I leave, what I learn, what I will have done by Sunday"
+   ],
+   "firstTopic": "For what did somebody pay you in the old trade that the new one also needs?",
+   "whyItWorksWithFivePeople": "Everybody promises one thing for Sunday. With five people the missing one is noticed; with fifty not.",
+   "aliveFrom": 1,
+   "alone": "A page with the promise of each week and what became of it.",
+   "care": "The present employer may be reading. The club is not listed with members, and names can be pen names."
+  },
+  {
+   "id": "maintainers",
+   "name": "Maintainers' Kitchen",
+   "forWhom": "People who look after an open program that others use",
+   "rule": {
+    "all": [
+     {
+      "any": [
+       {
+        "proof": "ssh-key-signature"
+       },
+       {
+        "proof": "code-github"
+       }
+      ]
+     },
+     {
+      "proof": "github-work-in-project",
+      "with": {
+       "commits": 20,
+       "firstOlderThanDays": 365
+      }
+     }
+    ]
+   },
+   "ruleText": "[ssh-key-signature OR code-github] AND github-work-in-project (commits: 20; firstOlderThanDays: 365)",
+   "readByAPerson": [],
+   "firstTopic": "An issue that you closed and should not have closed.",
+   "whyItWorksWithFivePeople": "All five have the same trouble with different programs, and none of them works for another.",
+   "aliveFrom": 2,
+   "alone": "The founder writes one decision a week, with the reason.",
+   "care": "Holes in security do not belong here."
+  },
+  {
+   "id": "night-physicians",
+   "name": "Four in the Morning",
+   "forWhom": "Physicians in the United States who work nights in hospitals",
+   "rule": {
+    "all": [
+     {
+      "proof": "npi-registry",
+      "with": {
+       "fields": [
+        "208M00000X",
+        "207P00000X",
+        "207R00000X"
+       ]
+      }
+     },
+     {
+      "any": [
+       {
+        "proof": "register-callback"
+       },
+       {
+        "proof": "member-vouching",
+        "with": {
+         "vouchers": 1
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "ruleText": "npi-registry (fields: 208M00000X or 207P00000X or 207R00000X) AND [register-callback OR member-vouching (vouchers: 1)]",
+   "readByAPerson": [],
+   "firstTopic": "What do you check at four in the morning that nobody taught you?",
+   "whyItWorksWithFivePeople": "Habits are short to tell and differ from house to house. Slow answers suit people who sleep by day.",
+   "aliveFrom": 3,
+   "alone": "Hard to keep alive alone; the founder invites two colleagues before the club is shown.",
+   "care": "No patients, also not \"without a name\". The page says so above every table."
+  },
+  {
+   "id": "nurses-handover",
+   "name": "Handover",
+   "forWhom": "Registered nurses with an active licence in Colorado; other states as they are added",
+   "rule": {
+    "all": [
+     {
+      "proof": "state-licence-open-data",
+      "with": {
+       "register": [
+        "CO"
+       ],
+       "licences": [
+        "RN"
+       ],
+       "status": [
+        "Active"
+       ]
+      }
+     },
+     {
+      "any": [
+       {
+        "proof": "member-vouching",
+        "with": {
+         "vouchers": 1
+        }
+       },
+       {
+        "proof": "live-exam",
+        "with": {
+         "yes": 2,
+         "about": "how you hand over a ward"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "ruleText": "state-licence-open-data (register: CO; licences: RN; status: Active) AND [member-vouching (vouchers: 1) OR live-exam (yes: 2; about: how you hand over a ward)]",
+   "readByAPerson": [
+    "how you hand over a ward"
+   ],
+   "firstTopic": "The one sentence in a handover that changed what you did next.",
+   "whyItWorksWithFivePeople": "Five wards, five ways to hand over. One sentence is enough for a contribution after a shift.",
+   "aliveFrom": 3,
+   "alone": "The founder collects sentences on a page.",
+   "care": "No patients. \"Active - With Conditions\" is not let in by the rule and not shown to anybody."
+  },
+  {
+   "id": "structural-engineers",
+   "name": "Load Path",
+   "forWhom": "Licensed engineers who sign drawings for buildings",
+   "rule": {
+    "all": [
+     {
+      "proof": "state-licence-open-data",
+      "with": {
+       "register": [
+        "CO",
+        "CT"
+       ],
+       "licences": [
+        "PE",
+        "PROFESSIONAL ENGINEER"
+       ],
+       "status": [
+        "Active",
+        "ACTIVE IN RENEWAL"
+       ]
+      }
+     },
+     {
+      "any": [
+       {
+        "proof": "member-vouching",
+        "with": {
+         "vouchers": 1
+        }
+       },
+       {
+        "proof": "live-exam",
+        "with": {
+         "yes": 2,
+         "about": "a detail you would not sign"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "ruleText": "state-licence-open-data (register: CO or CT; licences: PE or PROFESSIONAL ENGINEER; status: Active or ACTIVE IN RENEWAL) AND [member-vouching (vouchers: 1) OR live-exam (yes: 2; about: a detail you would not sign)]",
+   "readByAPerson": [
+    "a detail you would not sign"
+   ],
+   "firstTopic": "A drawing that you sent back, and the line that made you do it.",
+   "whyItWorksWithFivePeople": "One drawing with the names removed gives five opinions, and all five are used to signing for theirs.",
+   "aliveFrom": 3,
+   "alone": "The founder draws one detail a week.",
+   "care": "No drawings of real addresses."
+  },
+  {
+   "id": "small-firm-accountants",
+   "name": "The Thirteenth Month",
+   "forWhom": "Certified accountants who look after small firms",
+   "rule": {
+    "all": [
+     {
+      "proof": "state-licence-open-data",
+      "with": {
+       "register": [
+        "CO"
+       ],
+       "licences": [
+        "CPA"
+       ],
+       "status": [
+        "Active"
+       ]
+      }
+     },
+     {
+      "any": [
+       {
+        "proof": "member-vouching",
+        "with": {
+         "vouchers": 1
+        }
+       },
+       {
+        "proof": "live-exam",
+        "with": {
+         "yes": 2,
+         "about": "the first question to a new client"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "ruleText": "state-licence-open-data (register: CO; licences: CPA; status: Active) AND [member-vouching (vouchers: 1) OR live-exam (yes: 2; about: the first question to a new client)]",
+   "readByAPerson": [
+    "the first question to a new client"
+   ],
+   "firstTopic": "The first question you put to a new client, and what the answer usually hides.",
+   "whyItWorksWithFivePeople": "Most of them work alone in an office. Four colleagues are four more than on a normal day.",
+   "aliveFrom": 2,
+   "alone": "The founder writes one question a week.",
+   "care": "No client, no talk about own fees."
+  },
+  {
+   "id": "private-pilots",
+   "name": "Go Around",
+   "forWhom": "Private pilots with a certificate of the United States",
+   "rule": {
+    "all": [
+     {
+      "proof": "faa-airmen"
+     },
+     {
+      "proof": "live-exam",
+      "with": {
+       "yes": 2,
+       "about": "the last flight"
+      }
+     }
+    ]
+   },
+   "ruleText": "faa-airmen AND live-exam (yes: 2; about: the last flight)",
+   "readByAPerson": [
+    "the last flight"
+   ],
+   "firstTopic": "The landing you broke off: at which second did you decide?",
+   "whyItWorksWithFivePeople": "Everybody has one such landing. Five are enough to see that the seconds are alike.",
+   "aliveFrom": 2,
+   "alone": "The founder writes a diary of decisions.",
+   "care": "The host looks at the register by hand. The program does not fill in the form."
+  },
+  {
+   "id": "rook-endings",
+   "name": "Rook Endings",
+   "forWhom": "Chess players with a rating of 1,800 or more on Lichess",
+   "rule": {
+    "proof": "code-lichess",
+    "with": {
+     "ratingAtLeast": 1800,
+     "games": 50,
+     "accountOlderThanDays": 180
+    }
+   },
+   "ruleText": "code-lichess (ratingAtLeast: 1800; games: 50; accountOlderThanDays: 180)",
+   "readByAPerson": [],
+   "firstTopic": "One position a week. Write in your own words how you would go on, before you ask a program.",
+   "whyItWorksWithFivePeople": "The position does the work of a host. Five answers to one position are already a lesson.",
+   "aliveFrom": 1,
+   "alone": "The founder solves one position a week and leaves the text.",
+   "care": "The question is what you thought, not what is right. So a chess program gives no advantage."
+  },
+  {
+   "id": "old-street-names",
+   "name": "What This Street Was Called",
+   "forWhom": "People who know or want to know the past of one town",
+   "rule": {
+    "proof": "paper-code-in-town"
+   },
+   "ruleText": "paper-code-in-town",
+   "readByAPerson": [],
+   "firstTopic": "One photograph, one street: what stood there, and who still remembers it?",
+   "whyItWorksWithFivePeople": "Every street is a new subject. Five people know five streets.",
+   "aliveFrom": 1,
+   "alone": "The founder puts up one street a week. That is of use even if nobody comes.",
+   "care": "Photographs need a licence that is written down. Nothing about people who live there now."
+  },
+  {
+   "id": "german-evenings",
+   "name": "German on Thursdays",
+   "forWhom": "People who learn German and can hold a talk",
+   "rule": {
+    "proof": "live-exam",
+    "with": {
+     "yes": 2,
+     "about": "ten minutes of talk in German"
+    }
+   },
+   "ruleText": "live-exam (yes: 2; about: ten minutes of talk in German)",
+   "readByAPerson": [
+    "ten minutes of talk in German"
+   ],
+   "firstTopic": "Explain a rule of your kitchen so that the others could follow it.",
+   "whyItWorksWithFivePeople": "At a table of five everybody speaks. At a table of ten the best speaker speaks.",
+   "aliveFrom": 3,
+   "alone": "Not alone; two people can begin with letters.",
+   "care": "The rule asks for a skill. It never asks for mother tongue or origin."
+  },
+  {
+   "id": "who-says-so",
+   "name": "Who Says So?",
+   "forWhom": "Wikipedia editors who check sources",
+   "rule": {
+    "proof": "code-wikipedia",
+    "with": {
+     "edits": 500,
+     "accountOlderThanDays": 365
+    }
+   },
+   "ruleText": "code-wikipedia (edits: 500; accountOlderThanDays: 365)",
+   "readByAPerson": [],
+   "firstTopic": "A source that looked good and was wrong. How did you find out?",
+   "whyItWorksWithFivePeople": "One doubtful source a week is enough, and there is no lack of them.",
+   "aliveFrom": 1,
+   "alone": "The founder checks one source a week and writes down the way.",
+   "care": "No arrangements about votes on Wikipedia."
+  },
+  {
+   "id": "moth-lamp",
+   "name": "The Moth Lamp",
+   "forWhom": "People who record insects and other small animals",
+   "rule": {
+    "proof": "code-inaturalist",
+    "with": {
+     "observations": 100
+    }
+   },
+   "ruleText": "code-inaturalist (observations: 100)",
+   "readByAPerson": [],
+   "firstTopic": "What comes to your lamp this week, and what is missing compared with last year?",
+   "whyItWorksWithFivePeople": "Five lamps in five places are a small measuring network. Every night brings something new without a host.",
+   "aliveFrom": 1,
+   "alone": "A list of the week. It keeps its worth as a record.",
+   "care": "No exact places: they show where people live and where rare animals are."
+  },
+  {
+   "id": "figure-two",
+   "name": "Figure Two",
+   "forWhom": "Researchers who compute published results again",
+   "rule": {
+    "all": [
+     {
+      "proof": "code-orcid"
+     },
+     {
+      "proof": "authorship-crossref",
+      "with": {
+       "works": 2
+      }
+     }
+    ]
+   },
+   "ruleText": "code-orcid AND authorship-crossref (works: 2)",
+   "readByAPerson": [],
+   "firstTopic": "A figure that you could not rebuild from the paper, and the number that was missing.",
+   "whyItWorksWithFivePeople": "One paper a month, five people, five parts: data, code, method, figure, text.",
+   "aliveFrom": 2,
+   "alone": "The founder rebuilds one figure a month and puts the code on the table.",
+   "care": "The author of the paper is asked first, and the answer stands beside the finding."
+  },
+  {
+   "id": "lesson-that-fails",
+   "name": "The Lesson That Always Fails",
+   "forWhom": "Teachers at schools",
+   "rule": {
+    "any": [
+     {
+      "proof": "dkim-mail",
+      "with": {
+       "domains": [
+        "school-one.example",
+        "school-two.example"
+       ]
+      }
+     },
+     {
+      "proof": "member-vouching",
+      "with": {
+       "vouchers": 2
+      }
+     }
+    ]
+   },
+   "ruleText": "dkim-mail (domains: school-one.example or school-two.example) OR member-vouching (vouchers: 2)",
+   "readByAPerson": [
+    "school-one.example",
+    "school-two.example"
+   ],
+   "firstTopic": "The lesson that fails every year, although you prepare it well.",
+   "whyItWorksWithFivePeople": "Everybody has one. The other four teach another subject and see it with fresh eyes.",
+   "aliveFrom": 2,
+   "alone": "The founder writes the lesson down, and next year again.",
+   "care": "The two domains are placeholders: the founder types the real ones, and the door shows them. No pupils, no school names above the table. Some schools forbid private mail; the second way is for them."
+  },
+  {
+   "id": "open-books",
+   "name": "Open Books",
+   "forWhom": "Owners of small firms who tell each other real numbers",
+   "rule": {
+    "all": [
+     {
+      "proof": "domain-dns-txt",
+      "with": {
+       "domainOlderThanDays": 730
+      }
+     },
+     {
+      "proof": "written-answer",
+      "with": {
+       "yes": 2,
+       "about": "one real number of the own firm and what it taught"
+      }
+     }
+    ]
+   },
+   "ruleText": "domain-dns-txt (domainOlderThanDays: 730) AND written-answer (yes: 2; about: one real number of the own firm and what it taught)",
+   "readByAPerson": [
+    "one real number of the own firm and what it taught"
+   ],
+   "firstTopic": "The last price that you raised: by how much, what did you write to the customers, who left?",
+   "whyItWorksWithFivePeople": "Numbers are told to four people whom one knows, not to a crowd.",
+   "aliveFrom": 3,
+   "alone": "The founder begins with the own number. Nobody else will be first.",
+   "care": "One firm for each trade and town at a table. Competitors must not talk about future prices."
+  },
+  {
+   "id": "eight-lines",
+   "name": "Eight Lines",
+   "forWhom": "Translators of poems and prose, paid or not",
+   "rule": {
+    "proof": "written-answer",
+    "with": {
+     "yes": 2,
+     "about": "eight given lines, translated, read without the name"
+    }
+   },
+   "ruleText": "written-answer (yes: 2; about: eight given lines, translated, read without the name)",
+   "readByAPerson": [
+    "eight given lines, translated, read without the name"
+   ],
+   "firstTopic": "One line that you could not bring over, and what you gave up for it.",
+   "whyItWorksWithFivePeople": "The same eight lines in five versions are the whole evening.",
+   "aliveFrom": 1,
+   "alone": "One translation a week with a note on the loss.",
+   "care": "Only texts whose author died long enough ago, or whose licence allows it."
+  },
+  {
+   "id": "item-seven",
+   "name": "Item Seven on the Agenda",
+   "forWhom": "People who read the papers of their town council",
+   "rule": {
+    "proof": "paper-code-in-town"
+   },
+   "ruleText": "paper-code-in-town",
+   "readByAPerson": [],
+   "firstTopic": "The cheapest and the dearest item on the next agenda: who asked for them?",
+   "whyItWorksWithFivePeople": "An agenda of 200 pages is 40 pages each. The council sets the timetable.",
+   "aliveFrom": 1,
+   "alone": "The founder writes ten lines before each meeting. That alone is read in a small town.",
+   "care": "The door never asks for a party. The host says at the first table that this is not a club of a party."
+  },
+  {
+   "id": "two-letters",
+   "name": "Two Letters a Month",
+   "forWhom": "Anybody who likes to write and to wait",
+   "rule": {
+    "proof": "founder-judgement"
+   },
+   "ruleText": "founder-judgement",
+   "readByAPerson": [],
+   "firstTopic": "What has changed in your street since spring?",
+   "whyItWorksWithFivePeople": "Letters go in pairs that change every month. With five people one writes twice.",
+   "aliveFrom": 2,
+   "alone": "Not alone.",
+   "care": "No proof at all, but seven days of waiting. The club shows that a good door need not know anything."
+  }
+ ]
+}

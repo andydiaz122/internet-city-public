@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Rooms</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="description" content="Sit down with people who do not exist, before you sit down with those who do.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 7l7-5 7 5v8H1z' fill='%230000EE'/%3E%3Cpath d='M6 15v-5h4v5z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #fff; color: #000; overflow: hidden; color-scheme: only light; -webkit-text-size-adjust: none; }
+  #page { position: fixed; inset: 0; font: 20px/1.4 "Times New Roman", Times, serif; }
+  #slip { font: 20px/1.4 "Times New Roman", Times, serif; color: #000; background: #fff; border: 1px solid #000; border-radius: 0; padding: 1em 1.4em; width: min(34em, 88vw); box-sizing: border-box; }
+  #slip h2 { font-size: 1.2em; margin: 0 0 .6em; }
+  #slip > button { font: inherit; border: 0; background: none; padding: 0; color: #00e; text-decoration: underline; cursor: pointer; }
+  #slip::backdrop { background: rgb(255 255 255 / .8); }
+  #slip button:focus-visible, #page button:focus-visible, #page [tabindex="0"]:focus-visible { outline: 2px solid #000; outline-offset: 4px; }
+</style>
+</head>
+<body>
+<main id="page"></main>
+<dialog id="slip" aria-labelledby="slip-title"><h2 id="slip-title"></h2><div></div><button type="button">Put it away</button></dialog>
+<noscript>These pages need JavaScript.</noscript>
+<script type="module" src="/dist/rooms.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The private browser</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #b9b2a4; color: #000; overflow: hidden; font: 18px/24px "Times New Roman", Times, serif; }
+  form { position: fixed; z-index: 2; inset: 0 0 auto; display: flex; gap: 18px; align-items: center; padding: 6px 16px; background: #fff; box-shadow: 0 1px 4px rgb(45 30 15 / .25); }
+  input { flex: 1; min-width: 0; border: 0; outline: 0; font: 16px/24px Courier, monospace; }
+  button { all: unset; color: #0000ee; text-decoration: underline 1px; cursor: pointer; white-space: nowrap; }
+  button[disabled] { color: #888; cursor: default; }
+  button:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
+  #state { position: fixed; z-index: 2; inset: auto auto 0 0; margin: 0; max-width: 90%; padding: 4px 14px; background: #fff; color: #555; font-size: 15px; line-height: 20px; overflow-wrap: anywhere; }
+  #street { position: fixed; inset: 36px 0 28px; perspective: 1700px; }
+  /* A shop window seen a little from the side, as the city shows it: one 3D matrix over everything. */
+  #window { position: absolute; left: 50%; top: 50%; overflow: hidden; contain: strict; background: #fff; transform-origin: 0 0; }
+</style>
+</head>
+<body>
+<form>
+  <input name="url" aria-label="Address" spellcheck="false" autocomplete="off">
+  <button type="submit">Go</button> <button type="button" name="back">Back</button> <button type="button" name="forward">Forward</button>
+  <button type="button" name="reload">Reload</button> <button type="button" name="inside">Step inside</button> <button type="button" name="tilt">From the front</button>
+</form>
+<div id="street"><div id="window"></div></div>
+<p id="state">Nothing is open.</p>
+<script type="module" src="/dist/city.js"></script>
+</body>
+</html>

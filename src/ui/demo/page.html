@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>A pretend page</title>
+<body style="font: 17px/1.5 Georgia, serif; max-width: 34em; margin: 3em auto; padding: 0 1em; background: #fff">
+<h1>A pretend page</h1>
+<p>Any site could be here. This one was invented for the demonstration of the interface around it.</p>
+<p><input placeholder="A field in the page"></p>
+<script>
+  // Some pages want the keyboard, and once somebody has clicked into them Chrome lets them take it: again and again, or as soon as it is gone.
+  const field = document.querySelector('input'), take = () => field.focus();
+  if (location.search === '?eager') setInterval(take, 150);
+  if (location.search === '?stubborn') field.onblur = () => setTimeout(take);
+  // Nobody can look into a page of another origin, so it tells the tests itself what has reached it.
+  const tell = (what) => parent.postMessage(what + location.search, '*');
+  requestAnimationFrame(() => requestAnimationFrame(() => tell('there')));
+  onmousemove = () => tell('mouse');
+  onclick = () => { if (location.search) take(); tell('click'); };
+</script>

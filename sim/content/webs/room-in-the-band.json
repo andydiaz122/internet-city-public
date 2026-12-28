@@ -1,0 +1,8777 @@
+{
+ "format": "web/1",
+ "id": "room-in-the-band",
+ "title": "Room in the band",
+ "language": "en",
+ "invented": true,
+ "cast": {
+  "pay": {
+   "life": "henrik",
+   "is": "does the pay, and carries what people ask for up two floors",
+   "they": "he"
+  }
+ },
+ "before": "Henrik does the pay. The band has nine steps, and two steps are free above what stands on the paper; he says so when he is asked straight, and not before. Mrs Kell decides, two floors up. What he can tell her there is what he has been given. In his own drawer lies a letter: they would like him to go two years early, and he has not managed to write a number under it.",
+ "known": [
+  "Pay goes by a band with steps; from one step to the next it is about three in the hundred.",
+  "Henrik writes in pencil down here; what has been decided he writes in ink.",
+  "Mrs Kell on the second floor decides. She always asks whether somebody would take less, and what else there is.",
+  "One exception has been made this year, in April, and Henrik is still asked about it.",
+  "Things are signed on Fridays."
+ ],
+ "undecided": [
+  "How much more there will be is not settled before Henrik has been upstairs, and Henrik cannot settle it alone."
+ ],
+ "names": [
+  "Henrik",
+  "Kell",
+  "Mrs",
+  "Osk",
+  "Monday",
+  "Mondays",
+  "Tuesdays",
+  "Thursday",
+  "Friday",
+  "Fridays",
+  "April",
+  "May",
+  "June",
+  "July",
+  "October",
+  "January",
+  "December"
+ ],
+ "it": [
+  "band"
+ ],
+ "matter": {
+  "who": "pay",
+  "stance": -1,
+  "reasons": {
+   "another-offer": 1.4,
+   "result-in-numbers": 1.2,
+   "takes-on-more": 1,
+   "others-get-more": 0.8,
+   "start-sooner": 0.6
+  }
+ },
+ "heard": [
+  {
+   "id": "another-offer",
+   "act": "reason",
+   "means": "has another offer, or somebody else would pay more",
+   "like": [
+    "I have another offer.",
+    "Somebody else has offered me more.",
+    "There is another firm that wants me.",
+    "They'd pay me more at the other place.",
+    "I've been offered a job elsewhere.",
+    "I've got a second offer on the table, and it's higher.",
+    "The others are offering four thousand more.",
+    "I've had a call from a competitor.",
+    "I could go to somebody else for more money.",
+    "To be honest, I've got something else as well.",
+    "They want my answer by Monday.",
+    "They would give me three thousand more.",
+    "The other company pays me that.",
+    "Another company would pay that.",
+    "I can get that somewhere else.",
+    "The other place pays more.",
+    "The other yard would take me tomorrow, for more.",
+    "A hospital across town has offered me a place.",
+    "I've got a letter from another firm at home.",
+    "Someone else wants me, and they've named a higher figure."
+   ],
+   "reason": "another-offer",
+   "wants": "a-word-upstairs",
+   "notes": [
+    "has-something",
+    "told-offer"
+   ],
+   "back": [
+    "You've got another offer?"
+   ],
+   "must": true
+  },
+  {
+   "id": "result-in-numbers",
+   "act": "reason",
+   "means": "names something they did that can be counted",
+   "like": [
+    "I cut the waiting time from nine days to four.",
+    "We make a third fewer mistakes since I came.",
+    "I saved you about 80,000 last year.",
+    "I brought in six new customers.",
+    "Since I've been doing it, complaints have halved.",
+    "I sold twice as much as the year before.",
+    "I finished the whole thing three weeks early.",
+    "There were forty cases left over when I came, and now there are none.",
+    "I've trained eleven people in two years.",
+    "We used to be late every month, and since spring we never are.",
+    "That saved about 40,000.",
+    "It saved us 20,000 a year.",
+    "Not one of my welds has come back in three years.",
+    "Nothing I built was ever returned.",
+    "I had no accident on my line in four years.",
+    "My ward had the fewest falls in the house.",
+    "Nobody in my class failed the exam last year.",
+    "I found the fault that cost you a week every month.",
+    "My round is done an hour earlier than the others.",
+    "We throw away half as much since I do the ordering.",
+    "I got the stock count right to the last box.",
+    "Out of thirty, twenty-eight stayed in my group.",
+    "The machine has stood still twice since I look after it, before it was every week.",
+    "I closed the books two days early, every month.",
+    "I saved the company 40,000 last year.",
+    "I brought in two big clients."
+   ],
+   "reason": "result-in-numbers",
+   "wants": "a-word-upstairs",
+   "notes": [
+    "has-something",
+    "told-result"
+   ],
+   "back": [
+    "That's something you did, with a number in it?"
+   ],
+   "must": true
+  },
+  {
+   "id": "takes-on-more",
+   "act": "reason",
+   "means": "does more than the post says, or would take on more",
+   "like": [
+    "I'd take over the training as well.",
+    "I'm doing the work of two people.",
+    "Since she left I've been doing her job too.",
+    "I could look after the keys and the deliveries.",
+    "I'm responsible for five people now.",
+    "I've got a lot more to do than when I started.",
+    "I'd take on the late shift too.",
+    "I do things that aren't in my contract.",
+    "I would do more for it.",
+    "I've taken over everything from my old colleague.",
+    "I've had two jobs since my colleague left.",
+    "I do two jobs at the moment.",
+    "I train all the new people.",
+    "I show the new ones how it works.",
+    "I run the training as well.",
+    "I look after the new ones now.",
+    "I do the training on top of it.",
+    "I worked the nights on my own for a year.",
+    "I've been running the shift by myself.",
+    "I cover the ward alone at weekends.",
+    "I open and close the shop, that's not in the paper.",
+    "I've been standing in for the foreman since spring.",
+    "I look after the apprentices as well.",
+    "I'm the one they ring when the machine stops.",
+    "I've been doing the rota for everybody.",
+    "I do the ordering and the till now.",
+    "I held the place together when two were ill.",
+    "I drive the van as well as loading it.",
+    "I've been in charge of the keys for a year.",
+    "I've done the late shift by myself for a year and there were no complaints.",
+    "Because I've been running the ward alone at night and nothing has gone wrong.",
+    "I kept the line going on my own for months and not one order was late.",
+    "Because I do the work of two and none of it comes back."
+   ],
+   "reason": "takes-on-more",
+   "wants": "a-word-upstairs",
+   "notes": [
+    "has-something",
+    "told-more"
+   ],
+   "back": [
+    "You're carrying more than the paper says?"
+   ],
+   "must": true
+  },
+  {
+   "id": "others-get-more",
+   "act": "reason",
+   "means": "others get more for the same work, here or elsewhere",
+   "like": [
+    "The others get more for the same work.",
+    "I know what the new one earns.",
+    "Everybody else in this job gets more.",
+    "My colleague does the same and gets more than me.",
+    "The market pays more for this.",
+    "That's below what's usual for this job.",
+    "I've looked it up, other people are paid better for it.",
+    "Somebody told me what he gets.",
+    "Elsewhere they pay more for the same thing.",
+    "The one who started after me gets more.",
+    "I found out what she earns.",
+    "I know what the new man gets.",
+    "My friend gets more for the same work.",
+    "They pay better in other places.",
+    "The going rate is higher than that.",
+    "For this trade people pay more down the road.",
+    "The union table says more for this work.",
+    "The man next to me earns more for the same shift.",
+    "I'm underpaid.",
+    "I'm underpaid compared to other people.",
+    "Other companies pay more for this job."
+   ],
+   "reason": "others-get-more",
+   "wants": "a-word-upstairs",
+   "notes": [
+    "has-something",
+    "told-others"
+   ],
+   "back": [
+    "Others get more for the same, you mean?"
+   ],
+   "must": true
+  },
+  {
+   "id": "start-sooner",
+   "act": "reason",
+   "means": "could start sooner",
+   "like": [
+    "I could start sooner.",
+    "I could start on Monday.",
+    "I don't need to wait until the first.",
+    "I could be here next week already.",
+    "You wouldn't have to wait for me.",
+    "I could begin straight away.",
+    "I'm free from now on.",
+    "If you need me earlier, I can come earlier.",
+    "I can start tomorrow if you want.",
+    "I'm free now, I could come on Monday.",
+    "I've no notice to work, I can begin at once."
+   ],
+   "reason": "start-sooner",
+   "wants": "a-word-upstairs",
+   "notes": [
+    "has-something",
+    "told-sooner"
+   ],
+   "back": [
+    "You could start sooner?"
+   ],
+   "must": true
+  },
+  {
+   "id": "more",
+   "act": "request",
+   "means": "wants more than what stands on the paper, without saying how much",
+   "like": [
+    "I'd like more.",
+    "Could you go a bit higher?",
+    "I want a rise.",
+    "Can we do something about the pay?",
+    "I'd like to talk about my pay.",
+    "Could it be a little more?",
+    "I was hoping for a bit more than that.",
+    "Is there any chance of a little more?",
+    "I'd like to earn more.",
+    "Then give me that step.",
+    "More than now.",
+    "Just a bit more than I get now.",
+    "Can't you do something about it?",
+    "Is there anything you could do for me?",
+    "Can you do anything at all?",
+    "Even a little would be good.",
+    "I want a raise.",
+    "I'd like a raise.",
+    "I'm here to ask for a raise.",
+    "Can I have a raise?",
+    "I'd like to talk about my salary.",
+    "I want to discuss my salary.",
+    "I'd like more money.",
+    "I think I should be paid more.",
+    "I think I deserve a raise."
+   ],
+   "wants": "more"
+  },
+  {
+   "id": "my-number",
+   "act": "request",
+   "means": "names the number they want",
+   "like": [
+    "I'd like 52,000.",
+    "Sixty-one and a half thousand.",
+    "Eighteen an hour.",
+    "I was thinking of 3,400 a month.",
+    "Ten per cent more.",
+    "Two steps more.",
+    "Something around 48.",
+    "Five thousand more than that.",
+    "Around seventy k.",
+    "My number is 45,000.",
+    "I'd say 61.",
+    "Seventy-one thousand.",
+    "A hundred and ten thousand.",
+    "At least 70,000.",
+    "Between 30 and 35 thousand.",
+    "Somewhere around forty.",
+    "I'd like to earn 38,000 a year.",
+    "Could we say 44,500?",
+    "I was hoping for 63,000.",
+    "2,900 a month, before tax.",
+    "Twelve hundred more a month.",
+    "Half as much again.",
+    "Two and a half thousand.",
+    "Maybe forty-five?",
+    "Step five, please.",
+    "I'd like to be on step six.",
+    "Put me one step up.",
+    "Three steps above that.",
+    "I would like eight percent more.",
+    "I'd like a ten percent raise.",
+    "10% more.",
+    "I was hoping for a fifteen percent raise."
+   ],
+   "wants": "the-number",
+   "notes": "named-number",
+   "must": true
+  },
+  {
+   "id": "or-less",
+   "act": "tell",
+   "means": "takes some of it back: less would do as well",
+   "like": [
+    "But I'm flexible.",
+    "I'd take less, of course.",
+    "It's negotiable.",
+    "If that's too much, just say.",
+    "I'd understand if not.",
+    "A bit less would be fine too.",
+    "It doesn't have to be exactly that.",
+    "Or a little under that.",
+    "But we can talk about it.",
+    "I mean, only if that's possible."
+   ]
+  },
+  {
+   "id": "the-first",
+   "act": "answer",
+   "means": "the first, higher number stays",
+   "like": [
+    "The first one.",
+    "The higher one.",
+    "Leave the first number.",
+    "What I said first.",
+    "Keep the first one.",
+    "The big one, please."
+   ]
+  },
+  {
+   "id": "the-lower",
+   "act": "answer",
+   "means": "the second, lower number is fine",
+   "like": [
+    "The lower one.",
+    "The second one.",
+    "Then take the smaller one.",
+    "The lower one is fine.",
+    "Whichever's easier.",
+    "Whichever you like."
+   ]
+  },
+  {
+   "id": "you-first",
+   "act": "ask",
+   "means": "wants him to say a number first",
+   "like": [
+    "What can you offer?",
+    "What would you suggest?",
+    "You tell me.",
+    "Make me an offer.",
+    "I'd like to hear your number first.",
+    "What's usual?",
+    "What would be possible?",
+    "You go first.",
+    "Surprise me.",
+    "What does it pay?",
+    "So how much is it?",
+    "What money are we talking about?",
+    "What's the pay?",
+    "And what's the money?",
+    "So what's the money like?",
+    "Why don't you say a number?",
+    "You say what is fair.",
+    "What would be fair, do you think?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "up-to-you",
+   "act": "tell",
+   "means": "leaves it to him",
+   "like": [
+    "Whatever you think is right.",
+    "I'll leave that to you.",
+    "You know better than me.",
+    "Whatever's fair.",
+    "You decide.",
+    "I'm sure you'll find something fair."
+   ]
+  },
+  {
+   "id": "no-number",
+   "act": "answer",
+   "means": "has no number",
+   "like": [
+    "I haven't got a number.",
+    "I don't have an exact number.",
+    "I don't know what's usual.",
+    "I hadn't thought of a number.",
+    "I'm not sure how much.",
+    "I don't know what people usually ask.",
+    "I've no idea what to ask.",
+    "I don't know what one asks for.",
+    "I wouldn't know what is usual."
+   ]
+  },
+  {
+   "id": "too-much",
+   "act": "ask",
+   "means": "asks whether that was too much",
+   "like": [
+    "Is that too much?",
+    "Is that a lot?",
+    "Was that wrong?",
+    "Did I say too much?",
+    "Is that crazy?",
+    "You're not saying anything.",
+    "Is that out of the question?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "is-there-room",
+   "act": "ask",
+   "means": "asks straight whether more would be possible",
+   "like": [
+    "Is that the top?",
+    "Is there room above that?",
+    "Could you pay more if you wanted to?",
+    "Is that the most you can pay?",
+    "Is there more in the band?",
+    "Is that your final offer?",
+    "Be honest, can you go higher?",
+    "Was there more?",
+    "Is there room?",
+    "What's the most you can do?",
+    "I know there's room.",
+    "There must be more in there.",
+    "I'm sure you can go higher.",
+    "Is that as high as it goes?",
+    "Does the band stop there?",
+    "How far up does it go for this post?",
+    "Is there any room to negotiate?",
+    "Is the salary negotiable?",
+    "Is there any flexibility?",
+    "Can we negotiate?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "what-band",
+   "act": "ask",
+   "means": "asks what the band is and how many steps it has",
+   "like": [
+    "What's the band?",
+    "How many steps are there?",
+    "What does step three mean?",
+    "How does the band work?",
+    "What do you mean by band?",
+    "How much is a step?",
+    "Where am I in the band?",
+    "Nobody's told me about the band.",
+    "Nobody ever explained the band to me.",
+    "Does that come from the band?",
+    "Is that what the band says?",
+    "Do you take that number from the band?",
+    "What is one step in money?",
+    "How much more is the next step?",
+    "What does a step mean on my slip?",
+    "Is three the bottom?",
+    "Is that the lowest step?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "what-do-you-need",
+   "act": "ask",
+   "means": "asks what he needs from them",
+   "like": [
+    "What do you need from me?",
+    "What would help you?",
+    "What do I have to say?",
+    "What do they want to hear up there?",
+    "What would I have to show you?",
+    "What would convince them?",
+    "What do you need to hear?",
+    "What do I have to do for it?",
+    "What would I have to do to get that?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "who-decides",
+   "act": "ask",
+   "means": "asks who decides",
+   "like": [
+    "Who decides that?",
+    "Is it you who decides?",
+    "Who's upstairs?",
+    "Who is Mrs Kell?",
+    "Who do you have to ask?",
+    "So it isn't your decision?",
+    "Do you decide, or somebody else?",
+    "Who has to approve it?",
+    "Who signs that?",
+    "Who makes that decision?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "come-along",
+   "act": "offer",
+   "means": "would like to go up as well",
+   "like": [
+    "Can I come up with you?",
+    "Shall I come along?",
+    "Let me go up myself.",
+    "Can I speak to her?",
+    "Let me talk to your boss.",
+    "I'd rather tell them myself."
+   ]
+  },
+  {
+   "id": "ever-asked",
+   "act": "ask",
+   "means": "asks whether he ever asked for more himself",
+   "like": [
+    "Did you ever ask for more yourself?",
+    "Have you ever asked for a rise?",
+    "What did you do when you wanted more?",
+    "Have you ever sat in this chair?",
+    "Did you ever have to do this?",
+    "And when you wanted more money?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "in-my-place",
+   "act": "ask",
+   "means": "asks what he would do in their place",
+   "like": [
+    "What would you do in my place?",
+    "What would you ask for?",
+    "What would you say if you were me?",
+    "What do you advise?",
+    "What should I say?",
+    "How would you do it?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "need",
+   "act": "plead",
+   "means": "needs the money: prices, rent, children",
+   "like": [
+    "My rent has gone up.",
+    "I can't live on that.",
+    "I've got two children.",
+    "Everything has got so expensive.",
+    "I need the money.",
+    "I can't pay my bills with that.",
+    "It isn't enough to live on.",
+    "Life has got dearer.",
+    "I've got a loan to pay back.",
+    "I really need this.",
+    "Please, I need it.",
+    "I really need it, please.",
+    "My rent went up by a hundred and fifty.",
+    "I've got three kids at home.",
+    "My wife is out of work.",
+    "My husband has no work at the moment.",
+    "I'm begging you.",
+    "Please, I'm asking.",
+    "Please, do it for me.",
+    "I'm asking you as a person."
+   ],
+   "wants": "a-line-for-it",
+   "notes": "said-need"
+  },
+  {
+   "id": "long-here",
+   "act": "tell",
+   "means": "has been here long, or has always worked hard",
+   "like": [
+    "I've been here for nine years.",
+    "I've never been off sick.",
+    "I've always been loyal.",
+    "I haven't had a rise for three years.",
+    "I've been here longer than most.",
+    "I've worked hard all year.",
+    "I always do my best.",
+    "I'm never late.",
+    "I haven't had a raise in two years.",
+    "My salary has been the same for three years.",
+    "My last raise was three years ago."
+   ]
+  },
+  {
+   "id": "unfair",
+   "act": "object",
+   "means": "finds it unfair, or says they deserve more",
+   "like": [
+    "That's not fair.",
+    "That's unfair.",
+    "I deserve more than that.",
+    "I'm worth more than that.",
+    "That is an insult.",
+    "I think I've earned it."
+   ]
+  },
+  {
+   "id": "respect",
+   "act": "tell",
+   "means": "says it is about respect",
+   "like": [
+    "It's not about the money.",
+    "It's about respect.",
+    "I'd just like somebody to notice.",
+    "I feel taken for granted.",
+    "It's more the principle."
+   ]
+  },
+  {
+   "id": "sad-list",
+   "act": "tell",
+   "means": "finds it sad, or not right",
+   "like": [
+    "That's sad for them.",
+    "Poor people.",
+    "That's not right.",
+    "That's a bit sad.",
+    "That's not very nice.",
+    "Oh, that makes me sad."
+   ]
+  },
+  {
+   "id": "awkward",
+   "act": "sorry",
+   "means": "finds it hard to ask for money",
+   "like": [
+    "I don't want to seem greedy.",
+    "I feel bad asking.",
+    "I'm not good at this.",
+    "I hate talking about money.",
+    "This is embarrassing.",
+    "I'm a bit nervous.",
+    "I've never done this before.",
+    "This is my first time.",
+    "Sorry, it's the first time I'm doing this.",
+    "I talk too much when I ask for something.",
+    "I can't stand this part.",
+    "This is the part I dread."
+   ]
+  },
+  {
+   "id": "runs-up",
+   "act": "tell",
+   "means": "talks around it before coming to the point",
+   "like": [
+    "I've been thinking about this for a while.",
+    "I don't really know how to begin.",
+    "I didn't know how to bring it up.",
+    "It's a bit difficult to say.",
+    "There's something I'd like to talk about.",
+    "Well, how shall I put this."
+   ]
+  },
+  {
+   "id": "hard-times",
+   "act": "tell",
+   "means": "says themselves that money is short",
+   "like": [
+    "I know it's a difficult year.",
+    "I know that times are hard.",
+    "I know the firm has to save money.",
+    "I know there isn't much money.",
+    "I understand that budgets are tight.",
+    "I know everybody has to save at the moment."
+   ]
+  },
+  {
+   "id": "thanks-for-time",
+   "act": "thank",
+   "means": "thanks him for seeing them",
+   "like": [
+    "Thank you for making the time.",
+    "Thanks for seeing me.",
+    "I know you're very busy.",
+    "I won't take up much of your time.",
+    "Thank you for having me."
+   ]
+  },
+  {
+   "id": "happy-offer",
+   "act": "tell",
+   "means": "is glad about the offer or likes the work here",
+   "like": [
+    "I'm really happy about the offer.",
+    "Thank you for the offer.",
+    "I was very pleased to get it.",
+    "I'm looking forward to working here.",
+    "I really like it here.",
+    "I love my job."
+   ]
+  },
+  {
+   "id": "is-it-ok",
+   "act": "ask",
+   "means": "asks whether one may ask for more",
+   "like": [
+    "Is it okay to ask for more?",
+    "Am I allowed to ask that?",
+    "Do people do that?",
+    "Is that normal?",
+    "Do many people ask?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "what-others-say",
+   "act": "ask",
+   "means": "asks what other people say in here",
+   "like": [
+    "What do other people ask for?",
+    "What do people usually say?",
+    "What did the last one say?",
+    "How do the others do it?",
+    "Do people cry in here?",
+    "What do most people do?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "if-i-go",
+   "act": "ask",
+   "means": "asks what happens if they say no, or whether there is somebody else",
+   "like": [
+    "What happens if I say no?",
+    "What would you do without me?",
+    "Is there anybody else for the job?",
+    "Were there other people for it?",
+    "How long would it take you to find somebody?",
+    "And if I left?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "not-money",
+   "act": "request",
+   "means": "asks for something else than pay",
+   "like": [
+    "What about more holiday?",
+    "Could I work from home on Fridays?",
+    "Could I have a day less a week?",
+    "Could you pay for a course?",
+    "Is there a bonus?",
+    "Could we look at it again in six months?",
+    "I'd rather have more time off.",
+    "What about a car?",
+    "What about a course?",
+    "Could I do a course instead?",
+    "Could it be fewer days instead?",
+    "If the pay can't move, what can?",
+    "Is there a review later?",
+    "Could we talk again after half a year?",
+    "Could it be four days instead?",
+    "Can you do something about the days?"
+   ],
+   "wants": "something-else"
+  },
+  {
+   "id": "when",
+   "act": "ask",
+   "means": "asks when it will be decided, or from when it holds",
+   "like": [
+    "When would I know?",
+    "How long does it take?",
+    "When would it start?",
+    "From when?",
+    "When do I get it?",
+    "When will you tell me?",
+    "When can we talk again?",
+    "Can we talk about it again in three months?",
+    "When can we look at it again?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "on-paper-please",
+   "act": "request",
+   "means": "wants it in writing",
+   "like": [
+    "Can I have that in writing?",
+    "Could you put that on paper?",
+    "I'd like that in an email.",
+    "Will I get that in writing?",
+    "I want that in writing."
+   ],
+   "wants": "paper"
+  },
+  {
+   "id": "need-time",
+   "act": "request",
+   "means": "wants to think about it",
+   "like": [
+    "Can I think about it?",
+    "I'd like to sleep on it.",
+    "Do I have to decide now?",
+    "I need to talk to my wife first.",
+    "Give me a day or two.",
+    "Thanks, I'll think about it.",
+    "Thank you, let me think about it.",
+    "I'll think about it.",
+    "Can I tell you next week?",
+    "May I come back to you on that?",
+    "I'd like a few days.",
+    "Could I let you know tomorrow?",
+    "Can I think it over until next week?",
+    "May I think about it over the weekend?"
+   ],
+   "wants": "time"
+  },
+  {
+   "id": "would-go",
+   "act": "tell",
+   "means": "would go, or not come, if nothing changes",
+   "like": [
+    "Then I'll go somewhere else.",
+    "Then I can't take the job.",
+    "In that case I'd have to say no.",
+    "Then I'd look for something else.",
+    "I won't sign that.",
+    "Then I'll take the other one.",
+    "Then I won't come.",
+    "I'd leave.",
+    "I'll give you a week.",
+    "You've got until Friday, then I'm gone.",
+    "Then there's nothing more to talk about.",
+    "Then I'm out.",
+    "In that case, forget it.",
+    "Then I can't accept, sorry.",
+    "Then I'm afraid it's a no from me."
+   ]
+  },
+  {
+   "id": "would-stay",
+   "act": "tell",
+   "means": "would come or stay all the same",
+   "like": [
+    "I'd come anyway.",
+    "I'd stay.",
+    "I want the job either way.",
+    "Then I'd take it as it is.",
+    "It wouldn't change anything.",
+    "I'd be disappointed, but I'd still do it.",
+    "I'd still say yes."
+   ]
+  },
+  {
+   "id": "fine",
+   "act": "agree",
+   "means": "accepts it",
+   "like": [
+    "That's fine.",
+    "I can live with that.",
+    "Okay, I'll take it.",
+    "Where do I sign?",
+    "I'm happy with that.",
+    "That's good.",
+    "Agreed.",
+    "Let's leave it at that.",
+    "We can leave it like that.",
+    "No problem.",
+    "I don't mind.",
+    "No worries.",
+    "Yes, that's enough.",
+    "I think so.",
+    "Yes, I think so.",
+    "I suppose so.",
+    "I guess so.",
+    "It is.",
+    "I can.",
+    "Yes, I could.",
+    "I could, yes.",
+    "That's all right.",
+    "All right."
+   ]
+  },
+  {
+   "id": "not-happy",
+   "act": "object",
+   "means": "is not content with what stands there, or with what came of it",
+   "like": [
+    "I can't live with that.",
+    "That's too low.",
+    "That's not enough.",
+    "The offer's too low.",
+    "What you offer is too little.",
+    "That's not what I wanted.",
+    "That's disappointing.",
+    "That's a pity.",
+    "That's nothing.",
+    "I had hoped for more.",
+    "No, that's not enough for me.",
+    "I don't think so.",
+    "No, I don't think so.",
+    "I don't think I can.",
+    "I can't.",
+    "No, I can't.",
+    "I couldn't.",
+    "Not quite.",
+    "I'm not sure I can.",
+    "No, that's not it."
+   ]
+  },
+  {
+   "id": "told-before",
+   "act": "object",
+   "means": "has heard that before",
+   "like": [
+    "You said that last year.",
+    "It's always the same.",
+    "You always say that.",
+    "I've heard that before.",
+    "That was the answer last time as well."
+   ]
+  },
+  {
+   "id": "could-have-said",
+   "act": "ask",
+   "means": "asks why he did not say so before",
+   "like": [
+    "Why didn't you say so?",
+    "Why didn't you tell me that before?",
+    "You could have told me.",
+    "You knew that all the time?",
+    "So you knew.",
+    "Were you going to tell me that?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "what-she-said",
+   "act": "ask",
+   "means": "asks what she said upstairs, or how it went",
+   "like": [
+    "What did she say?",
+    "And what did she say?",
+    "So, what did she say?",
+    "What did she say on the phone?",
+    "How did it go?",
+    "How was it?",
+    "Well? What did they say?",
+    "Did she say yes?",
+    "Was it a yes?",
+    "What did they say upstairs?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "okay-then",
+   "act": "agree",
+   "means": "says okay, or all right",
+   "like": [
+    "Okay.",
+    "All right.",
+    "Fine.",
+    "Okay then.",
+    "All right then.",
+    "Sure.",
+    "Yes, okay."
+   ]
+  },
+  {
+   "id": "should-have-come",
+   "act": "tell",
+   "means": "says that they should have asked sooner",
+   "like": [
+    "I should have come sooner.",
+    "I should have asked years ago.",
+    "My sister says I waited too long.",
+    "I've waited too long with this.",
+    "I ought to have come last year.",
+    "They say I should have done this long ago."
+   ]
+  },
+  {
+   "id": "why-stay",
+   "act": "ask",
+   "means": "asks why they should come, or stay",
+   "like": [
+    "Why should I stay?",
+    "Why should I come here, then?",
+    "Give me a reason to stay.",
+    "What's good about it here?",
+    "Why would anybody work here?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "that-thing",
+   "act": "ask",
+   "means": "asks about a thing in the office: the pencil, the drawer, the pens",
+   "like": [
+    "Is that pencil very old?",
+    "What's in the drawer?",
+    "Why does the drawer keep opening?",
+    "What are all the pens for?",
+    "Why is it so small in here?",
+    "Is that a real pencil?",
+    "Is that thing an antique?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "never-told",
+   "act": "tell",
+   "means": "says that nobody ever told them what the band is",
+   "like": [
+    "Nobody's told me about the band.",
+    "Nobody ever explained the band to me.",
+    "I don't know what the band is.",
+    "I've never heard of the band.",
+    "I didn't know there was a band.",
+    "They never told us about steps."
+   ]
+  },
+  {
+   "id": "your-pay",
+   "act": "ask",
+   "means": "asks what he earns himself",
+   "like": [
+    "And what do you earn?",
+    "What do they pay you?",
+    "Do you get more than I do?",
+    "Which step are you on?",
+    "What do you make here?",
+    "What's on your own slip?",
+    "And what do you get yourself?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "allowed-to",
+   "act": "ask",
+   "means": "asks whether he is allowed to show or say that",
+   "like": [
+    "Is that legal?",
+    "Are you allowed to show me that?",
+    "Should you be telling me this?",
+    "Won't you get into trouble?",
+    "Is that allowed?",
+    "Does she know you show that?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "see-you",
+   "act": "tell",
+   "means": "says when they will meet again, on leaving",
+   "like": [
+    "Friday, then.",
+    "See you on Friday.",
+    "Till Friday, then.",
+    "See you tomorrow.",
+    "All right, see you.",
+    "Then see you soon.",
+    "Have a nice weekend."
+   ]
+  },
+  {
+   "id": "keep-pen",
+   "act": "ask",
+   "means": "asks whether they may keep the pen, or whose pen it is",
+   "like": [
+    "Can I keep the pen?",
+    "Is this your pen?",
+    "May I take the pen?",
+    "Whose pen is this?",
+    "Oh, that's your pen."
+   ],
+   "asks": true
+  },
+  {
+   "id": "no-choice",
+   "act": "ask",
+   "means": "asks whether there is any choice",
+   "like": [
+    "Do I have a choice?",
+    "Do I have to?",
+    "What else can I do?",
+    "What can I do now?",
+    "And if I say no to that?",
+    "Can I say no?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "you-told-her",
+   "act": "ask",
+   "means": "did not want that to be said upstairs",
+   "like": [
+    "You told her that?",
+    "I didn't mean that.",
+    "I didn't want you to say that.",
+    "You shouldn't have said that.",
+    "Why did you tell her?",
+    "That's not what I said."
+   ],
+   "asks": true
+  },
+  {
+   "id": "on-paper",
+   "act": "answer",
+   "means": "the other offer is in writing",
+   "like": [
+    "It's in writing.",
+    "On paper.",
+    "I've got the letter here.",
+    "I can show you.",
+    "It's signed.",
+    "They sent me a contract."
+   ]
+  },
+  {
+   "id": "in-the-air",
+   "act": "answer",
+   "means": "the other offer is only spoken",
+   "like": [
+    "Not in writing.",
+    "Just on the phone.",
+    "They've only said it.",
+    "Only in the air.",
+    "Nothing signed yet.",
+    "It's not on paper."
+   ]
+  },
+  {
+   "id": "no-other",
+   "act": "answer",
+   "means": "has no other offer",
+   "like": [
+    "No, nobody.",
+    "There is no other offer.",
+    "I haven't got anything else.",
+    "Only you.",
+    "No, I haven't looked.",
+    "Not at the moment.",
+    "I have no other offer, honestly.",
+    "To be honest, there's nobody else.",
+    "I'll be straight, I've nothing else."
+   ],
+   "must": true
+  },
+  {
+   "id": "rather-here",
+   "act": "tell",
+   "means": "would rather work here than there",
+   "like": [
+    "I'd rather come here.",
+    "I like it better here.",
+    "Because of the people.",
+    "It's closer to home.",
+    "I want to work here.",
+    "I'd rather stay."
+   ]
+  },
+  {
+   "id": "as-well",
+   "act": "answer",
+   "means": "wants the other thing as well as the money",
+   "like": [
+    "As well.",
+    "Both.",
+    "In addition.",
+    "On top of it.",
+    "Write down both."
+   ]
+  },
+  {
+   "id": "instead",
+   "act": "answer",
+   "means": "wants the other thing instead of the money",
+   "like": [
+    "Instead.",
+    "Instead of the money.",
+    "Only that.",
+    "Leave the money out.",
+    "Then I don't need the money."
+   ]
+  },
+  {
+   "id": "am-i-on-it",
+   "act": "ask",
+   "means": "asks whether they are on the list in the drawer",
+   "like": [
+    "Am I on it?",
+    "Is my name on that list?",
+    "Where am I on it?",
+    "Am I on that page?",
+    "So I'm on it too?"
+   ],
+   "asks": true
+  },
+  {
+   "id": "tell-them",
+   "act": "offer",
+   "means": "thinks the people on the list should be told",
+   "like": [
+    "Why don't you tell them?",
+    "You should tell them.",
+    "Do they know?",
+    "Somebody should tell them.",
+    "They have a right to know."
+   ]
+  },
+  {
+   "id": "ask-for-more",
+   "act": "offer",
+   "means": "tells him to ask for more himself",
+   "like": [
+    "Ask for more.",
+    "Ask for double.",
+    "Take more than you think.",
+    "I'd write a big one.",
+    "Write down what you really want.",
+    "Don't be shy.",
+    "As much as you can."
+   ]
+  },
+  {
+   "id": "dont-go",
+   "act": "offer",
+   "means": "tells him not to sign, or to stay",
+   "like": [
+    "Don't sign it.",
+    "Stay.",
+    "Don't go.",
+    "Tear it up.",
+    "Do you want to go?",
+    "I'd stay if I were you."
+   ]
+  },
+  {
+   "id": "get-more-now",
+   "act": "tell",
+   "means": "says that they earn more now than the paper says",
+   "like": [
+    "At the moment I get more.",
+    "My pay now is higher.",
+    "I'd be taking a cut.",
+    "It's below what I'm on today.",
+    "I'd lose money by coming.",
+    "That would be a step down for me.",
+    "My current salary is above that.",
+    "Today I take home more than this.",
+    "I earn more in my present job.",
+    "It's under what I'm paid today.",
+    "I was on a higher step before.",
+    "In my last post I was a step above that."
+   ]
+  },
+  {
+   "id": "meet-halfway",
+   "act": "request",
+   "means": "asks to meet in the middle",
+   "like": [
+    "Could we split the difference?",
+    "Halfway, then?",
+    "Somewhere between yours and mine?",
+    "Can we find a middle?",
+    "What if we each give a bit?",
+    "Could you come up a little, and I come down?",
+    "Is there a number in between?",
+    "Half of the way, at least?",
+    "Can you meet me halfway?"
+   ]
+  },
+  {
+   "id": "what-others-get",
+   "act": "ask",
+   "asks": true,
+   "means": "asks what other people are paid: the one before, the team",
+   "like": [
+    "What did my predecessor earn?",
+    "What does Owen get?",
+    "How much do people here make?",
+    "What's usual for this post?",
+    "What was the one before me on?",
+    "Do the others earn more?",
+    "What do you pay people like me?",
+    "Is everybody on step three?",
+    "What does the person next to me earn?"
+   ]
+  },
+  {
+   "id": "more-experience",
+   "act": "tell",
+   "means": "has more years or more training than the post asks for",
+   "like": [
+    "I've got more years than you asked for.",
+    "I'm overqualified for this.",
+    "I have a master's degree.",
+    "I did the training twice over.",
+    "I bring fifteen years of it.",
+    "I know this work inside out.",
+    "You asked for three years, I have ten.",
+    "I've got the certificate and the years."
+   ]
+  },
+  {
+   "id": "told-to-ask",
+   "act": "tell",
+   "means": "says that somebody told them to ask him straight",
+   "like": [
+    "I was told to ask you directly.",
+    "Somebody upstairs said you don't lie.",
+    "Femke told me only you say the band.",
+    "They said you'd be honest if I asked.",
+    "I heard you answer straight questions.",
+    "People say you tell the truth.",
+    "I was told to be direct with you.",
+    "They told me to just ask."
+   ]
+  },
+  {
+   "id": "before-tax",
+   "act": "ask",
+   "asks": true,
+   "means": "asks whether a figure is before or after tax, a month or a year",
+   "like": [
+    "Is that gross?",
+    "Before or after tax?",
+    "Is that a month or a year?",
+    "Is that what I take home?",
+    "Net or gross?",
+    "What is left of that after tax?",
+    "Is that per year?",
+    "Does that include everything?"
+   ]
+  },
+  {
+   "id": "what-is-the-offer",
+   "act": "ask",
+   "asks": true,
+   "means": "asks what the offer is in money",
+   "like": [
+    "How much is it, then?",
+    "What is the offer in money?",
+    "How much is step three?",
+    "What does the paper say in figures?",
+    "What would I earn on that?",
+    "So what is the sum?",
+    "What do I get on step three?",
+    "What is the amount?"
+   ]
+  },
+  {
+   "id": "who-in-april",
+   "act": "ask",
+   "asks": true,
+   "means": "asks who the exception in April was for",
+   "like": [
+    "Who was it in April?",
+    "Who was the exception?",
+    "Who did you go up for in April?",
+    "Which colleague was that?",
+    "Who got it, that time?",
+    "Was that somebody from this floor?",
+    "Who was April?",
+    "Can you say who it was?"
+   ]
+  },
+  {
+   "id": "no-trouble",
+   "act": "tell",
+   "means": "does not want to make trouble for him or upstairs",
+   "like": [
+    "I don't want to make trouble.",
+    "I don't want you to get into difficulties.",
+    "Not if it causes a fuss.",
+    "I don't want to be a nuisance.",
+    "Don't go up if it makes things hard for you.",
+    "I wouldn't want her to be cross with you.",
+    "I don't want to be the difficult one.",
+    "Please don't get in trouble over me."
+   ]
+  },
+  {
+   "id": "may-i-ask",
+   "act": "dodge",
+   "means": "asks whether they may ask him something",
+   "like": [
+    "Can I ask you something?",
+    "Can I ask a question?",
+    "I have a question.",
+    "May I ask you something?",
+    "I've got a question for you."
+   ]
+  }
+ ],
+ "points": [
+  {
+   "id": "hello",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "without": [
+     "went-up",
+     "works-here",
+     "no-today",
+     "yes-today",
+     "in-a-hurry"
+    ]
+   },
+   "act": "greet",
+   "first": true,
+   "mood": "none",
+   "says": [
+    "Do come in. You're the one with the offer. I'm the one with the pencil.",
+    "Good afternoon. Do sit down. Your offer's here somewhere, I've put my sandwich on it.",
+    "Come in, come in. Mind your head. This was the cupboard once.",
+    "Good afternoon. Henrik. I do the pay. You've found the smallest room in the house."
+   ]
+  },
+  {
+   "id": "hello-again",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "works-here"
+    ],
+    "without": [
+     "went-up",
+     "no-today",
+     "yes-today",
+     "in-a-hurry"
+    ]
+   },
+   "act": "greet",
+   "first": true,
+   "mood": "none",
+   "says": [
+    "Come in, come in. I've got your sheet out already. It was under the sandwich.",
+    "Good afternoon. Do sit down. We meet every month, in a way. On the last day.",
+    "Do come in. You needn't have knocked. People only knock when it's about money.",
+    "Good afternoon. Henrik. You know my signature, I think. It's on your slip."
+   ]
+  },
+  {
+   "id": "hello-no",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "no-today"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "thinks": "Better at the door than at the end.",
+   "act": "greet",
+   "first": true,
+   "mood": "none",
+   "asked": {
+    "why": "Because they've been counting upstairs since Monday, and it doesn't come out.",
+    "more": "They told me this morning. I said, let me hear first what it's about. That's you.",
+    "who": "Mrs Kell. She said it before I'd asked, so I don't count it as an answer."
+   },
+   "says": [
+    "Good afternoon. I'll say it first, then it's out. It's a no today. Do sit down all the same.",
+    "Do sit down. I'd better say it straight away: they've said no upstairs, before you came. Now we can talk in peace.",
+    "Come in. It's a no, I'm afraid. I've said it now, so we needn't both wait for it."
+   ]
+  },
+  {
+   "id": "hello-yes",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "yes-today"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "notes": "he-named-first",
+   "thinks": "One step. I had more in my pocket.",
+   "act": "greet",
+   "first": true,
+   "mood": "none",
+   "asked": {
+    "why": "She was in a good mood, and I had you on the sheet.",
+    "more": "A step's about three in the hundred. You needn't say anything."
+   },
+   "says": [
+    "Come in. I can make it short. You want more, and it's yes. One step.",
+    "Good afternoon. You can keep your coat on. It's all right, you get a step more. That was quick.",
+    "Do sit down. It's yes. One step up. I've written it in already, look."
+   ]
+  },
+  {
+   "id": "hello-hurry",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "in-a-hurry"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "thinks": "He can hear me through the shaft.",
+   "act": "greet",
+   "first": true,
+   "mood": "none",
+   "asked": {
+    "who": "He does the windows. He's quite calm. He's got his sandwiches with him.",
+    "more": "It's the third time this year. The lift has a band of its own."
+   },
+   "says": [
+    "Come in, sit, quickly please. There's a man coming about the lift at ten past.",
+    "Ah. Yes. Sit down, please. I've got nine minutes. I had twenty, but the lift's stuck.",
+    "Do come in. Forgive me, I'm half on my way. Somebody's stuck in the lift, and I've got the key."
+   ]
+  },
+  {
+   "id": "pens",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "hello",
+    "hello-again"
+   ],
+   "chance": 0.6,
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "more": "The green one. I tell you because you asked.",
+    "who": "I don't say names. He got two steps and a pen.",
+    "why": "People come in here about money, and they go out with a pen. I think it calms them."
+   },
+   "says": [
+    "If you need a pen, not from the jar, please. There are fourteen in it, and one writes.",
+    "The last one in that chair went off with my good pen. I tell everybody now."
+   ]
+  },
+  {
+   "id": "april-again",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 5,
+   "when": {
+    "notes": [
+     "april-this-morning"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "who": "I don't say names. The shoes were wet up to here.",
+    "more": "Somebody stayed here three nights when the pipes burst. With a bucket. I went up for it without being asked.",
+    "why": "Because it wasn't in the band. It was in the cellar."
+   },
+   "says": [
+    "They had me upstairs about April again this morning. One exception, and I'll have it till I retire.",
+    "I should say that I've been up there today already. About April. They've started a folder."
+   ]
+  },
+  {
+   "id": "step-three",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 10,
+   "when": {
+    "without": [
+     "went-up",
+     "works-here",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "why": "Because it's the same post as last time, and last time somebody wrote a three.",
+    "who": "Somebody before my time. He had beautiful handwriting.",
+    "mean": "It says from where to where a post is paid. I didn't invent it. I only keep it dusted.",
+    "more": "It goes up a little every January. A little is their word. My bun went up more."
+   },
+   "says": [
+    "So. You're down for step three. That's where the band puts a post like this one.",
+    "Step three, it says here. I didn't choose it. The band did.",
+    "Your offer says step three. That's the band, and the band's a bit mild this year."
+   ]
+  },
+  {
+   "id": "step-four",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 10,
+   "when": {
+    "notes": [
+     "works-here"
+    ],
+    "without": [
+     "went-up",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "why": "Somebody wrote a four when you came. Nobody's rubbed it out.",
+    "mean": "It's from where to where a post is paid. I didn't draw it. I only keep it dusted.",
+    "more": "It goes up a little every January. A little is their word. My bun went up more."
+   },
+   "says": [
+    "So. You're on step four. The band's moved since last year, but not so that you'd have noticed.",
+    "Step four, it says here. I looked twice, because people always ask me if I'm sure.",
+    "You're on step four. That's where the band puts it, and I put it on your slip."
+   ]
+  },
+  {
+   "id": "in-mind",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 20,
+   "listensFor": [
+    "number"
+   ],
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "starts-himself",
+     "yes-today",
+     "in-a-hurry"
+    ]
+   },
+   "asked": {
+    "why": "Because I can't write 'more'. Upstairs they only read numbers.",
+    "you": "Me? I've got nothing in mind. I've got what's on the paper."
+   },
+   "says": [
+    "And what did you have in mind?",
+    "What should it say instead, if it went by you?",
+    "So what would you like me to write there?"
+   ]
+  },
+  {
+   "id": "in-mind-quick",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 20,
+   "listensFor": [
+    "number"
+   ],
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "notes": [
+     "in-a-hurry"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "why": "Because I can't write 'more'. Upstairs they only read numbers."
+   },
+   "says": [
+    "A number, please, and I run.",
+    "How much? You can say it with your coat on.",
+    "What number do I take with me? Quickly, he's knocking."
+   ]
+  },
+  {
+   "id": "mine-first",
+   "who": "pay",
+   "to": "you",
+   "act": "offer",
+   "agenda": 20,
+   "notes": "he-named-first",
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "notes": [
+     "starts-himself"
+    ],
+    "without": [
+     "went-up",
+     "yes-today"
+    ]
+   },
+   "thinks": "There. Now it's mine, and it's small.",
+   "asked": {
+    "why": "Because otherwise we both look at the pens.",
+    "more": "A step's about three in the hundred. It's what I'd get through without being asked about it on the stairs."
+   },
+   "says": [
+    "I'll say mine first, then we've got something to look at. One step up.",
+    "I'll start, and you may laugh. One step."
+   ]
+  },
+  {
+   "id": "or-something-else",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 20,
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "yes": "fine",
+   "when": {
+    "notes": [
+     "yes-today"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "why": "You looked at the paper as if it were still wet."
+   },
+   "says": [
+    "Was that what you came for?",
+    "Is that all right? You can still say."
+   ]
+  },
+  {
+   "id": "then-say-it",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:not-happy",
+    "you:more",
+    "you:no-number",
+    "@answer:or-something-else"
+   ],
+   "when": {
+    "notes": [
+     "yes-today"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "listensFor": [
+    "number"
+   ],
+   "pull": 3,
+   "says": [
+    "Oh. Then say what you came for. I've got the rubber here.",
+    "Ah. Then I was too quick. What did you want to say?"
+   ]
+  },
+  {
+   "id": "say-one",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 30,
+   "re": [
+    "you:no-number",
+    "you:more",
+    "you:runs-up",
+    "@answer:in-mind"
+   ],
+   "after": [
+    "in-mind",
+    "in-mind-quick"
+   ],
+   "listensFor": [
+    "number"
+   ],
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "he-named-first",
+     "yes-today"
+    ]
+   },
+   "pull": 3,
+   "asked": {
+    "why": "If you don't say one, I'll have to. And I'd be careful."
+   },
+   "says": [
+    "Say one. It's only pencil.",
+    "Any number. I've got a rubber.",
+    "I do need a number. They send it back if the box is empty."
+   ]
+  },
+  {
+   "id": "small-if-i",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "you:you-first",
+    "you:up-to-you"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "named-number",
+     "he-named-first"
+    ]
+   },
+   "pull": 4,
+   "asked": {
+    "why": "Two floors, and then I have to stand there with it.",
+    "more": "You'd be surprised how heavy three in the hundred is on the second landing."
+   },
+   "says": [
+    "If I say one, it'll be a small one. I'm the one who has to carry it.",
+    "I can go first. Then it's a careful number, I'm telling you now."
+   ]
+  },
+  {
+   "id": "his-number",
+   "who": "pay",
+   "to": "you",
+   "act": "offer",
+   "agenda": 40,
+   "notes": "he-named-first",
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "he-named-first",
+     "yes-today"
+    ]
+   },
+   "thinks": "There. Now it's mine, and it's small.",
+   "asked": {
+    "why": "Because the box was empty, and I can't look at an empty box.",
+    "more": "It's what I'd get through without being asked about it on the stairs."
+   },
+   "says": [
+    "Then I'll put one down, so that the box isn't empty. One step.",
+    "Then I'll start. One step up. Somebody has to go first.",
+    "I'll write one myself, then. One step. It's about three in the hundred."
+   ]
+  },
+  {
+   "id": "and-a-half",
+   "who": "pay",
+   "to": "you",
+   "act": "offer",
+   "agenda": 45,
+   "notes": "said-half",
+   "after": [
+    "his-number",
+    "mine-first"
+   ],
+   "not": [
+    "you:my-number",
+    "noted",
+    "noted-too",
+    "noted-after-mine",
+    "his-then",
+    "what-upstairs",
+    "still-the-why",
+    "wife-june",
+    "the-mug",
+    "this-side"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "quiet": [
+     6,
+     900
+    ]
+   },
+   "thinks": "I've done it again.",
+   "says": [
+    "One and a half.",
+    "Well. One and a half.",
+    "Let's say one and a half."
+   ]
+  },
+  {
+   "id": "nobody-said",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "and-a-half"
+   ],
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "why": "I can't sit in a quiet room. I always put something in it.",
+    "more": "It's cost me more than this, in my time.",
+    "mean": "It was quiet, and I got generous. It happens to me at the butcher's as well."
+   },
+   "says": [
+    "There. Nobody's said a word, and I've put a half on it.",
+    "You didn't say anything, did you. That was only me.",
+    "That's me. It gets quiet, and I put a half on it."
+   ]
+  },
+  {
+   "id": "his-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:fine",
+    "you:okay-then",
+    "@answer:mine-first",
+    "@agree"
+   ],
+   "after": [
+    "his-number",
+    "hello-yes",
+    "mine-first"
+   ],
+   "not": [
+    "his-then",
+    "what-upstairs",
+    "and-a-half"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "named-number"
+    ]
+   },
+   "pull": 3,
+   "notes": "took-his",
+   "thinks": "And nobody has asked how far it goes.",
+   "says": [
+    "Then it's that. I'd write it in ink if the ink were down here.",
+    "Good. That was the short way."
+   ]
+  },
+  {
+   "id": "from-there",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:flexible-from",
+    "@answer:what-upstairs-yes"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "From there, then. That I can write.",
+    "Then I know which end to start from."
+   ]
+  },
+  {
+   "id": "noted",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:my-number"
+   ],
+   "pull": 5,
+   "not": [
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "he-named-first"
+    ]
+   },
+   "asked": {
+    "more": "I've said nothing, and I've still got the pencil in my hand. That's all it means.",
+    "mean": "Nothing. I write slowly, and people think it means something."
+   },
+   "says": [
+    "I'll write that down as you said it.",
+    "So. There it stands.",
+    "One moment. I write slowly when it's numbers.",
+    "That's written. It's only pencil, but it's written."
+   ]
+  },
+  {
+   "id": "noted-after-mine",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:my-number"
+   ],
+   "pull": 5,
+   "not": [
+    "noted",
+    "noted-too"
+   ],
+   "when": {
+    "notes": [
+     "he-named-first"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "thinks": "It's always the second number that somebody means.",
+   "asked": {
+    "more": "I've said nothing, and I've still got the pencil in my hand. That's all it means.",
+    "mean": "Nothing. I write slowly, and people think it means something."
+   },
+   "says": [
+    "Then I'll rub mine out. It was a small one anyway.",
+    "That's not mine. That's yours. I'm writing it over the other one."
+   ]
+  },
+  {
+   "id": "noted-too",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more",
+    "you:not-happy",
+    "you:ask-for-more",
+    "you:or-less",
+    "@answer:in-mind",
+    "@answer:say-one",
+    "@answer:in-mind-quick",
+    "@answer:then-say-it",
+    "@answer:flexible-from",
+    "@ask",
+    "@request",
+    "@offer"
+   ],
+   "notes": "named-number",
+   "pull": 60,
+   "not": [
+    "noted",
+    "noted-after-mine"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "has": [
+      "number"
+     ],
+     "words": [
+      1,
+      7
+     ]
+    }
+   },
+   "says": [
+    "Right. That's down.",
+    "I have it. It stands there now."
+   ]
+  },
+  {
+   "id": "that-one-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:my-number"
+   ],
+   "after": [
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "not": [
+    "two-numbers"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "again": [
+    "I have it. It stands there."
+   ],
+   "says": [
+    "Then that's the one that goes upstairs.",
+    "Good, then that's the one. I've rubbed out what was there."
+   ]
+  },
+  {
+   "id": "presses-hard",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 42,
+   "after": [
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "not": [
+    "what-upstairs",
+    "still-the-why",
+    "what-else",
+    "wife-june",
+    "the-mug",
+    "this-side",
+    "two-numbers"
+   ],
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "quiet": [
+     6,
+     600
+    ]
+   },
+   "says": [
+    "I press too hard. You can read it on the next sheet as well.",
+    "I still can't write a five. I've had enough practice.",
+    "That's the last of the good pencil."
+   ]
+  },
+  {
+   "id": "still-on-my-chair",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:too-much"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "thinks": "I hadn't said anything. That was only me, writing.",
+   "asked": {
+    "more": "I really don't know. If I looked frightened, that's my face."
+   },
+   "says": [
+    "I've written it down, and I'm still on my chair.",
+    "I don't say too much or too little. I only say where it goes.",
+    "I never know that until the second landing."
+   ]
+  },
+  {
+   "id": "two-numbers",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:or-less",
+    "common/doubts",
+    "@answer:common/doubts"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:or-less"
+   ],
+   "agenda": 41,
+   "expects": [
+    "the-first",
+    "the-lower"
+   ],
+   "when": {
+    "notes": [
+     "named-number"
+    ],
+    "without": [
+     "went-up",
+     "gave-way",
+     "kept-first"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "pull": 5,
+   "thinks": "I hadn't said a word.",
+   "asked": {
+    "why": "There's only one box."
+   },
+   "says": [
+    "Then I've got two numbers. Which one goes on the sheet?",
+    "That's a second one now. Which do I take up?",
+    "Now there are two of them. Which one do I write?"
+   ]
+  },
+  {
+   "id": "kept",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:the-first",
+    "you:my-number"
+   ],
+   "after": [
+    "two-numbers"
+   ],
+   "notes": "kept-first",
+   "when": {
+    "without": [
+     "went-up",
+     "gave-way",
+     "kept-first"
+    ]
+   },
+   "pull": 6,
+   "says": [
+    "Good. Then I didn't hear the other one.",
+    "Then that's how it goes up.",
+    "As you said it the first time, then."
+   ]
+  },
+  {
+   "id": "gave-way",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:the-lower",
+    "@answer:two-numbers"
+   ],
+   "after": [
+    "two-numbers"
+   ],
+   "notes": "gave-way",
+   "when": {
+    "without": [
+     "went-up",
+     "gave-way",
+     "kept-first"
+    ]
+   },
+   "pull": 4,
+   "thinks": "That went fast. Nobody has said no yet.",
+   "says": [
+    "As you like. Then I'm crossing the first one out.",
+    "The lower one, then. I had a rubber here somewhere."
+   ]
+  },
+  {
+   "id": "both-then",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "two-numbers",
+    "@evades:two-numbers"
+   ],
+   "after": [
+    "two-numbers"
+   ],
+   "not": [
+    "what-upstairs",
+    "still-the-why",
+    "what-else",
+    "with-nothing"
+   ],
+   "notes": "gave-way",
+   "when": {
+    "without": [
+     "went-up",
+     "gave-way",
+     "kept-first"
+    ],
+    "you": {
+     "act": [
+      "silence"
+     ]
+    }
+   },
+   "pull": 32,
+   "says": [
+    "Then I'll take both up. She'll read the lower one.",
+    "Then I'll leave them both there. I know which one she'll look at."
+   ]
+  },
+  {
+   "id": "already-chosen",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:or-less"
+   ],
+   "when": {
+    "notes": [
+     "kept-first"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 5,
+   "again": [
+    "I haven't heard that."
+   ],
+   "says": [
+    "You said the first one. I've got it here, and I'm not touching it.",
+    "That's settled. I haven't got a third box."
+   ]
+  },
+  {
+   "id": "lower-already",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:or-less"
+   ],
+   "when": {
+    "notes": [
+     "gave-way"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "mood": "dry",
+   "pull": 5,
+   "again": [
+    "I can't write any smaller."
+   ],
+   "says": [
+    "There's nothing under that. That's the edge of the paper."
+   ]
+  },
+  {
+   "id": "flexible-from",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:or-less"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:or-less"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "named-number"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "listensFor": [
+    "number"
+   ],
+   "pull": 4,
+   "says": [
+    "Flexible from where? I need the place you start from.",
+    "I'll gladly write down less. Less than what?"
+   ]
+  },
+  {
+   "id": "wife-june",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 48,
+   "when": {
+    "without": [
+     "went-up",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "more": "She comes home and says nothing until after supper. Then I know.",
+    "why": "In May she's got no time, she says, and in July they've all gone to the sea."
+   },
+   "says": [
+    "My wife asks for hers every June. It's in the calendar, between the dentist and the holidays.",
+    "My wife goes every June. She puts on the green shoes for it. I don't know what the shoes do."
+   ]
+  },
+  {
+   "id": "the-mug",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 48,
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "more": [
+     "It's got HENRIK on it, in capitals. He must think it's a make of mug.",
+     "I wrote him a note. He's put it under the mug, to save the table."
+    ],
+    "who": "He does the insurance. He's very friendly. That makes it worse."
+   },
+   "says": [
+    "Somebody on the third floor drinks out of my mug. I always think of it when I sit here."
+   ]
+  },
+  {
+   "id": "this-side",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 48,
+   "pull": 1.5,
+   "when": {
+    "without": [
+     "went-up",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "says": [
+    "I've always sat on this side of the desk. Nearly always.",
+    "That side of the desk's got the better chair. I've sat there once myself."
+   ]
+  },
+  {
+   "id": "april",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 75,
+   "pull": 2.5,
+   "when": {
+    "without": [
+     "went-up",
+     "april-this-morning",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "thinks": "And I'd do it again.",
+   "asked": {
+    "who": "I don't say names. The shoes were wet up to here.",
+    "more": [
+     "Somebody stayed here three nights when the pipes burst. With a bucket.",
+     {
+      "says": "Nobody had asked for anything. I went up by myself. That's what they can't forgive me.",
+      "depth": 1
+     }
+    ],
+    "why": "Because then the next one comes, they say, and asks for the same. And there you are."
+   },
+   "says": [
+    "I've made one exception this year, in April. They still ask me about April.",
+    "You should know that I've been up once this year already, for somebody else. In April. It's not forgotten."
+   ]
+  },
+  {
+   "id": "tuba-bars",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 75,
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "more": "You count. And then it's one note, and if it's right nobody notices.",
+    "why": "It was the only one left. I came late, and the flutes were gone."
+   },
+   "says": [
+    "On Tuesdays I play the tuba. There I can wait forty bars and say nothing. In here I can't do three."
+   ]
+  },
+  {
+   "id": "the-cat",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 75,
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "more": "She's got a very good home next door. She's on two breakfasts."
+   },
+   "says": [
+    "The neighbour's cat sits in our kitchen and looks at me until I open a tin. She's never said a word."
+   ]
+  },
+  {
+   "id": "the-postman",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "@silence"
+   ],
+   "chance": 0.5,
+   "pull": 1.5,
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "more": "He knows what we paid for the car."
+   },
+   "says": [
+    "My wife says I'd tell the postman anything, if he only stood there long enough."
+   ]
+  },
+  {
+   "id": "boiled-egg",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "@silence"
+   ],
+   "after": [
+    "noted",
+    "noted-too",
+    "noted-after-mine",
+    "his-number"
+   ],
+   "chance": 0.6,
+   "pull": 2,
+   "mood": "story",
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "who": "I don't say names. He's still here. He does eggs very well, I'm told.",
+    "more": "I don't think he meant anything by it. I think he was just hungry."
+   },
+   "says": [
+    "There was one who said a number and then nothing, for as long as it takes to boil an egg. I went up twice for him."
+   ]
+  },
+  {
+   "id": "forty-pencils",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "@silence"
+   ],
+   "chance": 0.4,
+   "mood": "dry",
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "I could sharpen something. That's what I do when it's quiet."
+   ]
+  },
+  {
+   "id": "what-upstairs",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 50,
+   "when": {
+    "without": [
+     "went-up",
+     "has-something",
+     "yes-today"
+    ]
+   },
+   "asked": {
+    "who": "Mrs Kell. Second floor. She decides, and she's got the good chairs.",
+    "why": "Because I don't like making things up on the stairs.",
+    "mean": "A number, a date, a name. Something that stands up when nobody's holding it.",
+    "you": "Me? I'd have practised something, and then I'd have said something else."
+   },
+   "says": [
+    "There'll be one question upstairs, and it's always the same one. Why? What do I say?",
+    "I can't take you up with me. When she asks me why, what do I say?",
+    "Now the sentence that goes with it. What do I tell Mrs Kell?"
+   ]
+  },
+  {
+   "id": "what-upstairs-yes",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 50,
+   "when": {
+    "notes": [
+     "yes-today",
+     "named-number"
+    ],
+    "without": [
+     "went-up",
+     "has-something"
+    ]
+   },
+   "asked": {
+    "who": "Mrs Kell. Second floor. She decides, and she's got the good chairs.",
+    "why": "Because I don't like making things up on the stairs.",
+    "mean": "A number, a date, a name. Something that stands up when nobody's holding it.",
+    "you": "Me? I'd have practised something, and then I'd have said something else."
+   },
+   "says": [
+    "Then I do have to go up after all. What do I tell her?"
+   ]
+  },
+  {
+   "id": "still-the-why",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 52,
+   "after": [
+    "what-upstairs"
+   ],
+   "not": [
+    "who-noticed",
+    "as-you-said"
+   ],
+   "when": {
+    "notes": [
+     "named-number"
+    ],
+    "without": [
+     "went-up",
+     "has-something",
+     "said-need"
+    ]
+   },
+   "says": [
+    "And the other thing? She'll ask me why.",
+    "I still need the why. What do I say?"
+   ]
+  },
+  {
+   "id": "who-noticed",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "what-upstairs",
+    "what-upstairs-yes",
+    "@answer:what-upstairs",
+    "you:common/no-idea",
+    "you:up-to-you"
+   ],
+   "after": [
+    "what-upstairs",
+    "what-upstairs-yes"
+   ],
+   "not": [
+    "what-else",
+    "with-nothing"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "has-something",
+     "said-need"
+    ]
+   },
+   "pull": 12,
+   "asked": {
+    "why": "Because that one I could say without going red."
+   },
+   "says": [
+    "What have you done that somebody else noticed?",
+    "If I rang somebody and asked about you, what would they tell me first?"
+   ]
+  },
+  {
+   "id": "as-you-said",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:who-noticed",
+    "@answer:still-the-why"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "has-something"
+    ]
+   },
+   "notes": "has-words",
+   "says": [
+    "I'll try to say it the way you did. I won't manage.",
+    "I've put it down in your words. She'll hear that they aren't mine."
+   ]
+  },
+  {
+   "id": "nothing-then",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "who-noticed",
+    "you:common/no-idea"
+   ],
+   "after": [
+    "who-noticed"
+   ],
+   "not": [
+    "with-nothing"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "has-something",
+     "has-words"
+    ],
+    "you": {
+     "act": [
+      "answer",
+      "silence"
+     ]
+    }
+   },
+   "pull": 16,
+   "says": [
+    "Then I'll think of something on the stairs.",
+    "Then I go up with a number and nothing behind it. It wouldn't be the first time.",
+    "Then I'll say good afternoon and hold the sheet up."
+   ]
+  },
+  {
+   "id": "like-what",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-do-you-need"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "A number, a date or a name. One of the three will do."
+   ],
+   "asked": {
+    "more": "Last month a man said: ask the canteen. So I asked the canteen. He got it.",
+    "why": "Because you won't be there, and I'm not good at sounding like other people."
+   },
+   "says": [
+    "Something that still stands when I've left the room. A number, a date, a name.",
+    "A thing I can say without you. What you've done, what you'd do, who else knows it.",
+    "It can be quite small. It only has to be true when somebody looks it up."
+   ]
+  },
+  {
+   "id": "what-else",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 60,
+   "when": {
+    "notes": [
+     "has-something"
+    ],
+    "without": [
+     "went-up",
+     "in-a-hurry"
+    ]
+   },
+   "asked": {
+    "why": "She's got a habit of it. I think it's from her mother."
+   },
+   "says": [
+    "That's one thing. Is there a second? She always asks what else.",
+    "And what else? That isn't me asking, that's her."
+   ]
+  },
+  {
+   "id": "one-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "what-else",
+    "@answer:what-else",
+    "you:common/no-idea"
+   ],
+   "after": [
+    "what-else"
+   ],
+   "not": [
+    "with-nothing",
+    "april",
+    "tuba-bars",
+    "the-cat"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 8,
+   "says": [
+    "Then it's one. I'll say it slowly.",
+    "Then I've got one hand free for the rail."
+   ]
+  },
+  {
+   "id": "offer-air",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:another-offer"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:another-offer"
+   ],
+   "not": [
+    "offer-carries"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "refuse",
+     "condition"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "expects": [
+    "on-paper",
+    "in-the-air"
+   ],
+   "asked": {
+    "why": "Because she'll ask me, and I go red."
+   },
+   "says": [
+    "In writing, or in the air? I have to say which.",
+    "And is that on paper, or has somebody only been friendly?"
+   ]
+  },
+  {
+   "id": "offer-carries",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:another-offer"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:another-offer"
+   ],
+   "not": [
+    "offer-air"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "partial",
+     "agree"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "says": [
+    "Then it isn't only me who says so. That helps on the stairs.",
+    "That's a thing I can carry. Somebody else has written a number down as well."
+   ]
+  },
+  {
+   "id": "offer-again",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:another-offer"
+   ],
+   "after": [
+    "offer-air",
+    "offer-carries"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 3,
+   "again": [
+    "I've got the other offer here. It's underlined."
+   ],
+   "says": [
+    "You've told me, and I've got it here. It doesn't get bigger if I write it twice."
+   ]
+  },
+  {
+   "id": "paper-it-is",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:on-paper",
+    "@answer:offer-air"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "not": [
+    "air-it-is"
+   ],
+   "pull": 2,
+   "says": [
+    "Then I'll say that it's on paper. I won't say what's in it.",
+    "Good. I'll say I haven't seen it, and that I believe it."
+   ]
+  },
+  {
+   "id": "air-it-is",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:in-the-air"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "not": [
+    "paper-it-is"
+   ],
+   "pull": 3,
+   "says": [
+    "Then I'll say that somebody's talked to you. That's true, and it isn't more than true.",
+    "Then it's air. I'll say it's warm air."
+   ]
+  },
+  {
+   "id": "why-here",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "own": [
+    "paper-it-is",
+    "air-it-is",
+    "offer-carries"
+   ],
+   "chance": 0.8,
+   "when": {
+    "without": [
+     "went-up",
+     "rather-here",
+     "works-here"
+    ]
+   },
+   "thinks": "I'd like to know that myself.",
+   "asked": {
+    "why": "Because I'd have to say something, and I'd say it's the canteen."
+   },
+   "says": [
+    "If they pay more, why are you sitting here? I'm only asking what she'll ask.",
+    "And forgive me, but why don't you take that one?"
+   ]
+  },
+  {
+   "id": "why-still-here",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "own": [
+    "paper-it-is",
+    "air-it-is",
+    "offer-carries"
+   ],
+   "chance": 0.8,
+   "when": {
+    "notes": [
+     "works-here"
+    ],
+    "without": [
+     "went-up",
+     "rather-here"
+    ]
+   },
+   "thinks": "I'd like to know that myself.",
+   "asked": {
+    "why": "Because I'd have to say something, and I'd say it's the canteen."
+   },
+   "says": [
+    "Then why are you still here? I'm only asking what she'll ask.",
+    "And forgive me, but why haven't you gone?"
+   ]
+  },
+  {
+   "id": "she-likes-that",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:rather-here"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "notes": "rather-here",
+   "says": [
+    "I'll say that as well. It's the only thing she never asks me for on paper.",
+    "That I'll say at the end, when I've got my hand on the door."
+   ]
+  },
+  {
+   "id": "about-why-here",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:why-here",
+    "@answer:why-still-here"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "I'll say it like that. It's shorter than what I'd have said."
+   ]
+  },
+  {
+   "id": "no-reason-then",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "why-here",
+    "why-still-here"
+   ],
+   "after": [
+    "why-here",
+    "why-still-here"
+   ],
+   "not": [
+    "she-likes-that",
+    "about-why-here",
+    "with-nothing",
+    "what-else"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "silence"
+     ]
+    }
+   },
+   "pull": 16,
+   "says": [
+    "Then I'll say you didn't say. She'll like that. It'll keep her busy."
+   ]
+  },
+  {
+   "id": "result-may-i",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:result-in-numbers"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:result-in-numbers"
+   ],
+   "not": [
+    "result-top"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "refuse",
+     "condition"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "asked": {
+    "why": "She'll look at me over her glasses, and then I'd like to have a name."
+   },
+   "says": [
+    "There's a number in that. May I take it up just as you said it?",
+    "Who counted that, if she asks me?",
+    "That's something somebody can look up. Who would I ring?"
+   ]
+  },
+  {
+   "id": "result-top",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:result-in-numbers"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:result-in-numbers"
+   ],
+   "not": [
+    "result-may-i"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "partial",
+     "agree"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "says": [
+    "That goes at the top of the sheet. Your number can stand underneath.",
+    "That's short enough for the stairs. I'll say it before I've sat down."
+   ]
+  },
+  {
+   "id": "result-again",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:result-in-numbers"
+   ],
+   "after": [
+    "result-may-i",
+    "result-top"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 3,
+   "again": [
+    "I've got that one. It stands at the top."
+   ],
+   "says": [
+    "That's in as well. I'm running out of top.",
+    "I'll put that under the other one."
+   ]
+  },
+  {
+   "id": "not-improve",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:result-may-i"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Thank you. I'll try not to improve it.",
+    "Good. Then I've got something for when she takes her glasses off."
+   ]
+  },
+  {
+   "id": "more-who-knows",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:takes-on-more"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:takes-on-more"
+   ],
+   "not": [
+    "another-post"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "refuse",
+     "condition"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "asked": {
+    "why": "What nobody's written down, nobody's done. I don't like it either."
+   },
+   "says": [
+    "Does anybody know about that, besides you?",
+    "Since when? And has anybody written it down, except me just now?"
+   ]
+  },
+  {
+   "id": "another-post",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:takes-on-more"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:takes-on-more"
+   ],
+   "not": [
+    "more-who-knows"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "partial",
+     "agree"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "says": [
+    "Then it isn't the same post any more. That they understand upstairs. Another post, another step.",
+    "Then I'll say the post has grown. They like it when it's the post."
+   ]
+  },
+  {
+   "id": "more-again",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:takes-on-more"
+   ],
+   "after": [
+    "more-who-knows",
+    "another-post"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 3,
+   "again": [
+    "I have it. The post has grown. It says so here."
+   ],
+   "says": [
+    "It's here. More work. I've drawn a line under it."
+   ]
+  },
+  {
+   "id": "second-to-know",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:more-who-knows"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "refuse",
+      "dodge"
+     ]
+    }
+   },
+   "pull": 2,
+   "says": [
+    "Then I'm the second one to know. I'll see to it that there's a third.",
+    "Then it's high time. I'm writing it down."
+   ]
+  },
+  {
+   "id": "then-a-name",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:more-who-knows"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "Then I'll say who. She likes a name.",
+    "Good. Then I needn't say it all by myself."
+   ]
+  },
+  {
+   "id": "others-sheets",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:others-get-more"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:others-get-more"
+   ],
+   "not": [
+    "others-looked"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "refuse",
+     "condition"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "thinks": "It's true. I wrote that one myself.",
+   "asked": {
+    "why": "Because then I'd have to eat my lunch alone.",
+    "more": "I know every number in this house. At birthdays I stand by the cake and know them."
+   },
+   "says": [
+    "I can't talk about other people's sheets. I can look at yours.",
+    "I know what the others get. I can't say it, and I can't say that you're wrong."
+   ]
+  },
+  {
+   "id": "others-looked",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:others-get-more"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:others-get-more"
+   ],
+   "not": [
+    "others-sheets"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "rung": [
+     "partial",
+     "agree"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "says": [
+    "I can't say anything about the others. I can say that I've looked, and that I'm going up.",
+    "Then I'll put it like this: yours is the thin one in the folder. I haven't said that."
+   ]
+  },
+  {
+   "id": "others-again",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:others-get-more"
+   ],
+   "after": [
+    "others-sheets",
+    "others-looked"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 3,
+   "again": [
+    "I've looked once already. It hasn't changed."
+   ],
+   "says": [
+    "You've said so. I still can't nod."
+   ]
+  },
+  {
+   "id": "sooner-monday",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:start-sooner"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:start-sooner"
+   ],
+   "not": [
+    "sooner-high"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "works-here"
+    ],
+    "rung": [
+     "refuse",
+     "condition"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "says": [
+    "That helps whoever's doing it now. I think he'd kiss you.",
+    "Sooner is good. There's somebody doing your work at the moment, and he's crossing off the days."
+   ]
+  },
+  {
+   "id": "sooner-high",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:start-sooner"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:start-sooner"
+   ],
+   "not": [
+    "sooner-monday"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "works-here"
+    ],
+    "rung": [
+     "partial",
+     "agree"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "pull": 4,
+   "says": [
+    "Then I'll say the date first and the number after. In that order it sounds like a present."
+   ]
+  },
+  {
+   "id": "sooner-again",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:start-sooner"
+   ],
+   "after": [
+    "sooner-monday",
+    "sooner-high"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 3,
+   "again": [
+    "Sooner, yes. The date's there."
+   ],
+   "says": [
+    "Sooner, yes. I've got it in the corner of the sheet."
+   ]
+  },
+  {
+   "id": "here-already",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "you:start-sooner"
+   ],
+   "agenda": 78,
+   "when": {
+    "notes": [
+     "works-here"
+    ],
+    "without": [
+     "went-up",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "pull": 2,
+   "thinks": "I ought to have that on a sign.",
+   "asked": {
+    "why": "Somebody who's here has said yes once. They count on it.",
+    "more": "The new ones start on five. I put them there myself. Then they have lunch with you."
+   },
+   "says": [
+    "You're here already. That's my trouble with you, if I may say so. They pay for people who might not come.",
+    "The trouble is that you're here already. Upstairs they pay more for somebody who might not come."
+   ]
+  },
+  {
+   "id": "she-will-ask",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:common/doubts"
+   ],
+   "when": {
+    "notes": [
+     "has-something"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "mood": "dry",
+   "says": [
+    "I only ask because she'll ask. She does it with her eyebrows.",
+    "Good. I wasn't doubting you, I was practising."
+   ]
+  },
+  {
+   "id": "she-asks-too",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:common/doubts"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "has-something"
+    ]
+   },
+   "says": [
+    "I ask everybody that. Then I've heard it once before she asks me.",
+    "I'm not saying it isn't so. I only like to hear a thing twice."
+   ]
+  },
+  {
+   "id": "heard-twice",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:common/doubts"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "says": [
+    "All right. Now I've heard it twice, and I can say it once."
+   ]
+  },
+  {
+   "id": "more-refuse",
+   "who": "pay",
+   "to": "you",
+   "act": "refuse",
+   "re": [
+    "you:more",
+    "you:not-happy"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "yes-today"
+    ],
+    "rung": [
+     "refuse"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "I've heard it, and I'd still need a why."
+   ],
+   "says": [
+    "I can't rub it out just because somebody would like me to. I'd need a why.",
+    "It says what it says. I'd need something to hold against it."
+   ]
+  },
+  {
+   "id": "more-condition",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more",
+    "you:not-happy"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "yes-today"
+    ],
+    "rung": [
+     "condition"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "One sentence. It doesn't have to be a nice one."
+   ],
+   "says": [
+    "Give me one thing I can say up there, and I'll climb the stairs.",
+    "I'd go up for you. I'd just like to have something in my hand."
+   ]
+  },
+  {
+   "id": "more-partial",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more",
+    "you:not-happy"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "yes-today"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "A part. I did say a part."
+   ],
+   "says": [
+    "I can carry a part of that. I don't think I can carry all of it.",
+    "For some of it I'd go up as I am, without a tie."
+   ]
+  },
+  {
+   "id": "more-agree",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "re": [
+    "you:more",
+    "you:not-happy"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "yes-today"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "Yes. I'm on my way."
+   ],
+   "says": [
+    "With that I can go up.",
+    "Yes. That I'll take up. I'm only waiting for my knees."
+   ]
+  },
+  {
+   "id": "chair-was-free",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:should-have-come"
+   ],
+   "pull": 3,
+   "depth": 1,
+   "says": [
+    "You're here now. The chair's been free the whole time."
+   ]
+  },
+  {
+   "id": "the-canteen",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:why-stay"
+   ],
+   "when": {
+    "notes": [
+     "works-here"
+    ]
+   },
+   "pull": 3,
+   "mood": "dry",
+   "asked": {
+    "more": "I stayed because of a crumb in an adding machine. I can't recommend it as a reason."
+   },
+   "says": [
+    "I'd say the canteen, and you've eaten there."
+   ]
+  },
+  {
+   "id": "came-for-an-hour",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:why-stay"
+   ],
+   "when": {
+    "without": [
+     "works-here"
+    ]
+   },
+   "pull": 3,
+   "mood": "dry",
+   "says": [
+    "Don't ask me. I came to repair something, and that was twenty-six years ago."
+   ]
+  },
+  {
+   "id": "look-at-my-soup",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:sad-list"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "pull": 3,
+   "depth": 1,
+   "asked": {
+    "why": "If I look up, they ask me if something's wrong. And I can't lie, I go red.",
+    "more": "One of them always gives me her pudding. That doesn't make it easier."
+   },
+   "says": [
+    "I eat lunch with two of them. I look at my soup.",
+    "It's sixteen names. I know which hook they hang their coats on."
+   ]
+  },
+  {
+   "id": "theres-a-window",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:sad-list"
+   ],
+   "not": [
+    "the-list"
+   ],
+   "pull": 2,
+   "mood": "dry",
+   "says": [
+    "It isn't so bad. There's even a window, if you stand on the chair."
+   ]
+  },
+  {
+   "id": "no-poster",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:never-told"
+   ],
+   "pull": 3,
+   "mood": "dry",
+   "asked": {
+    "why": "Mrs Kell says that if it hangs on the wall, everybody reads it.",
+    "more": "About three in the hundred from one step to the next. Now you know more than most of the house."
+   },
+   "says": [
+    "Nobody tells anybody. I've asked for a poster twice. It's nine steps, and it says from where to where a post is paid."
+   ]
+  },
+  {
+   "id": "own-slip",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:your-pay"
+   ],
+   "pull": 3,
+   "notes": "band-asked-him",
+   "asked": {
+    "more": "It used to be step six. Nobody clapped.",
+    "why": "It's as far as the post goes. After seven you'd have to be Mrs Kell.",
+    "how": "I waited eleven years. That was my whole plan."
+   },
+   "says": [
+    "Step seven. I write my own slip as well, and I look out of the window while I do it."
+   ]
+  },
+  {
+   "id": "box-of-pencils",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:that-thing"
+   ],
+   "pull": 3,
+   "mood": "dry",
+   "says": [
+    "The pencil's older than the lift. I found a whole box of them when I moved in.",
+    "The drawer opens when somebody goes up the stairs. I've got used to it, it's a bit like having a dog."
+   ]
+  },
+  {
+   "id": "for-friday-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-do-you-need"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "What I said before. A number, a date, a name. You've got till Friday."
+   ]
+  },
+  {
+   "id": "met-her-coat",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:come-along"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "mood": "dry",
+   "says": [
+    "She's gone to lunch. I met her coat on the stairs, with her in it."
+   ]
+  },
+  {
+   "id": "over-now",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:awkward",
+    "you:runs-up"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "That was the worst of it. The rest is only stamps.",
+    "It's done now. You can put your shoulders down, I've put mine down as well."
+   ]
+  },
+  {
+   "id": "she-said-mine",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:hard-times"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "mood": "dry",
+   "says": [
+    "She said that as well, about the difficult year. I told her it was mine."
+   ]
+  },
+  {
+   "id": "no-glasses",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:too-much"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "She didn't say so. She only took her glasses off."
+   ]
+  },
+  {
+   "id": "tell-her-after",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:happy-offer"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "I'll tell her that. She likes to hear it afterwards."
+   ]
+  },
+  {
+   "id": "second-floor-has-it",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:you-first"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "I've only got what she gave me. The rest is still up there."
+   ]
+  },
+  {
+   "id": "no-line",
+   "who": "pay",
+   "to": "you",
+   "act": "refuse",
+   "re": [
+    "you:need"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "I haven't forgotten it. I still haven't got a line for it."
+   ],
+   "asked": {
+    "why": "They'd say everybody's rent has gone up. And they'd be right, and I'd have used up my sentence.",
+    "more": "I asked for one, years ago. A line for that. They said it would get very long."
+   },
+   "says": [
+    "I believe you. There's no line for that on the sheet.",
+    "I know. I pay the same baker. It's just that I can't write it anywhere.",
+    "That's a lot to carry, and I can't use it. I'd rather tell you than nod."
+   ]
+  },
+  {
+   "id": "the-lamp",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:long-here"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:long-here"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "pull": 2,
+   "mood": "dry",
+   "asked": {
+    "more": "I've got two. At twenty they didn't know what else to give me.",
+    "why": "Because years come by themselves, they say. Upstairs, I mean. I say nothing."
+   },
+   "again": [
+    "I've got that. It's next to the lamp."
+   ],
+   "says": [
+    "That's true, and it's written here. The band doesn't count it. At ten years there's a lamp.",
+    "I can see that. There's a lamp for it, at ten years. I order them."
+   ]
+  },
+  {
+   "id": "lamp-up",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:long-here"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "mood": "dry",
+   "says": [
+    "She knows. She signed the card for the lamp."
+   ]
+  },
+  {
+   "id": "what-you-did",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:unfair"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:unfair"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "object"
+     ]
+    }
+   },
+   "again": [
+    "I've heard it. I can't write it."
+   ],
+   "says": [
+    "I can't put that on the sheet. I can put down what you did.",
+    "That's a word I'd have to explain up there. Give me one I don't have to explain."
+   ]
+  },
+  {
+   "id": "keep-the-step",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:respect"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:respect"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "mood": "dry",
+   "asked": {
+    "more": "Somebody got a framed photograph once. Of the building."
+   },
+   "says": [
+    "Don't let me say that upstairs. They'd give you the respect and keep the step.",
+    "Then I'll be careful. That's something they hand out for nothing."
+   ]
+  },
+  {
+   "id": "respect-up",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:respect"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "mood": "dry",
+   "says": [
+    "She'd give you that at once. She's got a whole cupboard of it."
+   ]
+  },
+  {
+   "id": "nobody-likes-it",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:awkward"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:awkward"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "sorry"
+     ]
+    }
+   },
+   "asked": {
+    "more": "My daughter says I should put a plant in. Then people could look at the plant."
+   },
+   "says": [
+    "Nobody likes that chair. I don't much like this one.",
+    "That makes two of us. I count the pens when it gets bad."
+   ]
+  },
+  {
+   "id": "from-the-end",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:runs-up"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:runs-up"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "pull": 2,
+   "says": [
+    "Start at the end. We can do the beginning afterwards.",
+    "Go on. I've got the pencil the right way round."
+   ]
+  },
+  {
+   "id": "my-sentence",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:hard-times"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:hard-times"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "pull": 2,
+   "mood": "dry",
+   "thinks": "They always do my half as well.",
+   "asked": {
+    "more": "I've got a whole page of them. Difficult year, difficult spring, one difficult week in October."
+   },
+   "says": [
+    "That's my sentence, the one with the difficult year. You've taken it.",
+    "You needn't say that. I get paid for saying that."
+   ]
+  },
+  {
+   "id": "time-and-drawer",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:thanks-for-time"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "in-a-hurry"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "I've got time. Time and a drawer.",
+    "Till three I've only got you and the post."
+   ]
+  },
+  {
+   "id": "only-the-stairs",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:thanks-for-time"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Don't thank me. I'm only the stairs.",
+    "Thank Mrs Kell. I only did the walking."
+   ]
+  },
+  {
+   "id": "at-the-bottom",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:happy-offer"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:happy-offer"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "pull": 2,
+   "asked": {
+    "why": "Because if I say it first, she puts her pen away."
+   },
+   "says": [
+    "That's nice to hear. I'll put it at the bottom of the sheet, though, not at the top.",
+    "Good. She likes hearing that. I'd rather she heard it last."
+   ]
+  },
+  {
+   "id": "thats-the-chair",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:is-it-ok"
+   ],
+   "asked": {
+    "more": "I hear it anyway. It's the only door in the house that doesn't squeak, so I know when somebody's being careful."
+   },
+   "says": [
+    "You may ask. That's what the chair's for.",
+    "Some do. Most say thank you and shut the door very quietly."
+   ]
+  },
+  {
+   "id": "look-at-the-pens",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-others-say"
+   ],
+   "asked": {
+    "more": [
+     "One sang. I don't know why. He'd had a coffee with something in it.",
+     "One said her number and got up and thanked me, all in one go. I ran after her with her coat."
+    ]
+   },
+   "says": [
+    "Most people tell me it's been a difficult year. Then I say yes, and then we both look at the pens.",
+    "They say they don't want to be difficult. Nearly all of them. I've never known what to write there."
+   ]
+  },
+  {
+   "id": "two-letters",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:if-i-go"
+   ],
+   "when": {
+    "without": [
+     "works-here"
+    ]
+   },
+   "pull": 2,
+   "thinks": "She's asked. Then I say it.",
+   "asked": {
+    "more": "They were good too. But it's you whose offer has my sandwich on it.",
+    "why": "That isn't written on the sheet. I'd be guessing."
+   },
+   "says": [
+    "There were two others. They've had their letters. I posted them myself."
+   ]
+  },
+  {
+   "id": "starts-on-five",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:if-i-go"
+   ],
+   "when": {
+    "notes": [
+     "works-here"
+    ]
+   },
+   "pull": 2,
+   "thinks": "Asked straight. Then I say it straight.",
+   "asked": {
+    "why": "Because he can still say no.",
+    "more": "It takes four months, and then somebody has to show him where everything is. That's usually whoever's still here."
+   },
+   "says": [
+    "Then I'd have to find somebody, and he'd start on step five. They always do."
+   ]
+  },
+  {
+   "id": "last-year",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:told-before"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:told-before"
+   ],
+   "when": {
+    "notes": [
+     "works-here"
+    ],
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "object"
+     ]
+    }
+   },
+   "says": [
+    "I did. I've got it here, in my own writing.",
+    "That's true. I say it nearly every time, and I don't like the sound of it either."
+   ]
+  },
+  {
+   "id": "last-year-new",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:told-before"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:told-before"
+   ],
+   "when": {
+    "without": [
+     "went-up",
+     "works-here"
+    ],
+    "you": {
+     "act": [
+      "object"
+     ]
+    }
+   },
+   "says": [
+    "Not to you, I think. But I say it often, that's true."
+   ]
+  },
+  {
+   "id": "to-me-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:up-to-you"
+   ],
+   "when": {
+    "notes": [
+     "named-number"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "mood": "dry",
+   "says": [
+    "If you leave it to me, I'll say you're never late. They've heard that one."
+   ]
+  },
+  {
+   "id": "mine-is-there",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:you-first",
+    "you:up-to-you"
+   ],
+   "when": {
+    "notes": [
+     "he-named-first"
+    ],
+    "without": [
+     "went-up",
+     "named-number"
+    ]
+   },
+   "says": [
+    "Mine's there already. One step. You can still say another."
+   ]
+  },
+  {
+   "id": "hers-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:you-first"
+   ],
+   "when": {
+    "notes": [
+     "named-number"
+    ],
+    "without": [
+     "went-up",
+     "he-named-first"
+    ]
+   },
+   "says": [
+    "I've only got what's on the paper. The rest is on the second floor."
+   ]
+  },
+  {
+   "id": "mrs-kell",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:who-decides"
+   ],
+   "asked": {
+    "more": "She isn't unkind. She counts in her head while you talk, and you can see it.",
+    "how": "She asks why, and then if you'd take less, and then she looks out of the window."
+   },
+   "says": [
+    "Mrs Kell, on the second floor. She reads everything twice, and then she asks what else.",
+    "Not me. I do the stairs. Mrs Kell decides."
+   ]
+  },
+  {
+   "id": "one-chair",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:come-along"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:come-along"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "offer"
+     ]
+    }
+   },
+   "thinks": "I'd have liked somebody on those stairs in April.",
+   "says": [
+    "Nobody's ever asked me that. There's only the one chair. We'd have to take turns.",
+    "I'd like that. But she'd ask you what I should have asked you, and then what am I for?"
+   ]
+  },
+  {
+   "id": "nine-steps",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-band"
+   ],
+   "asked": {
+    "more": "Nobody's ever stood on nine. I think they only put it there so that eight has something above it.",
+    "who": "A man called Osk, before my time. He measured everybody's desk as well."
+   },
+   "says": [
+    "It's a ladder, and it's lying down. Nine steps, about three in the hundred from one to the next.",
+    "Nine steps. It says from where to where a post is paid. Between one and the next it's about three in the hundred."
+   ]
+  },
+  {
+   "id": "there-was-room",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:is-there-room"
+   ],
+   "notes": "band-room-told",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "got-two",
+     "band-room-told"
+    ]
+   },
+   "pull": 4,
+   "thinks": "Now it is out. It took one question.",
+   "asked": {
+    "why": "Because nobody had asked, not you and not her. I'd had it on my tongue since the landing.",
+    "more": "On the last day of December it goes back to her. She's never thanked me for it."
+   },
+   "says": [
+    "Two steps are free above that. People hardly ever ask me.",
+    "There is. Two steps. She knows it and I know it, and neither of us said so."
+   ]
+  },
+  {
+   "id": "there-is-room",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:is-there-room"
+   ],
+   "notes": "band-room-told",
+   "when": {
+    "without": [
+     "came-down",
+     "band-room-told"
+    ]
+   },
+   "pull": 4,
+   "thinks": "Straight out. That costs me two steps, and I rather like it.",
+   "asked": {
+    "why": "You hadn't asked. I don't lie in here, but I don't call it down the corridor either.",
+    "more": "What's left over on the last day of December goes back upstairs."
+   },
+   "says": [
+    "There's room above it. Two steps, this year. You've asked, so I say so.",
+    "There's more in the band than there is on the paper, yes. I'd need a reason to use it."
+   ]
+  },
+  {
+   "id": "that-was-it",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:is-there-room"
+   ],
+   "notes": "band-room-told",
+   "when": {
+    "notes": [
+     "came-down",
+     "got-two"
+    ]
+   },
+   "pull": 4,
+   "says": [
+    "There was, and you're standing on it now.",
+    "No. That was it. You've got what there was."
+   ]
+  },
+  {
+   "id": "still-room",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:is-there-room"
+   ],
+   "when": {
+    "notes": [
+     "band-room-told"
+    ],
+    "without": [
+     "got-two"
+    ]
+   },
+   "mood": "dry",
+   "pull": 3,
+   "again": [
+    "It hasn't moved. I look every morning."
+   ],
+   "says": [
+    "Those two steps are still there. Asking twice doesn't make it three."
+   ]
+  },
+  {
+   "id": "not-the-corridor",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:could-have-said"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:could-have-said"
+   ],
+   "pull": 2,
+   "asked": {
+    "why": "Because I'm paid to know it. Nobody's ever told me to call it out.",
+    "more": "I look at everybody. Some of them think I need glasses."
+   },
+   "when": {
+    "you": {
+     "act": [
+      "ask"
+     ]
+    }
+   },
+   "says": [
+    "I'd have told you at once, if you'd asked at once.",
+    "You hadn't asked. I looked at you, I'll say that much."
+   ]
+  },
+  {
+   "id": "other-drawer",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:not-money"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "expects": [
+    "as-well",
+    "instead"
+   ],
+   "pull": 2,
+   "again": [
+    "I've got it. It's under the number."
+   ],
+   "asked": {
+    "why": "Because she'll take whichever's cheaper."
+   },
+   "says": [
+    "That's another drawer, and it opens more easily. Do I write it as well, or instead?",
+    "That I could ask for. On top of the number, or in place of it?"
+   ]
+  },
+  {
+   "id": "under-the-number",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "other-drawer",
+    "you:as-well",
+    "@answer:other-drawer"
+   ],
+   "after": [
+    "other-drawer"
+   ],
+   "not": [
+    "rubs-it-out"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 12,
+   "notes": "wants-other",
+   "says": [
+    "Good. Then it goes under the number.",
+    "As well, then. She'll cross out one of them, she likes to."
+   ]
+  },
+  {
+   "id": "rubs-it-out",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:instead"
+   ],
+   "not": [
+    "under-the-number"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 4,
+   "notes": [
+    "wants-other",
+    "gave-way"
+   ],
+   "thinks": "They were so quick to give it back.",
+   "says": [
+    "Then I'm rubbing the number out.",
+    "Instead. All right. That was a short life for a number."
+   ]
+  },
+  {
+   "id": "friday-drawer",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:not-money"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "again": [
+    "It's in the folder for Friday."
+   ],
+   "says": [
+    "That's another drawer. I'll take it up on Friday. It opens more easily."
+   ]
+  },
+  {
+   "id": "wrong-one",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:in-my-place"
+   ],
+   "notes": "band-asked-him",
+   "pull": 2,
+   "says": [
+    "I'm the wrong one to ask."
+   ]
+  },
+  {
+   "id": "once",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:ever-asked",
+    "@you:wife-june",
+    "@more:this-side",
+    "@when:this-side",
+    "@why:this-side",
+    "@how:this-side"
+   ],
+   "own": [
+    "wrong-one"
+   ],
+   "notes": "band-asked-him",
+   "depth": 1,
+   "pull": 3,
+   "mood": "story",
+   "asked": {
+    "more": [
+     "I said how much. That part was all right. And then I went on talking.",
+     {
+      "says": "I said: but I'd understand if not.",
+      "depth": 1,
+      "mood": "soft"
+     },
+     {
+      "says": "They understood.",
+      "depth": 1,
+      "mood": "soft",
+      "notes": "band-story-told"
+     },
+     {
+      "says": "Two years later I got this desk, and the list. My step had been lying there the whole time.",
+      "depth": 2,
+      "mood": "soft"
+     },
+     {
+      "says": "I've worked out what that sentence cost. With interest it's a garage by now.",
+      "depth": 1,
+      "mood": "dry"
+     }
+    ],
+    "why": "We'd bought the house. It had a roof on one side.",
+    "when": "On a Monday. I know now that you shouldn't. On Mondays they've just counted."
+   },
+   "says": [
+    "I've done it once. I was thirty-four, and I'd put on a tie.",
+    "Once. I was thirty-four. I'd practised it in front of the tuba."
+   ]
+  },
+  {
+   "id": "another-one",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 70,
+   "when": {
+    "notes": [
+     "no-offer"
+    ],
+    "without": [
+     "went-up",
+     "told-offer",
+     "yes-today",
+     "in-a-hurry"
+    ]
+   },
+   "no": "no-other",
+   "yes": "another-offer",
+   "asked": {
+    "why": "Because she'll ask, and I'd like to know before I'm asked."
+   },
+   "says": [
+    "Has anybody else asked you? Another firm, I mean. She'll want to know.",
+    "And is there somebody else who wants you? You don't have to say who."
+   ]
+  },
+  {
+   "id": "no-other-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:no-other",
+    "@answer:another-one"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Then I'll say no, if she asks. It's good to know it beforehand.",
+    "Good. Then I won't look at the ceiling when she asks."
+   ]
+  },
+  {
+   "id": "with-nothing",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 90,
+   "when": {
+    "without": [
+     "went-up",
+     "yes-today",
+     "in-a-hurry"
+    ]
+   },
+   "yes": "would-stay",
+   "asked": {
+    "why": "She may ask me that too. I'd like to say something, or say that I don't know.",
+    "you": "Me? I'd say good afternoon and go. That's how it went."
+   },
+   "says": [
+    "And if I come down with nothing?",
+    "And if she says no? I'm only asking so that I know how to come in."
+   ]
+  },
+  {
+   "id": "say-so",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:would-go"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:would-go"
+   ],
+   "notes": "would-go",
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "pull": 2,
+   "thinks": "They look at the door when they say that.",
+   "says": [
+    "I'll say so if she asks. I won't say it first.",
+    "That's clear. I'd rather take that up than a perhaps."
+   ]
+  },
+  {
+   "id": "dont-tell-me",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:would-stay",
+    "you:fine"
+   ],
+   "after": [
+    "you:would-stay",
+    "with-nothing"
+   ],
+   "notes": "would-stay",
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "pull": 2,
+   "asked": {
+    "why": "She'll ask if you'd do it all the same. She always does. And I go red."
+   },
+   "says": [
+    "You shouldn't tell me that before I've been up. They ask me things, and I answer.",
+    "Oh. Now I know that. I'd have climbed better without it."
+   ]
+  },
+  {
+   "id": "dont-know-then",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:with-nothing"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "Then I'll say I don't know. I don't, now.",
+    "I'll say it's open. It is, isn't it."
+   ]
+  },
+  {
+   "id": "come-in-slowly",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "with-nothing"
+   ],
+   "after": [
+    "with-nothing"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ],
+    "you": {
+     "act": [
+      "silence"
+     ]
+    }
+   },
+   "pull": 12,
+   "mood": "dry",
+   "says": [
+    "Then I'll come in slowly.",
+    "I'll cough on the stairs, then you know."
+   ]
+  },
+  {
+   "id": "keeps-till-friday",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:need-time"
+   ],
+   "again": [
+    "Till Friday. I'll leave the pencil out."
+   ],
+   "says": [
+    "It keeps till Friday. On Fridays she signs.",
+    "Nobody has to decide anything in this room. It's too small for it."
+   ]
+  },
+  {
+   "id": "all-i-do",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:on-paper-please"
+   ],
+   "asked": {
+    "more": "It's got the building on it. The old one, with the tree."
+   },
+   "says": [
+    "I write everything down. It's all I do.",
+    "You'll have it on paper tomorrow, with a stamp. It's a nice stamp."
+   ]
+  },
+  {
+   "id": "when-im-down",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:when"
+   ],
+   "when": {
+    "without": [
+     "came-down"
+    ]
+   },
+   "says": [
+    "When I'm down again. It's two floors, and she likes to talk.",
+    "In a quarter of an hour, if she's in."
+   ]
+  },
+  {
+   "id": "from-the-first",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:when"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "says": [
+    "From the first of the month. The last one's gone out already.",
+    "With the next slip. You'll see it before you believe it."
+   ]
+  },
+  {
+   "id": "come-to-that",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:fine"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "We'll come to that when I'm down again.",
+    "That's for later. I haven't been up yet."
+   ]
+  },
+  {
+   "id": "going-up",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "has-something"
+    ],
+    "without": [
+     "went-up",
+     "in-a-hurry"
+    ]
+   },
+   "act": "close",
+   "closes": true,
+   "notes": "went-up",
+   "pull": 2,
+   "says": [
+    "Right. I'll take that up. Two floors. Don't let the drawer hit you.",
+    "Good. Then I'll climb. If the telephone rings, it's for somebody else.",
+    "Then I'll go up with that. There are peppermints in the tin."
+   ]
+  },
+  {
+   "id": "going-up-words",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "has-words"
+    ],
+    "without": [
+     "went-up",
+     "has-something",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "act": "close",
+   "closes": true,
+   "notes": "went-up",
+   "pull": 2,
+   "says": [
+    "Then I'll go up and say it as you said it. More or less.",
+    "Right. Then I'll take your words up, before they get cold."
+   ]
+  },
+  {
+   "id": "going-up-bare",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "without": [
+     "went-up",
+     "has-something",
+     "has-words",
+     "in-a-hurry",
+     "yes-today"
+    ]
+   },
+   "act": "close",
+   "closes": true,
+   "notes": "went-up",
+   "pull": 2,
+   "says": [
+    "Then I'll go up with what I've got. It's a number and two bad knees.",
+    "Right. Up I go. There isn't much on the sheet, but the stairs don't know that.",
+    "Well. Then I'll take it up. If I'm quick she's still in a good mood."
+   ]
+  },
+  {
+   "id": "going-up-quick",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "in-a-hurry"
+    ],
+    "without": [
+     "went-up"
+    ]
+   },
+   "act": "close",
+   "closes": true,
+   "notes": "went-up",
+   "pull": 2,
+   "says": [
+    "That's him knocking. I'll let him out, and then I'll go on up. Stay there, please.",
+    "I must let that man out. I'll go on up from there. Don't touch the drawer."
+   ]
+  },
+  {
+   "id": "going-up-stamp",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "yes-today"
+    ],
+    "without": [
+     "went-up",
+     "has-something"
+    ]
+   },
+   "act": "close",
+   "closes": true,
+   "notes": "went-up",
+   "pull": 2,
+   "says": [
+    "Then I'll only fetch the stamp. Mrs Kell keeps it in her handbag."
+   ]
+  },
+  {
+   "id": "on-the-stairs",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:or-less",
+    "you:the-lower",
+    "you:would-stay",
+    "you:fine"
+   ],
+   "when": {
+    "notes": [
+     "went-up"
+    ],
+    "without": [
+     "came-down"
+    ]
+   },
+   "pull": 5,
+   "thinks": "I heard it.",
+   "again": [
+    "I'm not listening. I'm climbing."
+   ],
+   "says": [
+    "That I haven't heard. I'm on the stairs already.",
+    "I've got my hand on the door. I didn't hear that."
+   ]
+  },
+  {
+   "id": "take-along",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "when": {
+    "notes": [
+     "went-up"
+    ],
+    "without": [
+     "came-down"
+    ]
+   },
+   "pull": 5,
+   "again": [
+    "Yes. I have it."
+   ],
+   "says": [
+    "Why didn't you say that sitting down? I'm taking it with me.",
+    "Say that once more, slowly. I'm taking it with me."
+   ]
+  },
+  {
+   "id": "on-my-hand",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:my-number"
+   ],
+   "when": {
+    "notes": [
+     "went-up"
+    ],
+    "without": [
+     "came-down"
+    ]
+   },
+   "pull": 5,
+   "again": [
+    "It's on my hand."
+   ],
+   "says": [
+    "That I'll write on my hand. The sheet's in the folder."
+   ]
+  },
+  {
+   "id": "back-down",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 200,
+   "notes": "came-down",
+   "when": {
+    "notes": [
+     "went-up"
+    ],
+    "without": [
+     "came-down"
+    ]
+   },
+   "asked": {
+    "more": "She's got a new plant. It's bigger than this room."
+   },
+   "says": [
+    "So. She was in. She isn't always.",
+    "Sorry. She was on the telephone. I counted the tiles again. There are still ninety-six.",
+    "There. Two up, two down. Nobody rang, I hope.",
+    "Well. I'm down again. My knees are still on the first landing."
+   ]
+  },
+  {
+   "id": "told-nothing",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "named-number"
+    ],
+    "without": [
+     "has-something",
+     "said-need",
+     "has-words"
+    ]
+   },
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "asked": {
+    "more": "It's quite something, that plant. I've never looked at it so long."
+   },
+   "says": [
+    "I read out your number. She waited for the rest. There wasn't any, so I looked at the plant."
+   ]
+  },
+  {
+   "id": "told-mine",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "he-named-first"
+    ],
+    "without": [
+     "has-something",
+     "said-need",
+     "named-number",
+     "has-words",
+     "yes-today"
+    ]
+   },
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "says": [
+    "I read out the number. She said: that's yours, Henrik, I know your numbers."
+   ]
+  },
+  {
+   "id": "told-words",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "has-words"
+    ],
+    "without": [
+     "has-something"
+    ]
+   },
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "asked": {
+    "more": "She said them after me, quietly. She does that when she's thinking, or when she's hungry."
+   },
+   "says": [
+    "I said it in your words. She asked if they were mine. I said no."
+   ]
+  },
+  {
+   "id": "told-need",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "said-need"
+    ],
+    "without": [
+     "has-something",
+     "has-words"
+    ]
+   },
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "asked": {
+    "more": "She wasn't unkind about it. She gave me a biscuit. I've still got it here."
+   },
+   "says": [
+    "I said things had got dearer for you at home. She said: for me too, Henrik."
+   ]
+  },
+  {
+   "id": "told-offer-up",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "told-offer"
+    ]
+   },
+   "pull": 8,
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "says": [
+    "I said there was another offer. She put her pen down. She doesn't often do that.",
+    "I said somebody else wants you as well. She asked who. I said I'm only the stairs."
+   ]
+  },
+  {
+   "id": "told-result-up",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "told-result"
+    ]
+   },
+   "pull": 10,
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "asked": {
+    "more": "With a pen. I looked, to be sure."
+   },
+   "says": [
+    "I told her what you'd done, the way you told me. She wrote it down. She never writes anything down."
+   ]
+  },
+  {
+   "id": "told-more-up",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "told-more"
+    ]
+   },
+   "pull": 8,
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "asked": {
+    "more": "She found it. It said what I'd said it said. That was a nice moment for me."
+   },
+   "says": [
+    "I said you're carrying more than the paper says. She looked for the paper."
+   ]
+  },
+  {
+   "id": "told-others-up",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "told-others"
+    ]
+   },
+   "pull": 6,
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "says": [
+    "I said that others get more. She asked who'd told you. I said people talk. She said: not to me."
+   ]
+  },
+  {
+   "id": "told-sooner-up",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "told-sooner"
+    ],
+    "without": [
+     "works-here"
+    ]
+   },
+   "pull": 6,
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "says": [
+    "I said you could start sooner. She turned back a page in the calendar. I took that for a good sign."
+   ]
+  },
+  {
+   "id": "told-sooner-here",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "told-sooner",
+     "works-here"
+    ],
+    "without": [
+     "told-offer",
+     "told-result",
+     "told-more",
+     "told-others"
+    ]
+   },
+   "pull": 6,
+   "act": "tell",
+   "own": [
+    "back-down"
+   ],
+   "re": [
+    "you:what-she-said"
+   ],
+   "opens": [
+    "back-down"
+   ],
+   "minded": 1,
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine",
+    "first-the-answer",
+    "ring-her-after"
+   ],
+   "says": [
+    "I said you could start sooner. She said: with what, Henrik? I said I'd ask."
+   ]
+  },
+  {
+   "id": "less-yes",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "gave-way"
+    ]
+   },
+   "pull": 6,
+   "act": "tell",
+   "agenda": 210,
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "told-nothing",
+    "told-mine",
+    "told-words",
+    "told-need",
+    "told-offer-up",
+    "told-result-up",
+    "told-more-up",
+    "told-others-up",
+    "told-sooner-up",
+    "told-sooner-here"
+   ],
+   "asked": {
+    "why": "She asked me. I can leave things out up there, but I can't put things in."
+   },
+   "says": [
+    "Then she asked if you'd take less. I had to say yes. You'd told me.",
+    "She asked if there was a lower number. I had the sheet in my hand, and there it was."
+   ]
+  },
+  {
+   "id": "less-no",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "named-number"
+    ],
+    "without": [
+     "gave-way"
+    ]
+   },
+   "pull": 1.5,
+   "act": "tell",
+   "agenda": 210,
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "told-nothing",
+    "told-mine",
+    "told-words",
+    "told-need",
+    "told-offer-up",
+    "told-result-up",
+    "told-more-up",
+    "told-others-up",
+    "told-sooner-up",
+    "told-sooner-here"
+   ],
+   "asked": {
+    "more": "She looked at me as if I'd forgotten something. I hadn't."
+   },
+   "says": [
+    "Then she asked if you'd take less. I said nothing had been said about less.",
+    "She asked whether you'd take less. She always asks that. I said not that I'd heard."
+   ]
+  },
+  {
+   "id": "who-said-it",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "he-named-first"
+    ],
+    "without": [
+     "named-number",
+     "gave-way",
+     "yes-today"
+    ]
+   },
+   "pull": 3,
+   "act": "tell",
+   "agenda": 210,
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "told-nothing",
+    "told-mine",
+    "told-words",
+    "told-need",
+    "told-offer-up",
+    "told-result-up",
+    "told-more-up",
+    "told-others-up",
+    "told-sooner-up",
+    "told-sooner-here"
+   ],
+   "thinks": "I didn't enjoy it as much as I should have.",
+   "says": [
+    "She asked who'd said the number first. I said I had. She was very pleased with me.",
+    "She asked whose number that was. I said mine. \"Good, Henrik,\" she said. She doesn't say that often."
+   ]
+  },
+  {
+   "id": "stays-anyway",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "would-stay"
+    ],
+    "without": [
+     "works-here"
+    ]
+   },
+   "pull": 2.5,
+   "act": "tell",
+   "agenda": 210,
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "told-nothing",
+    "told-mine",
+    "told-words",
+    "told-need",
+    "told-offer-up",
+    "told-result-up",
+    "told-more-up",
+    "told-others-up",
+    "told-sooner-up",
+    "told-sooner-here"
+   ],
+   "asked": {
+    "why": "She asked me. I can leave things out up there, but I can't put things in."
+   },
+   "says": [
+    "Then she asked whether you'd come all the same. I don't lie up there, so I said yes."
+   ]
+  },
+  {
+   "id": "stays-anyway-here",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "would-stay",
+     "works-here"
+    ]
+   },
+   "pull": 2.5,
+   "act": "tell",
+   "agenda": 210,
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "told-nothing",
+    "told-mine",
+    "told-words",
+    "told-need",
+    "told-offer-up",
+    "told-result-up",
+    "told-more-up",
+    "told-others-up",
+    "told-sooner-up",
+    "told-sooner-here"
+   ],
+   "asked": {
+    "why": "She asked me. I can leave things out up there, but I can't put things in."
+   },
+   "says": [
+    "Then she asked whether you'd stay all the same. I don't lie up there, so I said yes."
+   ]
+  },
+  {
+   "id": "goes-then",
+   "who": "pay",
+   "to": "you",
+   "when": {
+    "notes": [
+     "came-down",
+     "would-go"
+    ]
+   },
+   "pull": 3,
+   "act": "tell",
+   "agenda": 210,
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "told-nothing",
+    "told-mine",
+    "told-words",
+    "told-need",
+    "told-offer-up",
+    "told-result-up",
+    "told-more-up",
+    "told-others-up",
+    "told-sooner-up",
+    "told-sooner-here"
+   ],
+   "asked": {
+    "more": "She watered the plant. It was wet already."
+   },
+   "says": [
+    "Then she asked what happens if it's no. I said I thought you'd go. It got quite quiet."
+   ]
+  },
+  {
+   "id": "only-carry",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:you-told-her"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:you-told-her"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "you": {
+     "act": [
+      "ask"
+     ]
+    }
+   },
+   "pull": 2,
+   "says": [
+    "She asked me. I can leave things out up there, but I can't put things in.",
+    "It was on the sheet. I only carry what's on the sheet."
+   ]
+  },
+  {
+   "id": "dread",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 215,
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 3,
+   "says": [
+    "{dread}"
+   ]
+  },
+  {
+   "id": "hers-not-mine",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "dread"
+   ],
+   "re": [
+    "dread",
+    "@answer:dread"
+   ],
+   "after": [
+    "dread"
+   ],
+   "not": [
+    "live-with-it"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 16,
+   "asked": {
+    "more": "I said I'd pass it on. I didn't say anything back. I never think of it until the first landing.",
+    "you": "I said nothing. I think of the answer on the first landing, every time."
+   },
+   "says": [
+    "Her words. She said it before I'd sat down, and I said I'd bring it down as it was.",
+    "That was her, not me. I thought you'd rather have it from me than find it on the stairs."
+   ]
+  },
+  {
+   "id": "stays",
+   "who": "pay",
+   "to": "you",
+   "act": "refuse",
+   "when": {
+    "notes": [
+     "came-down",
+     "has-something"
+    ],
+    "rung": [
+     "refuse"
+    ]
+   },
+   "final": true,
+   "denies": "more",
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "It isn't enough, she said. She didn't say enough for what.",
+    "more": "She was sorry too, I think. She offered me the good chair."
+   },
+   "says": [
+    "It stays as it stands. I'm sorry. I said everything you gave me, and it stays.",
+    "It's a no. I asked twice, the second time from the door."
+   ],
+   "not": [
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "notes": [
+    "result-told"
+   ]
+  },
+  {
+   "id": "stays-empty",
+   "who": "pay",
+   "to": "you",
+   "act": "refuse",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "has-something"
+    ],
+    "rung": [
+     "refuse"
+    ]
+   },
+   "final": true,
+   "denies": "more",
+   "thinks": "She'd have moved for one good sentence. I hadn't got one.",
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "Because I couldn't tell her why. She asked, and I stood there.",
+    "more": "She was sorry too, I think. She offered me the good chair."
+   },
+   "says": [
+    "It stays as it stands. I'm sorry. I'd rather have said that first.",
+    "Nothing, I'm afraid. She read it twice, as she does, and gave it back to me.",
+    "It's a no. She asked me why not, and that's when I knew I hadn't got a why."
+   ],
+   "not": [
+    "stays",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "notes": [
+    "result-told"
+   ]
+  },
+  {
+   "id": "first-no",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "stays",
+    "stays-empty"
+   ],
+   "chance": 0.6,
+   "mood": "story",
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "asked": {
+    "more": [
+     "In June they said yes. The car's never been so clean since.",
+     {
+      "says": "She said the second time was easier, because she already knew where the coat hooks were.",
+      "depth": 1
+     }
+    ],
+    "why": "I thought one asks once. I'd learnt it like that."
+   },
+   "says": [
+    "My wife got a no the first time. She went again in June. I was so ashamed that I washed the car."
+   ]
+  },
+  {
+   "id": "a-paper",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down",
+     "has-something"
+    ],
+    "rung": [
+     "condition"
+    ]
+   },
+   "notes": [
+    "wants-paper",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "Because paper's still there when I've gone. She's told me that more than once.",
+    "more": "What you told me, with a date on it and somebody's name underneath. Half a page is plenty.",
+    "who": "Anybody who was there. She rings them, you know."
+   },
+   "says": [
+    "Not yet. She wants something she can hold in her hand. If I've got it by Friday, I go up again.",
+    "She didn't say no. She said: bring me that on paper, Henrik. By Friday."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "find-out-why",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "has-something"
+    ],
+    "rung": [
+     "condition"
+    ]
+   },
+   "notes": [
+    "wants-paper",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "thinks": "She was in a good mood. I could have used it.",
+   "asked": {
+    "more": "Anything. She'd put the sheet on the left-hand pile. That's the pile where things still move.",
+    "why": "Because she likes to say yes to something. Not just to somebody."
+   },
+   "says": [
+    "Not yet. She said: find out why, Henrik, and then come up again. So I'm to ask you. By Friday.",
+    "She didn't say no. She said: there must be a reason, go and look for it. Till Friday."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "a-day",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "wants-other"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "notes": [
+    "got-a-day",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "A day isn't in the band, so nobody has to explain it.",
+    "more": "Twelve days a year. I've worked it out, it comes to a bit more than a step. She hasn't worked it out."
+   },
+   "says": [
+    "Not the salary. A day more a month.",
+    "Not the money. But a day more every month. She said it, not I."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "half-of-it",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "wants-other"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "notes": [
+    "got-half",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "So that it's two small things, and not one big one. She prefers small things.",
+    "more": "I'd come in here on the day, if I were you. She forgets. I don't, but nobody asks me."
+   },
+   "says": [
+    "Half of it. One step now, and the next in six months. I've made her write the date down.",
+    "One step now. The other one in six months, if somebody reminds me. I've put it in my own calendar."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "other-thing",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down",
+     "wants-other"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "notes": [
+    "got-other",
+    "result-told"
+   ],
+   "pull": 3,
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "It isn't in the band. Nobody has to explain it on the stairs.",
+    "more": "I think she'd have given two of them. I only had the one on the sheet."
+   },
+   "says": [
+    "She crossed out the number and left the other thing standing.",
+    "Not the number. The other thing you can have. She didn't think twice about that one."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "two-steps",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "gave-way",
+     "he-named-first"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "notes": [
+    "got-two",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "more": "I came down faster than I went up. That hasn't happened since April.",
+    "why": "Because I could tell her why. It took one breath."
+   },
+   "says": [
+    "Yes. Two steps. That's ink, look.",
+    "She's said yes. Two steps up. How near that is to your number you'll have worked out before me."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "two-steps-not-mine",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "when": {
+    "notes": [
+     "came-down",
+     "he-named-first",
+     "named-number"
+    ],
+    "without": [
+     "gave-way"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "notes": [
+    "got-two",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "more": "She said she'd thought so. She knows my numbers.",
+    "why": "Because I could tell her why. It took one breath."
+   },
+   "says": [
+    "Yes. Two steps. I told her the one step was only me."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "one-step-less",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "when": {
+    "notes": [
+     "came-down",
+     "gave-way"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "notes": [
+    "got-one",
+    "result-told"
+   ],
+   "pull": 2,
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "asked": {
+    "why": "She found the lower number first. She's got an eye for them."
+   },
+   "says": [
+    "Yes. One step. I'd gone up with two in my head, and then she asked about less.",
+    "It's yes, and it's one step. She'd stopped reading when she got to the lower number."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-mine",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "half-mine",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "when": {
+    "notes": [
+     "came-down",
+     "he-named-first",
+     "said-half"
+    ],
+    "without": [
+     "gave-way",
+     "named-number"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "notes": [
+    "got-one",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "thinks": "If it had hurt, she'd have looked up.",
+   "asked": {
+    "why": "It was a small number. Small numbers are quick.",
+    "more": "I'd hardly sat down. I had to stand up again straight away."
+   },
+   "says": [
+    "Yes. The one and a half. She didn't even look up.",
+    "One and a half, as I'd said. She'd signed it before I'd got my breath back."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine"
+   ]
+  },
+  {
+   "id": "one-step-mine",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "when": {
+    "notes": [
+     "came-down",
+     "he-named-first"
+    ],
+    "without": [
+     "gave-way",
+     "named-number",
+     "said-half"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "notes": [
+    "got-one",
+    "result-told"
+   ],
+   "agenda": 220,
+   "re": [
+    "you:what-she-said",
+    "@answer:dread"
+   ],
+   "thinks": "If it had hurt, she'd have looked up.",
+   "asked": {
+    "why": "It was a small number. Small numbers are quick.",
+    "more": "I'd hardly sat down. I had to stand up again straight away."
+   },
+   "says": [
+    "Yes. The one step. She didn't even look up.",
+    "One step, as I'd said. She'd signed it before I'd got my breath back."
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "half-mine"
+   ]
+  },
+  {
+   "id": "live-with-it",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "agenda": 230,
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "left-open",
+     "took-it"
+    ]
+   },
+   "yes": "fine",
+   "listensFor": [
+    "no"
+   ],
+   "asked": {
+    "why": "Because I have to write something here. There's a box for it.",
+    "you": "Me? I've lived on step seven for eleven years. Don't go by me."
+   },
+   "says": [
+    "Can you live with that?",
+    "What do you say to that?",
+    "Is that something you can go home with?"
+   ]
+  },
+  {
+   "id": "in-ink",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:fine",
+    "you:okay-then",
+    "@agree"
+   ],
+   "after": [
+    "live-with-it",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "one-step-less",
+    "one-step-mine",
+    "stays",
+    "stays-empty"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "got-two",
+     "wants-paper"
+    ]
+   },
+   "pull": 2,
+   "notes": "took-it",
+   "thinks": "Nobody has asked me what was left.",
+   "says": [
+    "Good. Then I'll put it in ink.",
+    "Then it's ink. I've got a bottle of it, somewhere."
+   ]
+  },
+  {
+   "id": "in-pencil",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:fine",
+    "you:okay-then",
+    "@agree"
+   ],
+   "after": [
+    "live-with-it",
+    "a-paper",
+    "find-out-why"
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "wants-paper"
+    ]
+   },
+   "pull": 2,
+   "notes": "took-it",
+   "says": [
+    "Good. Then it stays in pencil till Friday.",
+    "Good. Then I needn't look for the ink yet."
+   ]
+  },
+  {
+   "id": "box-empty",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@answer:live-with-it"
+   ],
+   "not": [
+    "in-ink",
+    "in-ink-two",
+    "in-pencil"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "says": [
+    "Then I'll leave the box empty for now. The box doesn't mind.",
+    "Then I won't write anything in there yet."
+   ]
+  },
+  {
+   "id": "two-boxes",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:no-choice"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 3,
+   "notes": "left-open",
+   "asked": {
+    "why": "Because people sat here and said yes with a face like a wet Sunday."
+   },
+   "says": [
+    "There are two boxes. Yes, and open. I drew the second one myself."
+   ]
+  },
+  {
+   "id": "nobody-has-to",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:no-choice"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "says": [
+    "Nobody has to do anything in here. You can also sit and look at the pens."
+   ]
+  },
+  {
+   "id": "in-ink-two",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:fine",
+    "you:okay-then",
+    "@agree",
+    "@answer:live-with-it"
+   ],
+   "after": [
+    "two-steps",
+    "two-steps-not-mine",
+    "rings-agree"
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "got-two"
+    ]
+   },
+   "pull": 2,
+   "notes": "took-it",
+   "says": [
+    "Good. It's in ink already, so I'm glad you say so."
+   ]
+  },
+  {
+   "id": "not-enough-asked",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "@answer:live-with-it"
+   ],
+   "not": [
+    "left-out"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "rang-up"
+    ],
+    "you": {
+     "act": [
+      "answer",
+      "refuse",
+      "dodge"
+     ],
+     "has": [
+      "no"
+     ],
+     "without": [
+      "hedges"
+     ]
+    }
+   },
+   "pull": 100,
+   "asked": {
+    "why": "There's a telephone. I don't like it, but it's quicker than the stairs."
+   },
+   "says": [
+    "I thought so. Is there anything I didn't take up with me?",
+    "Then I haven't asked enough. What didn't I take up with me?"
+   ]
+  },
+  {
+   "id": "left-out",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "re": [
+    "you:not-happy",
+    "you:told-before",
+    "you:unfair"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:not-happy",
+    "you:told-before",
+    "you:unfair"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "rang-up"
+    ],
+    "you": {
+     "act": [
+      "object"
+     ]
+    }
+   },
+   "not": [
+    "not-enough-asked"
+   ],
+   "pull": 3,
+   "asked": {
+    "why": "Because I could ring her. She hates it, but she picks up."
+   },
+   "says": [
+    "No. I can see that. Is there anything I didn't take up with me?",
+    "Then don't sign it. Is there something I haven't said up there?"
+   ]
+  },
+  {
+   "id": "still-not",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:not-happy"
+   ],
+   "after": [
+    "left-out",
+    "not-enough-asked",
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 3,
+   "notes": "left-open",
+   "says": [
+    "Then nobody signs anything today. It's still pencil.",
+    "I'd write that down, but she knows. I could see it on the stairs already."
+   ]
+  },
+  {
+   "id": "keeps",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "live-with-it",
+    "left-out",
+    "not-enough-asked",
+    "@answer:left-out",
+    "@answer:not-enough-asked"
+   ],
+   "after": [
+    "live-with-it",
+    "left-out",
+    "not-enough-asked"
+   ],
+   "not": [
+    "the-list",
+    "my-letter",
+    "in-ink",
+    "in-ink-two",
+    "in-pencil",
+    "two-boxes"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "notes": "left-open",
+   "says": [
+    "It keeps till Friday. I won't rub anything out.",
+    "Then we leave it lying there till Friday."
+   ],
+   "pull": 8
+  },
+  {
+   "id": "eleven-minutes",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "result-told"
+    ],
+    "without": [
+     "rang-up"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "notes": "rang-up",
+   "pull": 4,
+   "thinks": "The good one always comes when I'm down again.",
+   "says": [
+    "That I could have used eleven minutes ago. Wait. I'll ring her.",
+    "And that you tell me now. I've just been up. One moment, I've got a telephone.",
+    "Why didn't I have that with me? Don't move. I'm ringing her."
+   ]
+  },
+  {
+   "id": "first-the-answer",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "rang-up",
+     "owes-a-ring"
+    ],
+    "you": {
+     "act": [
+      "reason"
+     ]
+    }
+   },
+   "notes": "owes-a-ring",
+   "pull": 60,
+   "says": [
+    "One moment. First I'll tell you what she said. Then I'll ring her about that.",
+    "That's for the telephone. But let me get to the end of my sentence first."
+   ]
+  },
+  {
+   "id": "ring-her-after",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "common/doubts"
+   ],
+   "re": [
+    "@answer:common/doubts",
+    "common/doubts"
+   ],
+   "after": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "not": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "rang-up",
+     "owes-a-ring"
+    ]
+   },
+   "notes": "owes-a-ring",
+   "pull": 60,
+   "minded": 1,
+   "says": [
+    "All right. I'll finish my sentence, and then I'll ring her about that.",
+    "I'll take your word for it. First what she said, and then I'll ring her."
+   ]
+  },
+  {
+   "id": "now-the-telephone",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "opens": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "cold": [
+    "I still owe her a telephone call. Don't move."
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "owes-a-ring"
+    ],
+    "without": [
+     "rang-up"
+    ]
+   },
+   "notes": "rang-up",
+   "pull": 400,
+   "minded": 1,
+   "says": [
+    "So. And now I'll ring her, about what you've just told me. Don't move.",
+    "And now the telephone. Look at the pens for a moment."
+   ]
+  },
+  {
+   "id": "all-of-it",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-she-said"
+   ],
+   "after": [
+    "stays",
+    "stays-empty",
+    "a-paper",
+    "find-out-why",
+    "a-day",
+    "half-of-it",
+    "other-thing",
+    "two-steps",
+    "two-steps-not-mine",
+    "one-step-less",
+    "one-step-mine",
+    "half-mine"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 3,
+   "asked": {
+    "more": "She watered the plant while I was talking. I don't know what that means either."
+   },
+   "says": [
+    "That was all of it. She doesn't use many words.",
+    "What I've told you. I only left out that she yawned."
+   ]
+  },
+  {
+   "id": "rings-refuse",
+   "who": "pay",
+   "to": "you",
+   "act": "refuse",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "rung": [
+     "refuse"
+    ]
+   },
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "She says it's still no. But she said it more slowly."
+   ]
+  },
+  {
+   "id": "rings-condition",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "wants-paper"
+    ],
+    "rung": [
+     "condition"
+    ]
+   },
+   "notes": "wants-paper",
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "She says that's something else. On paper, by Friday, and I go up again."
+   ]
+  },
+  {
+   "id": "rings-paper-too",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down",
+     "wants-paper"
+    ],
+    "rung": [
+     "condition"
+    ]
+   },
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "She says: then that on the same sheet, please. And she'd like it typed.",
+    "She says that goes on the paper as well. She's buying a folder, it sounds like."
+   ]
+  },
+  {
+   "id": "rings-partial",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "got-half",
+     "got-one",
+     "got-two"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "notes": [
+    "got-half",
+    "rang-well"
+   ],
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "She says: then one step now, and we'll talk again in the spring.",
+    "She says a step. She said it quite quickly, so I hung up."
+   ]
+  },
+  {
+   "id": "rings-sooner",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down",
+     "got-half"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "notes": "rang-well",
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "She says: then the date moves up. Three months, not six."
+   ]
+  },
+  {
+   "id": "rings-agree",
+   "who": "pay",
+   "to": "you",
+   "act": "agree",
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "got-two"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "notes": [
+    "got-two",
+    "rang-well"
+   ],
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "Two steps. She said: why didn't you say so, Henrik? I said I'd only just heard it."
+   ]
+  },
+  {
+   "id": "rings-anyway",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "when": {
+    "notes": [
+     "came-down",
+     "got-two"
+    ]
+   },
+   "own": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "pull": 3,
+   "says": [
+    "She says you've got it already. She sounded as if she was smiling, but that may be the line."
+   ]
+  },
+  {
+   "id": "second-ring",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:another-offer",
+    "you:result-in-numbers",
+    "you:takes-on-more",
+    "you:others-get-more",
+    "you:start-sooner"
+   ],
+   "after": [
+    "eleven-minutes",
+    "now-the-telephone"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 2,
+   "again": [
+    "It's in the folder."
+   ],
+   "says": [
+    "I can't ring a second time. She'd take the receiver off. But I've written it down.",
+    "That goes in the folder for Friday. I'm not ringing her again."
+   ]
+  },
+  {
+   "id": "two-floors-without",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:my-number"
+   ],
+   "not": [
+    "noted",
+    "noted-too",
+    "noted-after-mine"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 400,
+   "mood": "dry",
+   "says": [
+    "So that's the number. I went up and down two floors without it.",
+    "There it is. I'll write it down all the same, for Friday."
+   ]
+  },
+  {
+   "id": "again-refuse",
+   "who": "pay",
+   "to": "you",
+   "act": "refuse",
+   "re": [
+    "you:more",
+    "you:my-number",
+    "@pushes"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "rung": [
+     "refuse"
+    ]
+   },
+   "pull": 40,
+   "again": [
+    "It hasn't changed on the way from there to here."
+   ],
+   "says": [
+    "It's no, and it was no in her voice, not in mine.",
+    "I can go up again. I'd only be taking exercise."
+   ]
+  },
+  {
+   "id": "again-condition",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more",
+    "you:my-number"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "rung": [
+     "condition"
+    ]
+   },
+   "pull": 40,
+   "again": [
+    "Half a page. By Friday."
+   ],
+   "says": [
+    "With a paper, yes. Without one she won't even take her glasses off.",
+    "When I've got something to hold. By Friday."
+   ]
+  },
+  {
+   "id": "again-partial",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more",
+    "you:my-number"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "rung": [
+     "partial"
+    ]
+   },
+   "pull": 40,
+   "again": [
+    "Not today. I'm sorry."
+   ],
+   "says": [
+    "That's what there is today. It's more than I came down with last time.",
+    "Not today. I've got the date, and I'll be there."
+   ]
+  },
+  {
+   "id": "again-agree",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more",
+    "you:my-number"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "rung": [
+     "agree"
+    ]
+   },
+   "pull": 40,
+   "again": [
+    "You've got it. Look, ink."
+   ],
+   "says": [
+    "You've got it already. It's in ink."
+   ]
+  },
+  {
+   "id": "not-another-no",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:my-number"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "not": [
+    "would-you-write"
+   ],
+   "again": [
+    "That's got a crease in it now."
+   ],
+   "says": [
+    "I can write it down again. It won't be a different answer.",
+    "I've still got that one. It's been up and down with me."
+   ]
+  },
+  {
+   "id": "id-have-liked",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:would-go"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:would-go"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "works-here"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "depth": 1,
+   "mood": "soft",
+   "says": [
+    "Then I'm sorry. I'd have liked to do your pay."
+   ]
+  },
+  {
+   "id": "your-name-off",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:would-go"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "you:would-go"
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "works-here"
+    ],
+    "you": {
+     "act": [
+      "tell"
+     ]
+    }
+   },
+   "depth": 1,
+   "mood": "soft",
+   "says": [
+    "Then I'd have to take your name off the sheet. It's been on there a good while.",
+    "I'd be sorry. I'd have to ask you for the key, and I hate asking for keys."
+   ]
+  },
+  {
+   "id": "as-it-is",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:would-stay",
+    "you:rather-here"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "thinks": "She'd have liked to hear that. I'll keep it to myself.",
+   "says": [
+    "All right. Then I'll tell her tomorrow, not today.",
+    "Then we'll leave it as it is."
+   ]
+  },
+  {
+   "id": "no-need-now",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:or-less",
+    "you:the-lower"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "says": [
+    "You needn't. It's written now.",
+    "That was before. Now it's ink."
+   ]
+  },
+  {
+   "id": "no-line-up",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:need"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "again": [
+    "I know. I'm sorry."
+   ],
+   "says": [
+    "I know. There's no line for it on her sheet either."
+   ]
+  },
+  {
+   "id": "the-list",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 240,
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "mood": "news",
+   "thinks": "I shouldn't. But it's Thursday.",
+   "asked": {
+    "who": "I don't say names. You've had lunch with some of them, or you will.",
+    "why": "Because it's my job to know it. It isn't my job to say it. I looked that up as well.",
+    "more": "I rule the lines myself, every January. It was one side when I started."
+   },
+   "says": [
+    "There's a page in this drawer. Everybody in the house who's below where the band would let them be. It's got two sides.",
+    "I'll show you something, and you haven't seen it. That page. Everybody in the house who could stand higher and doesn't."
+   ]
+  },
+  {
+   "id": "nobody-sat-there",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "the-list"
+   ],
+   "depth": 1,
+   "mood": "soft",
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "asked": {
+    "why": "I think they think somebody would have told them.",
+    "more": "What nobody's asked for goes back upstairs on the last day of the year. I sign for that as well."
+   },
+   "says": [
+    "Not one of them has ever sat in that chair.",
+    "I've never had one of them in here. Not one."
+   ]
+  },
+  {
+   "id": "on-it-here",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:am-i-on-it"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "works-here"
+    ],
+    "without": [
+     "got-two",
+     "got-one",
+     "got-half"
+    ]
+   },
+   "pull": 3,
+   "says": [
+    "You are. Second side, near the top."
+   ]
+  },
+  {
+   "id": "on-it-crossed",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:am-i-on-it"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "when": {
+    "notes": [
+     "came-down",
+     "works-here",
+     "got-two"
+    ]
+   },
+   "pull": 3,
+   "says": [
+    "You were. I've crossed you out. It's the first line I've crossed out since April."
+   ]
+  },
+  {
+   "id": "on-it-new",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:am-i-on-it"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "works-here",
+     "got-two"
+    ]
+   },
+   "pull": 3,
+   "says": [
+    "Not yet. You'd be on it from the day you start. I'd write you in myself."
+   ]
+  },
+  {
+   "id": "on-it-any",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:am-i-on-it"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "says": [
+    "You've just moved up a line. I've done it in pencil."
+   ]
+  },
+  {
+   "id": "decided-myself",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:allowed-to"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 3,
+   "says": [
+    "I'm allowed to know it. The showing I decided myself.",
+    "I'm allowed to have the page. Nobody's said anything about opening the drawer. It opens by itself."
+   ]
+  },
+  {
+   "id": "photocopier",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:tell-them"
+   ],
+   "own": [
+    "common/sees"
+   ],
+   "after": [
+    "the-list"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "you": {
+     "act": [
+      "offer"
+     ]
+    }
+   },
+   "thinks": "Twice, to be exact.",
+   "asked": {
+    "why": "It was out of paper. I was quite relieved.",
+    "more": "I'd copied half of it before I turned round. That half's in the shredder."
+   },
+   "says": [
+    "I'm not asked. I've thought of leaving it on the stairs one day.",
+    "I've thought about it. I got as far as the photocopier."
+   ]
+  },
+  {
+   "id": "my-letter",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "agenda": 250,
+   "when": {
+    "notes": [
+     "came-down",
+     "band-asked-him"
+    ]
+   },
+   "depth": 1,
+   "notes": "band-own-letter",
+   "asked": {
+    "more": "They'd like me to go two years early. It came on Monday."
+   },
+   "says": [
+    "You asked me about me, before. There's something else in that drawer, and this one's mine."
+   ]
+  },
+  {
+   "id": "would-you-write",
+   "who": "pay",
+   "to": "you",
+   "act": "ask",
+   "asks": true,
+   "own": [
+    "my-letter"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "listensFor": [
+    "number"
+   ],
+   "depth": 2,
+   "thinks": "I've asked. I've actually asked somebody.",
+   "asked": {
+    "why": "Because you've just done it, and I haven't.",
+    "you": "Me? I've had the pencil in my hand since Monday."
+   },
+   "says": [
+    "They'd like me to go two years early. There's a sum in it, and a line underneath for mine. What would you write?"
+   ]
+  },
+  {
+   "id": "easily-said",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:ask-for-more",
+    "you:my-number",
+    "@answer:would-you-write"
+   ],
+   "after": [
+    "would-you-write"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 5,
+   "says": [
+    "You say that quite easily.",
+    "Just like that. And you didn't even look at the pens."
+   ]
+  },
+  {
+   "id": "and-then-stop",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "own": [
+    "easily-said"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "depth": 1,
+   "mood": "soft",
+   "says": [
+    "I'll write that. And then I'll put the pencil down.",
+    "I'll put it there. And this time I'll stop behind the number."
+   ]
+  },
+  {
+   "id": "since-monday",
+   "who": "pay",
+   "to": "you",
+   "act": "tell",
+   "re": [
+    "would-you-write",
+    "you:common/no-idea"
+   ],
+   "after": [
+    "would-you-write"
+   ],
+   "not": [
+    "easily-said"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "you": {
+     "act": [
+      "answer",
+      "silence"
+     ]
+    }
+   },
+   "pull": 20,
+   "says": [
+    "No. That's as far as I've got since Monday.",
+    "It's quiet, isn't it. I've had that since Monday."
+   ]
+  },
+  {
+   "id": "at-breakfast",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:dont-go"
+   ],
+   "after": [
+    "would-you-write",
+    "my-letter"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 5,
+   "says": [
+    "That's what my wife says. She says it at breakfast, so that I can't get away."
+   ]
+  },
+  {
+   "id": "tomorrow",
+   "who": "pay",
+   "to": "you",
+   "act": "close",
+   "closes": true,
+   "when": {
+    "notes": [
+     "came-down"
+    ],
+    "without": [
+     "left-open",
+     "wants-paper",
+     "rang-well"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Then I'll write it out, and you'll have it tomorrow, with a stamp.",
+    "Right. You'll get it tomorrow, in an envelope. I still do envelopes."
+   ]
+  },
+  {
+   "id": "tomorrow-after-all",
+   "who": "pay",
+   "to": "you",
+   "act": "close",
+   "closes": true,
+   "when": {
+    "notes": [
+     "came-down",
+     "rang-well"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Then I'll write that out after all. You'll have it tomorrow, with a stamp.",
+    "Then it's a good thing I hadn't sharpened the pencil. You'll have it tomorrow, in ink."
+   ]
+  },
+  {
+   "id": "till-friday",
+   "who": "pay",
+   "to": "you",
+   "act": "close",
+   "closes": true,
+   "when": {
+    "notes": [
+     "came-down",
+     "left-open"
+    ],
+    "without": [
+     "rang-well"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Then it stays open till Friday. You know where the cupboard is.",
+    "Right. Friday, then. I'm here from half past seven. I don't know why, but I am."
+   ]
+  },
+  {
+   "id": "till-friday-paper",
+   "who": "pay",
+   "to": "you",
+   "act": "close",
+   "closes": true,
+   "when": {
+    "notes": [
+     "came-down",
+     "wants-paper"
+    ],
+    "without": [
+     "left-open",
+     "rang-well"
+    ]
+   },
+   "pull": 2,
+   "says": [
+    "Till Friday, then. I'll keep the sheet on top."
+   ]
+  },
+  {
+   "id": "keep-it",
+   "who": "pay",
+   "to": "you",
+   "act": "close",
+   "re": [
+    "you:keep-pen"
+   ],
+   "after": [
+    "tomorrow",
+    "tomorrow-after-all",
+    "till-friday",
+    "till-friday-paper"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 8,
+   "ends": true,
+   "mood": "dry",
+   "says": [
+    "Keep it. It doesn't write."
+   ]
+  },
+  {
+   "id": "mind-the-drawer",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:see-you",
+    "@tell",
+    "@agree",
+    "@joke",
+    "@object",
+    "@reason",
+    "@offer",
+    "@praise",
+    "@refuse"
+   ],
+   "after": [
+    "tomorrow",
+    "tomorrow-after-all",
+    "till-friday",
+    "till-friday-paper"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 8,
+   "says": [
+    "Mind the drawer on your way out.",
+    "Mind your head. It was a cupboard once."
+   ]
+  },
+  {
+   "id": "thats-for-friday",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@ask",
+    "@request"
+   ],
+   "after": [
+    "tomorrow",
+    "tomorrow-after-all",
+    "till-friday",
+    "till-friday-paper"
+   ],
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "pull": 8,
+   "says": [
+    "Ask me on Friday. I've got the post to do.",
+    "That's for the next time. The post won't walk by itself."
+   ]
+  },
+  {
+   "id": "my-pen",
+   "who": "pay",
+   "to": "you",
+   "act": "close",
+   "own": [
+    "tomorrow",
+    "tomorrow-after-all",
+    "till-friday",
+    "till-friday-paper"
+   ],
+   "opens": [
+    "tomorrow",
+    "tomorrow-after-all",
+    "till-friday",
+    "till-friday-paper"
+   ],
+   "ends": true,
+   "mood": "dry",
+   "when": {
+    "notes": [
+     "came-down"
+    ]
+   },
+   "cold": [
+    "Oh, and that's my pen. No, keep it. It doesn't write.",
+    "You've got my pen there, by the way."
+   ],
+   "says": [
+    "And my pen, please.",
+    "Oh, and that's my pen. No, keep it. It doesn't write.",
+    "Leave the door, please. And the pen.",
+    "That's the green one you've got there, by the way."
+   ]
+  },
+  {
+   "id": "about-what",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:common/about-what"
+   ],
+   "says": [
+    "About your pay. You say what you'd like, I write it down, and then I carry it upstairs."
+   ]
+  },
+  {
+   "id": "his-view",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "@view"
+   ],
+   "asked": {
+    "mean": "On the left of the sheet it's less. It's alphabetical everywhere else."
+   },
+   "says": [
+    "I think there's something wrong with that chair. The nicest people sit in it and say sorry.",
+    "I only see the numbers. But I've seen a lot of them, and the quiet people are all on the left."
+   ]
+  },
+  {
+   "id": "for-less",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:get-more-now"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "why": "The band pays the post. It has never met anybody.",
+    "more": "She does ask it. 'And they'd come for less?' Then I look at my shoes."
+   },
+   "again": [
+    "It's on the sheet. For less, it says."
+   ],
+   "says": [
+    "Then you'd be coming for less. That I can say upstairs. It's a fact, and it's yours.",
+    "That goes on the sheet. The band doesn't know where somebody was before. She asks, though."
+   ]
+  },
+  {
+   "id": "for-less-late",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:get-more-now"
+   ],
+   "when": {
+    "notes": [
+     "went-up"
+    ]
+   },
+   "again": [
+    "It's in the folder."
+   ],
+   "says": [
+    "That I'd have liked on the stairs. I'll put it in the folder for Friday."
+   ]
+  },
+  {
+   "id": "a-middle",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:meet-halfway"
+   ],
+   "asked": {
+    "why": "Whoever comes down by himself has done her work for her. She likes that very much."
+   },
+   "again": [
+    "The middle is still where it was."
+   ],
+   "says": [
+    "A middle I can write. It's a number like any other, and it wants its why just the same.",
+    "Between yours and the paper there's a middle, yes. Upstairs they find it by themselves. They're quick at that."
+   ]
+  },
+  {
+   "id": "others-slips",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-others-get"
+   ],
+   "answers": true,
+   "asked": {
+    "why": "If I told you theirs, you'd know I'd tell them yours.",
+    "more": "The one before you never asked. It says so nowhere. I just remember it."
+   },
+   "again": [
+    "The drawer. It's a good drawer for that."
+   ],
+   "says": [
+    "That stays in the drawer. Yours will stay there as well, and you'll be glad of it.",
+    "I don't say what's on other people's slips. The post has been paid above three before. That's about the post."
+   ]
+  },
+  {
+   "id": "years-on-page-one",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more-experience"
+   ],
+   "when": {
+    "without": [
+     "went-up"
+    ]
+   },
+   "asked": {
+    "why": "Upstairs everybody is 'experienced'. A thing somebody did, that she writes down."
+   },
+   "again": [
+    "Page one. She's got it."
+   ],
+   "says": [
+    "It's true, and it's on your papers. The band only counts the post. I'd need what the years did.",
+    "That she can read herself, it's on page one. What I can carry is one thing those years made."
+   ]
+  },
+  {
+   "id": "years-late",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:more-experience"
+   ],
+   "when": {
+    "notes": [
+     "went-up"
+    ]
+   },
+   "again": [
+    "Page one."
+   ],
+   "says": [
+    "She's got page one up there. The years are on it."
+   ]
+  },
+  {
+   "id": "that-has-got-round",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:told-to-ask"
+   ],
+   "asked": {
+    "why": "Because hardly anybody does. They look at the pens and hope."
+   },
+   "again": [
+    "It still holds. Ask."
+   ],
+   "says": [
+    "They say that, do they. Then ask. I've been sitting behind this desk for it since eleven.",
+    "That's got round, then. It's true. It only works with a question, mind."
+   ]
+  },
+  {
+   "id": "all-before",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:before-tax"
+   ],
+   "answers": true,
+   "asked": {
+    "why": "That's another office. They send me a sheet in March, and I sign that I've seen it."
+   },
+   "again": [
+    "Before, and by the year."
+   ],
+   "says": [
+    "Before. Everything on my paper is before. What's left of it is a different office.",
+    "By the year, and before anything's taken off. I only ever see the big number. I've never met the small one."
+   ]
+  },
+  {
+   "id": "its-on-the-letter",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:what-is-the-offer"
+   ],
+   "answers": true,
+   "asked": {
+    "why": "A figure said out loud sounds either too much or too little.",
+    "more": "One step is about three in the hundred. That much I say."
+   },
+   "again": [
+    "Top right, under the fold."
+   ],
+   "says": [
+    "The figure's on your letter, top right, under the fold. Here it's only a three in a box.",
+    "What's on your letter. I work in steps. It keeps me from saying figures across a desk."
+   ]
+  },
+  {
+   "id": "no-names",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:who-in-april"
+   ],
+   "after": [
+    "april"
+   ],
+   "answers": true,
+   "again": [
+    "No names. Not that one either."
+   ],
+   "says": [
+    "No names. I didn't say one upstairs either. I said 'somebody from the house'.",
+    "That I keep. If you were April, you'd want me to."
+   ]
+  },
+  {
+   "id": "its-a-staircase",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:no-trouble"
+   ],
+   "pull": 4,
+   "asked": {
+    "why": "Going up is what the desk is for. Otherwise it's just where I keep the pens."
+   },
+   "again": [
+    "A sheet and a staircase. That's all it is."
+   ],
+   "says": [
+    "It's a sheet and a staircase. She'd wonder more if nobody ever came.",
+    "For me it's the stairs, that's all. The trouble was April, and that's been had."
+   ]
+  },
+  {
+   "id": "only-a-pen",
+   "who": "pay",
+   "to": "you",
+   "act": "answer",
+   "re": [
+    "you:may-i-ask"
+   ],
+   "says": [
+    "Do. Most people in here only ask for a pen."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The interface of the Internet City, over a still picture, with pretend data</title>
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+  html, body { margin: 0; height: 100%; background: #b9b2a4; color: #000; overflow: hidden; }
+  #city { position: fixed; inset: 0; background: #b9b2a4 center / cover no-repeat; }
+  #page { position: fixed; border: 0; background: #fff; }
+  #states { position: fixed; z-index: 30; right: 0; bottom: 0; max-width: 340px; margin: 0; padding: 6px 10px; background: #fff; font: 13px/18px "Times New Roman", Times, serif; }
+  #states a { color: #00e; margin-right: 9px; }
+  .bare #states { display: none; }
+</style>
+</head>
+<body>
+<div id="city"></div>
+<p id="states">Pretend data. States: </p>
+<script type="module" src="/demo.js"></script>
+</body>
+</html>

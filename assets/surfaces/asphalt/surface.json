@@ -1,0 +1,9 @@
+{
+ "tile": 2.6,
+ "albedo": "albedo.jpg",
+ "normal": "normal.jpg",
+ "roughnessMap": "roughness.jpg",
+ "normalScale": 1.0,
+ "drift": 1.0,
+ "source": "Poly Haven asphalt_02 (CC0)"
+}

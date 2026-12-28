@@ -1,0 +1,881 @@
+{
+ "format": "life/1",
+ "id": "owen",
+ "name": "Owen",
+ "invented": true,
+ "adult": true,
+ "age": 45,
+ "they": "he",
+ "is": "does his own work and that of two who have left, and has the telephone at night",
+ "actor": {
+  "talks": "Calm, short whole sentences, tired, dry. Things in them: the phone, the hooks, the kettle, the wall. Counts nights and cups. Says \"we\" for people who have gone. Says \"fine\" when it is not. Lets others finish. Never complains; says what time it was instead.",
+  "known": [
+   "Fourteen years here. Was at the till of a swimming pool before.",
+   "The phone after six used to go round four people. Now he has it, nearly every night.",
+   "Uses last year's wall calendar and adds one day.",
+   "Swims, or did, as long as the pool was open when he came out.",
+   "Married, one daughter of nine who plays the triangle.",
+   "Makes soup on Sundays for the whole week.",
+   "Has never closed early in fourteen years.",
+   "Finds it hard to ask for anything twice."
+  ],
+  "avoids": "The phone at night, and what he says about it at home. If it comes near, he says that it is fine and asks about something practical.",
+  "sounds": [
+   "It's fine. Stay there.",
+   "I slept till four. That's not bad.",
+   "You only have to add one.",
+   "There were four of us. You can have one of two hooks.",
+   "We did try it, though.",
+   "She was polite, so I looked it up for her.",
+   "I ask once, people say fine, and I write it down."
+  ],
+  "kept": [
+   {
+    "note": "owen-promised",
+    "is": "He has told his wife that the phone will be gone by the end of the month.",
+    "words": [
+     "end of the month",
+     "promised at home",
+     "told them at home"
+    ]
+   }
+  ]
+ },
+ "temper": {
+  "kind": 0.4,
+  "lead": -0.1,
+  "talk": -0.1,
+  "open": -0.2,
+  "touchy": -0.2,
+  "uptake": 0.4,
+  "anchor": 0.7,
+  "patience": 0.8
+ },
+ "reacts": {
+  "joke": [
+   "Ha.",
+   "Very good."
+  ],
+  "news": [
+   "Oh.",
+   "Is it?"
+  ],
+  "soft": [
+   "Yes.",
+   "Mm."
+  ],
+  "dry": [
+   "Mm.",
+   "Ha."
+  ],
+  "story": [
+   "Oh dear."
+  ],
+  "object": [
+   "Well."
+  ],
+  "any": [
+   "Mm.",
+   "Yes."
+  ]
+ },
+ "back": [
+  "Mm.",
+  "Yes.",
+  "Right."
+ ],
+ "resume": [
+  "Anyway.",
+  "So.",
+  "Well."
+ ],
+ "touch": {
+  "work": [
+   "And who does it when you are away?",
+   "Did they ring you at home as well?"
+  ],
+  "family": [
+   "Do they mind, when you come home late?"
+  ],
+  "love": [
+   "And do you two see each other, in the week?"
+  ],
+  "home": [
+   "Is it quiet there?"
+  ],
+  "music": [
+   "Is it hard? My daughter says it is always harder than it looks."
+  ],
+  "sport": [
+   "Before work? How do you do that?"
+  ],
+  "food": [
+   "Does it keep till Thursday?"
+  ],
+  "travel": [
+   "Was there a lake?"
+  ],
+  "animals": [
+   "Who feeds it when you are late?"
+  ],
+  "feelings": [
+   "Do you want some tea with that?"
+  ],
+  "the-day": [
+   "When did you get up?"
+  ],
+  "plans": [
+   "Have you written it down somewhere?"
+  ],
+  "money": [
+   "Have you met Henrik yet?"
+  ]
+ },
+ "knows": [
+  {
+   "id": "job",
+   "says": [
+    "Whatever's left over. Two jobs at the moment, and the phone.",
+    "What three people used to do. I'm quicker now."
+   ],
+   "asked": {
+    "more": [
+     "The mornings are all right. In the evenings you notice there's an echo."
+    ],
+    "why": "If I leave it, it's still there on Monday."
+   }
+  },
+  {
+   "id": "how-long",
+   "says": [
+    "Fourteen years. That's three kettles."
+   ],
+   "asked": {
+    "more": [
+     "The first one whistled. People on the stairs still talk about it."
+    ]
+   }
+  },
+  {
+   "id": "like-it",
+   "says": [
+    "Before nine, yes."
+   ],
+   "asked": {
+    "more": [
+     "Nobody's in, and everything's where I put it. Then the lift starts."
+    ]
+   }
+  },
+  {
+   "id": "how-began",
+   "says": [
+    "There was a note in the baker's window. They'd spelt the street wrong, so nobody else came."
+   ],
+   "asked": {
+    "more": [
+     "I was the only one there. They were very pleased with me."
+    ]
+   }
+  },
+  {
+   "id": "before",
+   "says": [
+    "Four years at the till in a swimming pool. Everybody came in a good mood."
+   ],
+   "asked": {
+    "more": [
+     "They went out quieter. With wet hair."
+    ],
+    "why": "It closed for the winter, and then they forgot to open it."
+   }
+  },
+  {
+   "id": "hardest",
+   "says": [
+    "Six o'clock. Everybody goes, and the phone stays."
+   ],
+   "asked": {
+    "more": [
+     {
+      "says": "Nora used to say good night to it. I thought that was a joke.",
+      "depth": 1
+     }
+    ]
+   },
+   "depth": 1
+  },
+  {
+   "id": "best-part",
+   "says": [
+    "When something's been wrong all week and on Friday it isn't."
+   ],
+   "asked": {
+    "more": [
+     "Nobody notices. That's how you know."
+    ]
+   }
+  },
+  {
+   "id": "something-else",
+   "says": [
+    "I think about it on the stairs. By the top I've got my keys out."
+   ]
+  },
+  {
+   "id": "money",
+   "says": [
+    "It's fine. It goes up a little every January. Ask Henrik, he does the pay."
+   ],
+   "asked": {
+    "more": [
+     "He gave me a lamp at ten years. It's a good lamp."
+    ]
+   }
+  },
+  {
+   "id": "from",
+   "says": [
+    "From here. The other side of the bridge."
+   ],
+   "asked": {
+    "more": [
+     "There was a shop under our flat, and the bell went all day. I still look up when a door opens."
+    ]
+   }
+  },
+  {
+   "id": "home",
+   "says": [
+    "The last stop on the bus. You can hear the phone from every room there. I've tried."
+   ],
+   "asked": {
+    "more": [
+     "It's best in the cellar. It sounds as if it's under water. You still hear it, though."
+    ]
+   }
+  },
+  {
+   "id": "childhood",
+   "says": [
+    "Quiet. I was the one they sent to ask for the ball back."
+   ],
+   "asked": {
+    "more": [
+     "I always came back with the ball and a biscuit. I think that's where it started."
+    ]
+   }
+  },
+  {
+   "id": "learned",
+   "says": [
+    "Baker, for a year. I liked the hours. Nobody else did."
+   ],
+   "asked": {
+    "more": [
+     "At four in the morning nobody rings."
+    ]
+   }
+  },
+  {
+   "id": "age",
+   "says": [
+    "Forty-five. On a Tuesday it's more."
+   ]
+  },
+  {
+   "id": "married",
+   "says": [
+    "Yes. She goes out when I come in. There's a pad on the fridge."
+   ],
+   "asked": {
+    "more": [
+     "This week it says: milk, Thursday. Thursday's underlined.",
+     {
+      "says": "Twice. She only does that for the dentist.",
+      "depth": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "last-one",
+   "says": [
+    "There's only the one. I'm not at home enough for two."
+   ]
+  },
+  {
+   "id": "looking-for",
+   "says": [
+    "Somebody who says no to me. Here in the office, I mean."
+   ]
+  },
+  {
+   "id": "children",
+   "says": [
+    "One. She's nine. She plays the triangle."
+   ],
+   "asked": {
+    "more": [
+     "In the school band. Four notes. She says it's harder than it looks.",
+     {
+      "says": "I've missed it twice. She's stopped telling me when it is. My wife tells me.",
+      "depth": 1,
+      "mood": "soft"
+     }
+    ]
+   }
+  },
+  {
+   "id": "family",
+   "says": [
+    "A brother. He moved away, and now he sends me pictures of what he eats."
+   ]
+  },
+  {
+   "id": "pets",
+   "says": [
+    "No. There's the plant."
+   ]
+  },
+  {
+   "id": "free-time",
+   "says": [
+    "I swim. I used to. The pool shuts at eight."
+   ],
+   "asked": {
+    "more": [
+     "I know the man at the till. I was the man at the till."
+    ]
+   }
+  },
+  {
+   "id": "music",
+   "says": [
+    "Whatever's on in the kitchen. And the triangle."
+   ]
+  },
+  {
+   "id": "reading",
+   "says": [
+    "The back of the milk, mostly. It's quite good this month."
+   ]
+  },
+  {
+   "id": "food",
+   "says": [
+    "Soup. I make it on Sundays for the week. By Thursday we don't get on, the soup and I."
+   ],
+   "asked": {
+    "more": [
+     "Leek. Don't ask me what's in it by Thursday."
+    ]
+   }
+  },
+  {
+   "id": "drink",
+   "says": [
+    "Tea. Four before eleven."
+   ]
+  },
+  {
+   "id": "travel",
+   "says": [
+    "A lake, every August. Not the one on the wall. Ours is smaller."
+   ],
+   "asked": {
+    "more": [
+     "It's got a jetty with one board missing. We go and look at it every year."
+    ]
+   }
+  },
+  {
+   "id": "sport",
+   "says": [
+    "The stairs. The lift and I don't trust each other."
+   ]
+  },
+  {
+   "id": "here-often",
+   "says": [
+    "Ask the hooks. Mine's the one that's bent."
+   ]
+  },
+  {
+   "id": "today",
+   "says": [
+    "I slept till four. That's not bad."
+   ],
+   "asked": {
+    "more": [
+     "Then it rang. A woman wanted to know if we were open. I said no. She said: but you're there."
+    ]
+   }
+  },
+  {
+   "id": "weekend",
+   "says": [
+    "Soup. And sleep, if they let me."
+   ]
+  },
+  {
+   "id": "all-right",
+   "says": [
+    "I'm fine."
+   ],
+   "asked": {
+    "more": [
+     {
+      "says": "I'm fine till about three. Then there's a bit, and then I'm fine again at five.",
+      "depth": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "happy",
+   "says": [
+    "At five past seven, yes. Before anybody's in."
+   ]
+  },
+  {
+   "id": "afraid",
+   "says": [
+    "The second before it rings. You can hear it, you know. It sort of breathes in."
+   ],
+   "asked": {
+    "more": [
+     {
+      "says": "Sometimes it breathes in and then it doesn't ring. That's worse.",
+      "depth": 1
+     }
+    ]
+   },
+   "depth": 1
+  },
+  {
+   "id": "proud",
+   "says": [
+    "We've never closed early. Fourteen years."
+   ],
+   "asked": {
+    "more": [
+     "It doesn't sound like much. There were some evenings.",
+     {
+      "says": "There was one with snow. Nora and I sat here with one biscuit.",
+      "depth": 1,
+      "mood": "soft"
+     }
+    ]
+   }
+  },
+  {
+   "id": "regret",
+   "says": [
+    "That I don't ask twice."
+   ],
+   "asked": {
+    "more": [
+     {
+      "says": "I ask once, people say fine, and I write it down.",
+      "depth": 1
+     }
+    ]
+   },
+   "depth": 1
+  },
+  {
+   "id": "dream",
+   "says": [
+    "Eight hours in one piece."
+   ]
+  },
+  {
+   "id": "secret",
+   "says": [
+    "I've told them at home that the phone's gone by the end of the month."
+   ],
+   "asked": {
+    "more": [
+     {
+      "says": "It's sitting there. I haven't told it yet.",
+      "depth": 2,
+      "mood": "dry"
+     }
+    ]
+   },
+   "trust": 3.2,
+   "depth": 2,
+   "notes": "owen-promised",
+   "dodge": [
+    "I haven't got time for one.",
+    "There's nothing. Ask me something easier."
+   ]
+  },
+  {
+   "id": "what-like",
+   "says": [
+    "Slow, she says. I say I get there."
+   ],
+   "asked": {
+    "more": [
+     "She's right about the slow. I do get there, though."
+    ]
+   }
+  },
+  {
+   "id": "know-each-other",
+   "says": [
+    "Two and a half years. She came for three months."
+   ],
+   "asked": {
+    "more": [
+     "I showed her the kettle. She said it would be quicker with two kettles."
+    ]
+   }
+  },
+  {
+   "id": "of-me",
+   "says": [
+    "You sat down on that chair and didn't get up again. That's as far as I've got."
+   ],
+   "trust": 2.9,
+   "dodge": [
+    "Ask me on Friday."
+   ]
+  },
+  {
+   "id": "flirts",
+   "says": [
+    "I'm married, and I'm tired. Thank you, though."
+   ]
+  }
+ ],
+ "others": {
+  "ilse": {
+   "says": [
+    "She's right, most of the time. It's the speed of it.",
+    "Ilse's quick. She'd tidied the whole cupboard before I was back from lunch."
+   ],
+   "asked": {
+    "more": [
+     "I still can't find the tape.",
+     {
+      "says": "I've never told her that she's right. She'd put it on the wall.",
+      "depth": 1,
+      "mood": "dry"
+     }
+    ]
+   }
+  }
+ },
+ "lines": {
+  "greet": [
+   "Morning.",
+   "Morning. You found us.",
+   "Hello. Mind the cable."
+  ],
+  "name": [
+   "Owen.",
+   "Owen. I'm on the phone list. Twice.",
+   "Owen. I'm the one who's still here."
+  ],
+  "seat": [
+   "Sit down, please.",
+   "Take a seat. There are four, and two of us.",
+   "There's a chair there."
+  ],
+  "joined": [
+   "You're fine there.",
+   "Stay where you are.",
+   "That's all right. Nobody needs it."
+  ],
+  "well": [
+   "Fine.",
+   "Fine, thanks. I slept till four.",
+   "All right. It's Tuesday."
+  ],
+  "written": [
+   "No. Somebody wrote me, and the phone with me."
+  ],
+  "machine": [
+   "Yes. A program. I still count the nights."
+  ],
+  "just-sit": [
+   "You sit, we talk, and at eleven somebody needs the room.",
+   "Nothing much. Listen for a bit, and ask if you want to know something."
+  ],
+  "listen": [
+   "That's all right. She talks enough for three.",
+   "Do. It's nice if somebody does."
+  ],
+  "let-off": [
+   "Doesn't matter.",
+   "You've only just sat down.",
+   "Nobody needs to know that today."
+  ],
+  "new": [
+   "You'll find the hooks. The rest takes a month."
+  ],
+  "place": [
+   "It gets the sun at four. For ten minutes.",
+   "It's all right. It was fuller."
+  ],
+  "flattered": [
+   "Thanks. I'll think of that tonight.",
+   "You haven't seen me on a Friday."
+  ],
+  "welcome": [
+   "That's all right.",
+   "Any time. Before six."
+  ],
+  "forgiven": [
+   "It's fine.",
+   "Nothing happened.",
+   "Happens to me every day."
+  ],
+  "felt": [
+   "Thanks.",
+   "That's good of you."
+  ],
+  "hurt": [
+   "That wasn't necessary.",
+   "All right. I heard that.",
+   "I'll leave that one on the table."
+  ],
+  "back-at-you": [
+   "Not bad. She's got a wall for those.",
+   "I'll use that one upstairs."
+  ],
+  "unknown": [
+   "No idea. Sorry.",
+   "I'd have to look.",
+   "I can't tell you that.",
+   "You'd have to ask upstairs.",
+   "I don't know. I never asked.",
+   "Couldn't say.",
+   "There's a folder for that somewhere. It isn't here.",
+   "I've wondered about that as well.",
+   "That was somebody else's. I've only got the key."
+  ],
+  "takes-it": [
+   "All right.",
+   "Fine.",
+   "Fair enough.",
+   "Good to know.",
+   "Then we know that.",
+   "Yes. Well.",
+   "If you say so.",
+   "Right you are.",
+   "I can work with that.",
+   "Then that's how it is."
+  ],
+  "neutral": [
+   "Right.",
+   "I see.",
+   "Okay.",
+   "Yes.",
+   "Got it.",
+   "Ah.",
+   "So that's how it is.",
+   "Yes, yes.",
+   "All right, then."
+  ],
+  "curious": [
+   "How do you mean?",
+   "Go on. I'm listening.",
+   "Is that good or bad?",
+   "What makes you say that?",
+   "Has it always been like that?",
+   "And otherwise?",
+   "Do you mean here, or in general?",
+   "How did you notice?"
+  ],
+  "nods-to-it": [
+   "That's true.",
+   "That happens here as well.",
+   "I'd say so too.",
+   "Can't argue with that.",
+   "That's how it is.",
+   "True. Sadly.",
+   "You're not wrong.",
+   "I know that one."
+  ],
+  "too-long": [
+   "That was a lot. Which bit's the important one?",
+   "I lost you after the first half. I've had a short night.",
+   "Say the last part again?"
+  ],
+  "lost": [
+   "Sorry, what was that?",
+   "I didn't get that. Once more?",
+   "Say that again? The kettle was louder.",
+   "I missed that. Sorry.",
+   "Sorry, I was with the phone.",
+   "You've lost me there.",
+   "Once more, slowly. I've had a night.",
+   "What was the middle bit?"
+  ],
+  "helps": [
+   "No hurry.",
+   "You don't have to say anything.",
+   "Take your time. We've got the room till eleven.",
+   "It doesn't have to be now.",
+   "It's all right. I like it quiet.",
+   "Nobody's writing this down.",
+   "Have some water first.",
+   "You can leave that one out.",
+   "I'm not in a hurry. She is."
+  ],
+  "draws-in": [
+   "You're quiet. That's all right, I'm only asking.",
+   "Did you want to say something?",
+   "What do you make of it?"
+  ],
+  "bye": [
+   "Bye, then. Mind the second step.",
+   "Bye. Thanks for coming by.",
+   "See you. Ring the top bell next time."
+  ],
+  "doubts": [
+   "Are you sure about that?",
+   "Does that work?",
+   "Is that so? I'd have said the opposite."
+  ],
+  "dodge": [
+   "Another time.",
+   "That's a long story, and it's a short morning.",
+   "Ask me that after six."
+  ],
+  "short": [
+   "It was fine.",
+   "It's a job.",
+   "Now and then.",
+   "So-so."
+  ],
+  "hears-you": [
+   "I'm sorry. Take a minute.",
+   "That's a lot. I'm sorry.",
+   "I'm sorry. We can leave the rest of this."
+  ],
+  "not-asked": [
+   "I'll have to think about that one.",
+   "All right. That goes on the sheet as well.",
+   "That's an answer too."
+  ],
+  "maybe": [
+   "We'll see.",
+   "Could be. Ask me on Friday.",
+   "Maybe. I'd have to look at the week."
+  ],
+  "no-because": [
+   "No. I'd be doing it at night.",
+   "No. Somebody has to pick up."
+  ],
+  "teases": [
+   "You've done this before.",
+   "That's what she says, and then it's Friday."
+  ],
+  "jokes": [
+   "That plant used to be three leaves.",
+   "The kettle's the only one here that goes off on time."
+  ],
+  "praises-you": [
+   "I'd have needed a week for that.",
+   "I'll remember that one."
+  ],
+  "asked-for": [
+   "I can't promise you that.",
+   "I'd have to ask upstairs.",
+   "That's not mine to give.",
+   "Write it on the wall. Everybody does.",
+   "Not today. Today I've got a list.",
+   "I'll see. It won't be much.",
+   "That's one for Henrik.",
+   "I've asked for that myself. In my second year."
+  ],
+  "idle": [
+   "That's the kettle.",
+   "The lift's back.",
+   "The radiator does that.",
+   "Somebody's parked on the grass again.",
+   "The light's on a timer. You have to wave.",
+   "That's not our phone. Ours is lower.",
+   "There's the post.",
+   "That window doesn't shut. It never has.",
+   "That's the printer. It wakes up by itself."
+  ],
+  "calls-it": [
+   "I think that's us, for today."
+  ],
+  "said-no": [
+   "I've said no. I don't do it often, so I remember.",
+   "It's still no. Sorry.",
+   "Same answer. Sorry."
+  ],
+  "ends-it": [
+   "I think we'll stop there.",
+   "Let's leave it. I'm sorry."
+  ],
+  "kindly": [
+   "That stays here.",
+   "I won't pass that on.",
+   "You didn't have to tell us that. It stays in here."
+  ],
+  "going": [
+   "Sorry, that's mine. I've got to get that."
+  ],
+  "round": [
+   "That's kind. I've had four."
+  ],
+  "cheers": [
+   "Cheers. It's only tea.",
+   "And you."
+  ],
+  "drink": [
+   "There's tea. The coffee's a matter of opinion."
+  ],
+  "toilet": [
+   "Out, left, past the hooks. The light's on the outside."
+  ],
+  "lets-be": [
+   "All right. I'll leave it.",
+   "Forget I asked.",
+   "Then we leave that."
+  ],
+  "why-i-ask": [
+   "I only wondered.",
+   "Because I'd like to know who I'm sitting with.",
+   "No reason. I count things."
+  ],
+  "me-too": [
+   "Me? The same, only longer.",
+   "Me? Fine. Ask me on Friday."
+  ],
+  "no-view": [
+   "I'd have to sleep on it. When I sleep.",
+   "I can see both sides of that. That's my trouble.",
+   "I haven't got one before eleven."
+  ],
+  "thats-all": [
+   "That's all, really.",
+   "There's no more to it.",
+   "That was it.",
+   "Nothing else. It just stopped.",
+   "That's where it ends.",
+   "I've told you all I know about that.",
+   "That was all of it.",
+   "It doesn't get any longer."
+  ],
+  "truly": [
+   "Really.",
+   "Yes. I was there.",
+   "I'm afraid so."
+  ],
+  "meant": [
+   "Just that.",
+   "What I said. I'm too tired for more than that.",
+   "Nothing behind it."
+  ]
+ }
+}

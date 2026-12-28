@@ -1,0 +1,28 @@
+{
+ "about": "Public profiles of organisations. One of them may walk through the city as somebody with a sandwich board. Each was looked up once on its own network on 23 December 2026: its name there and what it says about itself are those of an organisation, such as a museum, an agency, a society, a paper or a project. Their own web sites were not read. Left out, because nearly everything they write touches illness, politics or crime, about which a figure is silent: a medical journal, two papers about law and wrongdoing, and a laboratory that studies surveillance. Left out as well, because it was not certain that they are more than a few people: a band, a newsletter, a small newspaper, a review and a shop for games.",
+ "people": [
+  {"name": "Monterey Bay Aquarium", "address": "https://bsky.app/profile/montereybayaquarium.org", "fields": ["biology"]},
+  {"name": "Internet Archive", "address": "https://bsky.app/profile/archive.org", "fields": ["books", "history"]},
+  {"name": "Met Office", "address": "https://bsky.app/profile/metoffice.gov.uk", "fields": ["climate"]},
+  {"name": "Chowhound", "address": "https://bsky.app/profile/chowhoundofficial.bsky.social", "fields": ["cooking"]},
+  {"name": "NBER", "address": "https://bsky.app/profile/nber.org", "fields": ["economics"]},
+  {"name": "Letterboxd", "address": "https://bsky.app/profile/letterboxd.social", "fields": ["film"]},
+  {"name": "Godot Engine", "address": "https://mastodon.gamedev.place/@godotengine", "fields": ["games", "software"]},
+  {"name": "Lichess", "address": "https://mastodon.online/@lichess", "fields": ["games", "software"]},
+  {"name": "American Historical Association", "address": "https://bsky.app/profile/historians.org", "fields": ["history"]},
+  {"name": "The Museum of English Rural Life", "address": "https://bsky.app/profile/themerl.bsky.social", "fields": ["history", "museums"]},
+  {"name": "Nieman Lab", "address": "https://bsky.app/profile/niemanlab.org", "fields": ["journalism"]},
+  {"name": "Merriam-Webster", "address": "https://bsky.app/profile/merriam-webster.com", "fields": ["language"]},
+  {"name": "Wikipedia", "address": "https://wikis.world/@wikipedia", "fields": ["language", "books"]},
+  {"name": "Quanta Magazine", "address": "https://bsky.app/profile/quantamagazine.org", "fields": ["mathematics", "physics"]},
+  {"name": "Bandcamp", "address": "https://bsky.app/profile/bandcamp.com", "fields": ["music"]},
+  {"name": "CERN", "address": "https://bsky.app/profile/cern.bsky.social", "fields": ["physics"]},
+  {"name": "Signal", "address": "https://bsky.app/profile/signal.org", "fields": ["security", "software"]},
+  {"name": "World Wide Web Consortium", "address": "https://w3c.social/@w3c", "fields": ["software"]},
+  {"name": "ESO", "address": "https://bsky.app/profile/eso.org", "fields": ["space"]},
+  {"name": "European Space Agency", "address": "https://bsky.app/profile/esa.int", "fields": ["space"]},
+  {"name": "Space Telescope Science Institute", "address": "https://bsky.app/profile/stsci.edu", "fields": ["space"]},
+  {"name": "Baseball Reference", "address": "https://bsky.app/profile/baseball-reference.com", "fields": ["sport", "data"]},
+  {"name": "WNBA", "address": "https://bsky.app/profile/wnba.com", "fields": ["sport"]}
+ ]
+}

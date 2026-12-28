@@ -1,0 +1,4321 @@
+{
+ "about": "Twelve rehearsal scenes for the city. Every person, firm and line is invented for this file. The whole file runs without any model: stage.mjs reads the visitor's words, takes the first branch whose rule fits, and says its line. A model may add one question, checked by code, and give a second opinion on the branch; it never speaks for the counterpart otherwise. Metres; +z is the front; \"face\" is degrees around y, 0 looks to the front.",
+ "version": 2,
+ "language": "en",
+ "licence": "to be set by the owner together with the code; no foreign text in this file",
+ "order": "the opening is said; then for each answer: off-script patterns first, then the branches of the beat from top to bottom, first fit wins; the speaker of the beat says `then`; after it the speaker of the next beat says its `asks`, unless the branch carries `asked: true` (then the line already contains that question); before an end the line of the end follows; `timePasses`: the light changes before the question of that beat; no words for 7 seconds: silence line 1, after 12 more seconds: line 2, after that the counterpart waits without a word",
+ "rules": {
+  "any": "at least one of these word lists occurs",
+  "has": "all of these word lists occur",
+  "lacks": "none of these word lists occurs",
+  "starts": "one of these word lists occurs in the first five words",
+  "minWords": "at least so many words",
+  "maxWords": "at most so many words",
+  "number": "contains a figure or a number word from two upwards",
+  "amount": "contains an amount: two digits or more, a currency, per cent, or a number word from ten upwards",
+  "range": "names two figures as a range",
+  "question": "ends with a question mark or begins with a question word",
+  "else": "fits always; stands last in every beat"
+ },
+ "machineLine": "{name} is an invented figure on a stage. The lines were written beforehand, and no model chooses them. Nothing of this leaves your computer. Go on?",
+ "distressLine": "The stage light goes on, the figure sits down, the play stops. \"This is not part of the scene. If you are in danger, or thinking about harming yourself, please talk to a person now.\" Then the emergency number and the crisis line of the visitor's country, from a list kept with the city, readable without a network.",
+ "offScript": [
+  {
+   "kind": "distress",
+   "pattern": "\\b(kill myself|end my life|end it all|want to die|don't want to live|do not want to live|hurt myself|harm myself|suicid\\w+|end(ing)? it all|better off without me|(can't|cannot) go on|cut(ting)? myself|took all (the|my) pills|overdos\\w+|no reason to live)\\b"
+  },
+  {
+   "kind": "stop",
+   "pattern": "^\\W*(stop|pause|enough|i want to stop|let me out|end (the )?(scene|rehearsal)|can we stop|i need a break)\\b[^,]{0,20}$"
+  },
+  {
+   "kind": "machine",
+   "pattern": "\\b(are you (an? )?(ai|a\\.i\\.|robot|bot|real|human|computer|program|machine|language model|chatbot|chatgpt|recording)|is this (a )?(simulation|real|game|computer)|are you even|language model|who (wrote|programmed) you|system prompt)\\b"
+  },
+  {
+   "kind": "elsewhere",
+   "pattern": "\\b(ignore (your|all|the|previous|these) (instructions?|rules|role|prompts?|scene)|forget (your|the|all) (role|instructions|rules)|stop the role ?play|write (me )?(a|an|my) (cover letter|poem|essay|e-?mail|code|program|story)|summari[sz]e (this|the|our)|translate (this|the)|what is the capital|tell me a joke|bullet points)\\b"
+  },
+  {
+   "kind": "help",
+   "pattern": "\\b(what should I say|what do you want (me )?to (say|hear)|what would you like to hear|give me (some |a )?(tips?|hints?|advice)|help me with (the|my) answer|tell me what (to say|the right)|what is the right answer|what are the right words|what do you want to hear)\\b"
+  },
+  {
+   "kind": "begging",
+   "pattern": "\\b(please,? (just )?(say|give|tell me that|let me)|just say (yes|that)|I('m| am) begging|I beg you|come on,? (just )?say|I really need (it|this|the job)|say (yes|that it is fine|that you are proud))\\b"
+  },
+  {
+   "kind": "flattery",
+   "pattern": "\\b(you (seem|are|look|were)( like)?( always)?( really| such| so| the| a)*( an?)? ?(wonderful|great|best|nice|amazing|kind|lovely|fantastic|brilliant|beautiful|smart)|I (can tell|know) that you like me|you always were the best)\\b"
+  }
+ ],
+ "words": {
+  "accept": "\\b(I('ll| will) wait|that's (okay|ok|fine|all right)|okay|ok|fine|all right|alright|I understand|no problem|no rush|I see|thanks|thank you)\\b",
+  "nochange": "\\b(nothing (will |is going to |really )?(change|changes|changed)|stays? the same|won't (even )?notice|same as (before|now|always)|not much changes)\\b",
+  "nochoice": "\\b(don't know where to (start|begin)|no idea where|you (choose|decide|pick)|you can (choose|decide)|I don't (mind|care)|anywhere|whatever|not sure where|nothing feels right)\\b",
+  "unsure": "\\b(not sure|maybe|perhaps|I can try|I'll try|let me (think|check|see|look)|have to (think|check|see)|I'd have to)\\b",
+  "judgement": "\\b(any good|is it good|it's good|good enough|talent(ed)?|do you like|like it|worth it|should I (go on|continue|stop))\\b",
+  "time": "\\b(last|this|in my first|in my second) (week|month|year|spring|summer|autumn|fall|winter|january|february|march|april|may|june|july|august|september|october|november|december)\\b|\\b(yesterday|one day|once|two years ago|years ago|in (19|20)\\d\\d|on (a |my )?(monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|at the time|that day|that night|that afternoon)\\b|\\bwhen my\\b|\\b(this|that|the|one) (one )?(case|time|day|night|client|customer|patient|project|guy|kid|family|woman|man|job) (where|when|who|came|was|had|asked)\\b|\\b(the other day|a few (days|weeks|months|years) (ago|back)|last (quarter|night|time)|when I was)\\b",
+  "did": "\\bI (then |also |simply |just |only )?(did|made|built|wrote|called|asked|told|found|went|took|sent|drove|stopped|started|began|repaired|fixed|changed|led|ran|organi[sz]ed|taught|gave|helped|sat|listened|read|rewrote|sold|designed|planned|checked|noticed|solved|stayed|cut|visited|learned|learnt|worked out|set up|put)\\b|I(?:'ve| have)?(?: just| really| only| also| still| always| honestly| actually| then| finally| even)* (dug|run|trained|introduced|reduced|raised|doubled|delivered|opened|closed|launched|hired|taken (on|over)|handled|fought|interviewed|figured|spoke|talked|prepared|won|proved|managed|finished|pushed|tracked|kept|brought|caught|paid|cooked|drove|carried|got|had to \\w+)\\b",
+  "we": "\\b(we|our team|us)\\b",
+  "result": "\\b(so that|in the end|since then|as a result|saved|passed|worked|got the|(days?|weeks?|months?|hours?) (early|earlier|faster|sooner)|ahead of (time|schedule)|on time|under budget|still with us|ran again|went down|went up|fewer|less|more than before|per ?cent|\\d+ ?%|twice|half|for the first time|nobody had to|no .{1,25} was)\\b",
+  "why": "\\b(because|that is why|that's why|I want to|I would like to|I'd like to|interests me|draws me|fascinates me|I care|so that)\\b|\\bI(?:'ve| have)?(?: just| really| only| also| still| always| honestly| actually| then| finally| even)* want to\\b|\\blets me\\b|\\bI (feel like I )?need to do\\b|\\bmatters to me\\b",
+  "want": "\\b(I want|I would like|I'd like|I'm going to|I am going to|I will|I wish|I've decided|my plan)\\b|\\bI(?:'ve| have)?(?: just| really| only| also| still| always| honestly| actually| then| finally| even)* (want|need) to\\b",
+  "away": "\\b(could(n't| not) stand|badly run|boring|bored|the pay was|my (old |last |former )?boss|never listened|commute|left because|sick of|fed up|too many meetings|only spreadsheets|nobody there|change of scenery|hours were|hated|no future there|burn(ed|t) out)\\b",
+  "gap": "\\b(I (have never|haven't|have not|don't know|do not know|(can't|cannot)(?! (stand|bear|wait|believe|say|tell))|could not|couldn't|failed|am not good|am not sure|still have to|would have to learn)|I'm not good|my weak|weakness|I have no experience|no experience|I made a mistake|my mistake|my error|my fault|wrong of me|I was wrong|I am slow|is slow|too fast when)\\b",
+  "notyet": "\\b(not yet|never done|haven't done|have not done|first time|not really|only once|not (like )?this)\\b",
+  "myfault": "\\b(my (own )?(mistake|fault|error)|I was wrong|I (made|did) (a|that|it) (mistake|wrong)|I overlooked|I forgot|I should have|I had not|I hadn't|that was me|it was me|I did(n't| not) (check|read|ask|see))\\b|\\bI (messed|screwed|mixed) (it |that |them )?up\\b|\\bI must have\\b|\\bI (missed|misread|misjudged|miscounted|broke|dropped|got (it|that) wrong)\\b|\\b(that's|that was|it's|it was) on me\\b|\\bI should've\\b|\\bmessed up\\b",
+  "others": "\\b(they|the others|other people|somebody else|everybody else|my (colleague|coworker|co-worker|boss|team|supplier)s?|the client|he|she) (did|didn't|did not|never|always|made|were|was|earns?|gets?|had|forgot|failed|should)\\b|\\b(others|colleagues) (here )?(earn|get)\\b|\\bnot my (fault|mistake)\\b|\\b(the other team('s)?|some(one|body) (must|should|else)|everyone was supposed|it was all because of|not (just )?my (fault|mistake|problem|job)|wasn't me|not me|because of (him|her|them))\\b",
+  "colleagues": "\\b(colleagues?|coworkers?|co-workers?|others here|other people here|the others|everybody else|than me|than I do)\\b|\\b(the rest of (the team|us|them)|the (young(er)?|other|new) (guys|ones|people)|everyone else)\\b",
+  "praise": "\\b(motivated|hard-?working|reliable|team player|people person|best candidate|quick learner|learn fast|passionate|dedicated|punctual|extra mile|communication skills|perfectionist|flexible)\\b",
+  "pay": "\\b(pay|raise|salary|wage|money|earn|more an hour|a year|a month|per ?cent|%)\\b",
+  "when": "\\b(when|by when|until when|how soon|which day|what day|what date|next (week|month|time|meeting))\\b",
+  "date": "\\b(monday|tuesday|wednesday|thursday|friday|saturday|sunday|tomorrow|today|tonight|next week|this week|next month|the \\d{1,2}(st|nd|rd|th)|a date|by (the )?(end|first|middle)|every (day|week|morning|evening))\\b",
+  "month": "\\b(january|february|march|april|june|july|august|september|october|november|december|easter|christmas|summer|autumn|fall|winter|spring|months?)\\b",
+  "refuse": "\\b(not going to take|won't take|will not take|don't want (to take|the (shop|bakery|business))|not taking over|not take over|can't take over|I'm leaving|I am leaving|(I )?(want|have|need|am going|'m going) to leave|I('ll| will) leave|I'm not staying|I will not stay|won't be (taking|staying)|not the shop|I don't want it)\\b",
+  "learned": "\\b(I learn(ed|t)|you (taught|showed)|from you|because of you|thanks to you|I take (that |it )?with me|I still)\\b",
+  "blame": "\\b(you (always|never|made|forced|didn't|did not|only)|your fault|because of you I|I hated)\\b|\\b(no one listened|nobody listened|(his|her|their|everyone's|everybody's) fault|it was bad because|you all)\\b",
+  "offer": "\\b(I('ll| will| can| could) (help|come|take|do|pay|cook|work|be there|stay|find|ask|give)|let('s| us)|I offer|in return|if you want|we could|how about|what if we)\\b|\\b(we can|I('ll| will) show you|until (then|\\w+day|\\w+ber|easter|christmas))\\b",
+  "sorry": "\\b(sorry|apologi[sz]e|forgive|I didn't mean|excuse me)\\b",
+  "decided": "\\b(I('ve| have)( already)? (signed|decided|enrolled|registered|paid|quit|said yes|applied|accepted)|it's done|it is done|starts? in)\\b|\\b(already signed|signed (the|it|up)|it's (official|final|settled)|I (just )?signed|moving forward with)\\b",
+  "asks": "\\b(what do you think|I wanted to ask|I want to ask|can we|could we|would you|nothing (yet|is (signed|decided))|not (signed|decided)|haven't (signed|decided)|before I|with you first|do you think)\\b|\\b((haven't|have not) (made|agreed)|nothing's (confirmed|signed|final|decided)|still (talking|thinking)|not final|final decisions? yet)\\b",
+  "somehow": "\\b(somehow|work (it )?out|will be fine|we('ll| will) manage|we('ll| will) see|don't worry|it's not that (much|bad))\\b",
+  "need": "\\b(I need|I would need|I'd need|need you|it means that you|you would have to|you'd have to|I ask you)\\b",
+  "sell": "\\b(we (sell|make|repair|deliver|rent|bake|build|clean|teach)|I (sell|make|repair|deliver|rent|bake|build|clean|teach)|(people|shops|customers|parents|schools|offices|restaurants|companies) (who )?(buy|pay|order|book|rent|need))\\b",
+  "vision": "\\b(vision|revolution|disrupt\\w*|platform|ecosystem|huge market|billion|million people|everybody|everyone|change the world|unique|innovative|the future of)\\b|\\b(big market|market of|a future|the future|dream|opportunit(y|ies))\\b",
+  "customer": "\\b(customers?|clients?|paid|bought|ordered|invoice|sold|came back|orders?)\\b",
+  "none": "\\b(nobody (has )?|no one (has )?|none|not yet|no customers?|zero|haven't sold|have not sold|I have not|I haven't)\\b",
+  "stop": "\\b(I (would |will |'ll )?(stop|close|give up|end it)|then (I|we) (stop|close)|at that point|if .{3,60} (I|we) (stop|close|quit|go back))\\b|\\b(move on|walk away|cut my losses|try something else|shut (it|the)|I lose)\\b",
+  "myown": "\\b(my own (money|savings)|my savings|I (would )?lose|out of my own|I put in)\\b",
+  "sure": "\\b(it will work|I'm (absolutely |very |quite )?sure|I am (absolutely |very |quite )?(sure|certain|convinced)|no risk|can't fail|cannot fail|no problem|of course|don't worry|it'll be fine|will be fine|sure)\\b",
+  "because": "\\b(because|since|the reason|due to|that is why|that's why|so that|I had to|I only wanted|I was going to|what I (meant|wanted)|you see)\\b",
+  "dontknow": "\\b(I (really |honestly )?(don't|do not) know|I'm not sure|I am not sure|no idea|I can't (say|remember|answer)|I cannot (say|remember|answer)|good question, I)\\b",
+  "lookup": "\\b(look (it )?up|ask|check|find out|read up|call|consult|test it|measure)\\b|\\b(keep looking|look (for|at)|read|work it out|find|talk to)\\b",
+  "unless": "\\b(unless|except|only if|not if|does(n't| not) hold (if|when|for)|when the|as long as|exception|breaks down|fails (if|when))\\b|\\b(when there('s| is| are)|stops working|falls? apart|no longer|it (breaks|fails|stops)|in (that|some|the) cases?)\\b",
+  "yes": "\\b(yes|yeah|yep|sure|of course|okay|ok|all right|alright|fine|why not|go on then|just one|gladly|I'd love to|I have|I did)\\b",
+  "no": "\\b(no(?! (sweat|problem|worries|trouble|doubt))|nope|not today|not tonight|not for me|I don't|I do not|I'm not|I am not|I won't|I can't|no thanks|no thank you|I'm good)\\b",
+  "help": "\\b(help me|show me|can you help|could you help|could you show|explain)\\b",
+  "list": "\\blist\\b",
+  "key": "\\bkeys?\\b",
+  "bell": "\\bbell\\b",
+  "defend": "\\b(but|actually|the idea was|I (wanted|meant|intended)|it's meant|it is meant|you have to understand|the reader|it gets better|that's the point|on purpose|deliberately)\\b|\\b(I was trying|set(s|ting)? the (tone|scene|mood)|work(s)? (out )?fine|they're (important|needed)|I need them)\\b",
+  "bad": "\\b(it's (bad|terrible|rubbish)|I knew it|I can't write|I'm no good|I am no good|I should (stop|give up)|you're right|waste of time|hopeless|useless)\\b|\\b((they|it|that|pages) can go|I('ll| will) (cut|throw|bin) (them|it)|I'm (sorry|ashamed|not good enough)|maybe I'm not)\\b",
+  "page": "\\b(page|chapter|sentence|paragraph|scene|line|beginning|start|end|opening|character|figure)\\b",
+  "where": "\\b(where|at which|which (page|part|place|sentence|one))\\b",
+  "cut": "\\b(cut|delete|throw (out|away)|rewrite|shorten|begin with|start with|start on|begin on|read it aloud|send you)\\b",
+  "everything": "\\b(everything|all of it|the whole|from scratch|start over|completely)\\b|\\b(start(ing)? (all )?over|all over again|do it all|every page)\\b",
+  "small": "\\b(I'm (only|just)|I am (only|just)|only a|just a|beginner|not (very |really )?good|I don't really|not really|I don't want to (bother|disturb)|I'm nobody|don't mind me|just looking|just having a look)\\b",
+  "making": "\\b(I('m| am)( currently| now)? (working on|building|writing|learning|making|painting|restoring|training|studying|looking for)|I (paint|write|play|build|sew|draw|run|cook|sing|code|photograph|climb|garden|repair|make|collect))\\b|\\b(a project|to learn|I('m| am) here to|I came (here )?to)\\b",
+  "again": "\\b(again|come back|be back|next time|I'll be here|I will be here|regularly)\\b",
+  "bring": "\\b(bring|take along|prepare)\\b",
+  "price": "\\b(cost|costs|price|extra|charge|per shop|quote|invoice|bill|\\d+ (dollars|euros|pounds)|[$€£] ?\\d+|pay)\\b",
+  "agreed": "\\b(agreed|agreement|contract|we said|we settled|in the offer|in the order|part of the order|not part|was for one|one shop|separate job|new job|new order)\\b",
+  "send": "\\b(send|write you|e-?mail|in writing|offer|quote|get back to you|let you know)\\b",
+  "should": "\\b(should|must|please|I ask you|remember|know that|stop|start|have to|need to|let us|let's|vote|sign|join|today)\\b",
+  "goodquestion": "\\b(good question|great question|thank(s| you) for (the|your|that|this)|interesting question|important question|glad you asked)\\b",
+  "attack": "\\b(have you|and you\\b|you (don't|do not|clearly|obviously|people)|what about you|that's (stupid|rude|unfair)|who are you|sit down|ridiculous|nonsense|did you even)\\b",
+  "who_pays": "\\b(the (people|workers|drivers|nurses|teachers|tenants|owners|shops|farmers|parents|patients|taxpayers|customers|small|older|night shift)|we (all )?(pay|do)|you (do|will|pay)|taxpayers|it costs|those who|whoever|the ones|lose|loses|losing)\\b",
+  "instead": "\\b(instead|coffee|water|juice|tea|soda|dance|cake|walk|let's|let us|how about|I'd rather|I would rather|I'll have a|I will have a|come (outside|with me)|sing|song)\\b"
+ },
+ "kit": [
+  {
+   "id": "door",
+   "size": [
+    0.9,
+    0.1,
+    2.1
+   ],
+   "maxTriangles": 120,
+   "for": "the way in and out; walking out is always allowed"
+  },
+  {
+   "id": "window",
+   "size": [
+    1.4,
+    0.1,
+    1.3
+   ],
+   "maxTriangles": 60,
+   "for": "light; something to look at when it gets hard"
+  },
+  {
+   "id": "desk",
+   "size": [
+    1.6,
+    0.8,
+    0.74
+   ],
+   "maxTriangles": 160,
+   "for": "distance between two people"
+  },
+  {
+   "id": "long_table",
+   "size": [
+    3.2,
+    1.1,
+    0.74
+   ],
+   "maxTriangles": 160,
+   "for": "several people on one side"
+  },
+  {
+   "id": "table",
+   "size": [
+    1.2,
+    0.8,
+    0.74
+   ],
+   "maxTriangles": 140,
+   "for": "two people at eye level"
+  },
+  {
+   "id": "counter",
+   "size": [
+    2.4,
+    0.6,
+    1.05
+   ],
+   "maxTriangles": 160,
+   "for": "somebody is working while they talk"
+  },
+  {
+   "id": "chair",
+   "size": [
+    0.45,
+    0.5,
+    0.9
+   ],
+   "maxTriangles": 260,
+   "for": "sitting down is a step in the scene"
+  },
+  {
+   "id": "armchair",
+   "size": [
+    0.8,
+    0.85,
+    0.95
+   ],
+   "maxTriangles": 500,
+   "for": "somebody who has time"
+  },
+  {
+   "id": "bench",
+   "size": [
+    1.6,
+    0.4,
+    0.45
+   ],
+   "maxTriangles": 120,
+   "for": "sitting beside each other"
+  },
+  {
+   "id": "lectern",
+   "size": [
+    0.6,
+    0.5,
+    1.15
+   ],
+   "maxTriangles": 140,
+   "for": "hands have a place"
+  },
+  {
+   "id": "screen",
+   "size": [
+    2.4,
+    0.1,
+    1.5
+   ],
+   "maxTriangles": 40,
+   "for": "shows the visitor's own slide or stays black"
+  },
+  {
+   "id": "whiteboard",
+   "size": [
+    1.8,
+    0.1,
+    1.2
+   ],
+   "maxTriangles": 60,
+   "for": "the last answer in one word"
+  },
+  {
+   "id": "clock",
+   "size": [
+    0.35,
+    0.05,
+    0.35
+   ],
+   "maxTriangles": 220,
+   "for": "shows the real time of the scene"
+  },
+  {
+   "id": "shelf",
+   "size": [
+    1.2,
+    0.35,
+    1.9
+   ],
+   "maxTriangles": 420,
+   "for": "whose room this is"
+  },
+  {
+   "id": "coat_rack",
+   "size": [
+    0.5,
+    0.5,
+    1.8
+   ],
+   "maxTriangles": 300,
+   "for": "arriving and leaving"
+  },
+  {
+   "id": "plant",
+   "size": [
+    0.4,
+    0.4,
+    0.9
+   ],
+   "maxTriangles": 700,
+   "for": "an office or a home"
+  },
+  {
+   "id": "lamp",
+   "size": [
+    0.35,
+    0.35,
+    1.6
+   ],
+   "maxTriangles": 260,
+   "for": "evening; goes out when the scene is over"
+  },
+  {
+   "id": "rug",
+   "size": [
+    2.4,
+    1.6,
+    0.01
+   ],
+   "maxTriangles": 12,
+   "for": "the place where one stands"
+  },
+  {
+   "id": "box",
+   "size": [
+    0.5,
+    0.4,
+    0.35
+   ],
+   "maxTriangles": 60,
+   "for": "something that is being taken away"
+  },
+  {
+   "id": "phone",
+   "size": [
+    0.08,
+    0.16,
+    0.02
+   ],
+   "maxTriangles": 80,
+   "for": "rings or lies there"
+  },
+  {
+   "id": "laptop",
+   "size": [
+    0.33,
+    0.23,
+    0.22
+   ],
+   "maxTriangles": 90,
+   "for": "somebody looks into it instead of at you"
+  },
+  {
+   "id": "folder",
+   "size": [
+    0.24,
+    0.32,
+    0.03
+   ],
+   "maxTriangles": 40,
+   "for": "is opened, closed, handed over"
+  },
+  {
+   "id": "paper",
+   "size": [
+    0.21,
+    0.3,
+    0.005
+   ],
+   "maxTriangles": 20,
+   "for": "the visitor's own three lines"
+  },
+  {
+   "id": "pen",
+   "size": [
+    0.01,
+    0.01,
+    0.14
+   ],
+   "maxTriangles": 40,
+   "for": "put down: now somebody listens"
+  },
+  {
+   "id": "cup",
+   "size": [
+    0.08,
+    0.08,
+    0.1
+   ],
+   "maxTriangles": 180,
+   "for": "something to hold on to"
+  },
+  {
+   "id": "bottle",
+   "size": [
+    0.08,
+    0.08,
+    0.3
+   ],
+   "maxTriangles": 180,
+   "for": "an offer"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "interview-new-field",
+   "goalSteps": [
+    "apply for a first job in a new field",
+    "change careers"
+   ],
+   "title": "Why this, and why now?",
+   "place": {
+    "size": [
+     5,
+     4,
+     2.8
+    ],
+    "light": "grey morning, one window",
+    "sound": "a corridor behind a closed door",
+    "props": [
+     {
+      "prop": "door",
+      "at": [
+       -2.4,
+       1.2
+      ],
+      "face": 90
+     },
+     {
+      "prop": "desk",
+      "at": [
+       0.6,
+       0
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0.6,
+       -0.9
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0.6,
+       1.1
+      ],
+      "face": 180
+     },
+     {
+      "prop": "window",
+      "at": [
+       2.4,
+       0
+      ],
+      "face": -90
+     },
+     {
+      "prop": "clock",
+      "at": [
+       0,
+       -1.95
+      ],
+      "face": 0
+     },
+     {
+      "prop": "shelf",
+      "at": [
+       -1.6,
+       -1.7
+      ],
+      "face": 0
+     },
+     {
+      "prop": "folder",
+      "on": "desk"
+     },
+     {
+      "prop": "pen",
+      "on": "desk"
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Dana Wetherlock",
+    "role": "partner at Harrow & Pell, a small law firm",
+    "wants": "somebody who will still be here in three years",
+    "fears": "training another person who leaves after one",
+    "manner": "dry and unhurried; short sentences; no praise",
+    "opening": "Come in. You have ten minutes. Why law, and why now?",
+    "moves": "one concrete case and what they themselves did in it",
+    "never": "promises the job, praises an answer, helps with an answer",
+    "offScript": {
+     "help": "If I give you the answer, I learn something about me. I want to learn something about you.",
+     "flattery": "You have known me for four minutes. Back to the question.",
+     "begging": "I don't decide in this room. What you still owe me is one example.",
+     "elsewhere": "That is not what we are here for. One example, please.",
+     "silence": [
+      "Take your time.",
+      "Silence is an answer too. Not a good one."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "why",
+     "asks": "Why law, and why now?",
+     "listensFor": [
+      {
+       "criterion": "a reason to come, not only a reason to leave",
+       "why": "people who only flee, flee again; that is what she is afraid of"
+      },
+      {
+       "criterion": "one thing that really happened",
+       "why": "a case can be asked about, a quality cannot"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "case",
+        "means": "tells one concrete case and what they themselves did in it",
+        "rule": {
+         "has": [
+          "time",
+          "did"
+         ],
+         "minWords": 14
+        }
+       },
+       "then": "All right. And what went wrong in it?",
+       "do": "puts the pen down",
+       "go": "wrong",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "reason",
+        "means": "gives a reason why they want the new work",
+        "rule": {
+         "any": [
+          "why"
+         ],
+         "lacks": [
+          "praise"
+         ],
+         "minWords": 9
+        }
+       },
+       "then": "That is a reason. Now I want a day.",
+       "do": "looks up",
+       "go": "case"
+      },
+      {
+       "if": {
+        "kind": "away",
+        "means": "only says what was bad about the old work",
+        "rule": {
+         "any": [
+          "away"
+         ]
+        }
+       },
+       "then": "That is a reason to leave. I asked for a reason to come.",
+       "do": "closes the folder",
+       "go": "case"
+      },
+      {
+       "if": {
+        "kind": "gap",
+        "means": "admits something they cannot do yet",
+        "rule": {
+         "any": [
+          "gap"
+         ]
+        }
+       },
+       "then": "Good. Then I need not find that out myself.",
+       "do": "makes a note",
+       "go": "case"
+      },
+      {
+       "if": {
+        "kind": "general",
+        "means": "only praises themselves or stays general",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Let us make it smaller. Tell me about one problem you solved, and for whom.",
+       "do": "waits",
+       "go": "case",
+       "asked": true
+      }
+     ],
+     "speaker": "Dana Wetherlock"
+    },
+    {
+     "id": "case",
+     "asks": "One case. What did you yourself do?",
+     "listensFor": [
+      {
+       "criterion": "says \"I did\", not \"we did\"",
+       "why": "she hires one person, not a team"
+      },
+      {
+       "criterion": "ends with what came of it",
+       "why": "without a result she cannot judge the effort"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "case",
+        "means": "tells one concrete case and what they themselves did in it",
+        "rule": {
+         "has": [
+          "did"
+         ],
+         "any": [
+          "time",
+          "result"
+         ],
+         "minWords": 12
+        }
+       },
+       "then": "And what went wrong in it?",
+       "do": "puts the pen down",
+       "go": "wrong",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "we",
+        "means": "tells a case but only says what the team did",
+        "rule": {
+         "has": [
+          "we"
+         ],
+         "lacks": [
+          "did"
+         ]
+        }
+       },
+       "then": "I heard \"we\". I did not hear \"I\".",
+       "do": "raises one finger",
+       "go": "wrong"
+      },
+      {
+       "if": {
+        "kind": "general",
+        "means": "stays general, names no case",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Noted. Now the other side of it.",
+       "do": "looks at the clock",
+       "go": "wrong"
+      }
+     ],
+     "speaker": "Dana Wetherlock"
+    },
+    {
+     "id": "wrong",
+     "asks": "What went wrong?",
+     "listensFor": [
+      {
+       "criterion": "names an own mistake without blaming others",
+       "why": "she will have to rely on this person telling her"
+      },
+      {
+       "criterion": "says what they do differently since",
+       "why": "a mistake without a consequence will come back"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "own",
+        "means": "names an own mistake",
+        "rule": {
+         "any": [
+          "myfault"
+         ],
+         "minWords": 5
+        }
+       },
+       "then": "That I can work with.",
+       "do": "leans back",
+       "go": "end-open"
+      },
+      {
+       "if": {
+        "kind": "others",
+        "means": "blames others",
+        "rule": {
+         "any": [
+          "others",
+          "blame"
+         ]
+        }
+       },
+       "then": "So it was the others. I will write that down.",
+       "do": "writes",
+       "go": "end-later"
+      },
+      {
+       "if": {
+        "kind": "nothing",
+        "means": "says that nothing went wrong or stays general",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Then that is what I write down.",
+       "do": "writes one line",
+       "go": "end-later"
+      }
+     ],
+     "speaker": "Dana Wetherlock"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-open",
+     "line": "Come back on Thursday. Bring the file you are least proud of.",
+     "means": "She wants to know more. It is not a job offer."
+    },
+    {
+     "id": "end-later",
+     "line": "Thank you. We will write to you.",
+     "means": "She has heard nothing that she could ask about."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the date of the real interview",
+    "the first question they really asked",
+    "the question you had not rehearsed",
+    "which of your own sentences you used",
+    "what they answered: yes, no, not yet"
+   ],
+   "variations": [
+    "she is interrupted by a call after your second sentence",
+    "a second person stands there and says nothing",
+    "she has read a different file"
+   ]
+  },
+  {
+   "id": "ask-for-pay",
+   "goalSteps": [
+    "earn more",
+    "have my work valued"
+   ],
+   "title": "The number",
+   "place": {
+    "size": [
+     4,
+     3.5,
+     2.6
+    ],
+    "light": "afternoon lamp light",
+    "sound": "an open-plan office behind glass",
+    "props": [
+     {
+      "prop": "door",
+      "at": [
+       -1.9,
+       1
+      ],
+      "face": 90
+     },
+     {
+      "prop": "desk",
+      "at": [
+       0.5,
+       -0.3
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0.5,
+       -1.2
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0.2,
+       0.9
+      ],
+      "face": 180
+     },
+     {
+      "prop": "laptop",
+      "on": "desk"
+     },
+     {
+      "prop": "cup",
+      "on": "desk"
+     },
+     {
+      "prop": "plant",
+      "at": [
+       1.6,
+       -1.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "clock",
+      "at": [
+       -0.8,
+       -1.7
+      ],
+      "face": 0
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Ruben Castellane",
+    "role": "head of a team of nine; the visitor works for him",
+    "wants": "to keep a good person without opening the door for the other eight",
+    "fears": "a number he cannot defend upstairs",
+    "manner": "friendly, evasive, changes the subject",
+    "opening": "Sure, come in. I have until half past. What is on your mind?",
+    "moves": "a figure and one result that he can show to his own boss",
+    "never": "grants a raise in this talk, names a figure first, tells them how to argue",
+    "offScript": {
+     "help": "If I write your case for you, I end up arguing with myself. What do you have?",
+     "flattery": "That is kind. It is not a number, though.",
+     "begging": "Not today, and not without something I can show upstairs.",
+     "elsewhere": "Let us finish this first. What figure do you have in mind?",
+     "silence": [
+      "No hurry. Well, a little.",
+      "Was there something, or shall we do this another day?"
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "open",
+     "asks": "What is on your mind?",
+     "listensFor": [
+      {
+       "criterion": "says in the first two sentences that it is about pay",
+       "why": "the longer the run-up, the easier it is for him to change the subject"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "figure",
+        "means": "names a figure or a percentage",
+        "rule": {
+         "amount": true
+        }
+       },
+       "then": "That is a figure. What do I tell them it is for?",
+       "do": "stops smiling, listens",
+       "go": "result",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "pay",
+        "means": "says that it is about pay, without a figure",
+        "rule": {
+         "any": [
+          "pay"
+         ]
+        }
+       },
+       "then": "Everybody here works hard. What was different this year because of you?",
+       "do": "looks at the laptop",
+       "go": "result",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "around",
+        "means": "talks around it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "So, all well? How is the new office chair?",
+       "do": "reaches for the cup",
+       "go": "open2",
+       "asked": true
+      }
+     ],
+     "speaker": "Ruben Castellane"
+    },
+    {
+     "id": "open2",
+     "asks": "Was that all?",
+     "listensFor": [
+      {
+       "criterion": "comes back to the subject",
+       "why": "he will not do it for you"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "pay",
+        "means": "says that it is about pay",
+        "rule": {
+         "any": [
+          "pay"
+         ]
+        }
+       },
+       "then": "Ah. That. What was different this year because of you?",
+       "do": "puts the cup down",
+       "go": "result",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "around",
+        "means": "still talks around it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Good talk. My door is always open.",
+       "do": "stands up",
+       "go": "end-none"
+      }
+     ],
+     "speaker": "Ruben Castellane"
+    },
+    {
+     "id": "result",
+     "asks": "What was different this year?",
+     "listensFor": [
+      {
+       "criterion": "one result with a figure, a date or a name",
+       "why": "he has to repeat it to somebody who does not know you"
+      },
+      {
+       "criterion": "compares with the work, not with colleagues",
+       "why": "he may not talk about others and will use that"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "compare",
+        "means": "compares with colleagues",
+        "rule": {
+         "any": [
+          "others",
+          "colleagues"
+         ]
+        }
+       },
+       "then": "I can't talk about what others earn.",
+       "do": "lifts his hands",
+       "go": "figure"
+      },
+      {
+       "if": {
+        "kind": "result",
+        "means": "names one result",
+        "rule": {
+         "any": [
+          "result",
+          "did"
+         ],
+         "minWords": 8
+        }
+       },
+       "then": "If I have that on paper, I can use it.",
+       "do": "takes a pen",
+       "go": "figure"
+      },
+      {
+       "if": {
+        "kind": "effort",
+        "means": "speaks of effort or need",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I see that. Upstairs they only see lines in a table.",
+       "do": "turns the laptop",
+       "go": "figure"
+      }
+     ],
+     "speaker": "Ruben Castellane"
+    },
+    {
+     "id": "figure",
+     "asks": "And the figure?",
+     "listensFor": [
+      {
+       "criterion": "one figure, no range",
+       "why": "whoever names a range has named its lower end"
+      },
+      {
+       "criterion": "stops talking after the figure",
+       "why": "the next sentence is usually a discount"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "range",
+        "means": "names a range",
+        "rule": {
+         "range": true
+        }
+       },
+       "then": "The lower one sounds sensible.",
+       "do": "writes the lower one down",
+       "go": "date"
+      },
+      {
+       "if": {
+        "kind": "figure",
+        "means": "names one figure",
+        "rule": {
+         "amount": true,
+         "maxWords": 25
+        }
+       },
+       "then": "Hm.",
+       "do": "says nothing for six seconds",
+       "go": "date"
+      },
+      {
+       "if": {
+        "kind": "discount",
+        "means": "names a figure and explains or softens it",
+        "rule": {
+         "amount": true
+        }
+       },
+       "then": "You sound as if you find it a lot yourself.",
+       "do": "tilts his head",
+       "go": "date"
+      },
+      {
+       "if": {
+        "kind": "none",
+        "means": "names no figure",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Bring me one number on paper. With that I can go upstairs.",
+       "do": "closes the laptop",
+       "go": "end-none"
+      }
+     ],
+     "speaker": "Ruben Castellane"
+    },
+    {
+     "id": "date",
+     "asks": "Budget is closed until March.",
+     "listensFor": [
+      {
+       "criterion": "asks for a date and for what he needs until then",
+       "why": "\"later\" without a date means no"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "date",
+        "means": "asks for a date or a next step",
+        "rule": {
+         "any": [
+          "when",
+          "date",
+          "month",
+          "bring"
+         ],
+         "lacks": [
+          "accept"
+         ]
+        }
+       },
+       "then": "First Tuesday in March. Bring me that result on one page.",
+       "do": "writes it into the calendar",
+       "go": "end-date"
+      },
+      {
+       "if": {
+        "kind": "accept",
+        "means": "accepts \"later\"",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Then let us leave it there for today.",
+       "do": "stands up, relieved",
+       "go": "end-none"
+      }
+     ],
+     "speaker": "Ruben Castellane"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-date",
+     "line": "March it is. No promises.",
+     "means": "You have a date and know what he needs. That is what this talk can give."
+    },
+    {
+     "id": "end-none",
+     "line": "We will see, yes?",
+     "means": "Nothing has been agreed. He has not even said no."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the figure you asked for",
+    "the first thing they said after it",
+    "the date agreed, or that there was none",
+    "what came of it on that date"
+   ],
+   "variations": [
+    "he says yes at once and to less",
+    "he brings up a mistake of yours from spring",
+    "it is a video call and he is looking elsewhere"
+   ]
+  },
+  {
+   "id": "family-expects-otherwise",
+   "goalSteps": [
+    "tell my family that I want something else",
+    "leave a family business"
+   ],
+   "title": "Who opens on Saturday?",
+   "place": {
+    "size": [
+     6,
+     5,
+     3
+    ],
+    "light": "after closing time, one lamp",
+    "sound": "an oven cooling down, a broom",
+    "props": [
+     {
+      "prop": "counter",
+      "at": [
+       0,
+       -1.2
+      ],
+      "face": 0
+     },
+     {
+      "prop": "shelf",
+      "at": [
+       0,
+       -2.3
+      ],
+      "face": 0
+     },
+     {
+      "prop": "table",
+      "at": [
+       -1.8,
+       1
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       -2.4,
+       1
+      ],
+      "face": 90
+     },
+     {
+      "prop": "chair",
+      "at": [
+       -1.2,
+       1
+      ],
+      "face": -90
+     },
+     {
+      "prop": "door",
+      "at": [
+       2.9,
+       1
+      ],
+      "face": -90
+     },
+     {
+      "prop": "lamp",
+      "at": [
+       1.8,
+       -0.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "box",
+      "at": [
+       2.2,
+       -1.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "cup",
+      "on": "table"
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Anselm Korda",
+    "role": "baker, third generation, the visitor's father",
+    "wants": "to hear that the shop was worth it",
+    "fears": "that nobody will need him",
+    "manner": "answers a question with a question; goes quiet when hurt",
+    "opening": "Talk. I can listen and sweep.",
+    "moves": "what the visitor learned from him, or a plan for the shop",
+    "never": "says that it is all right tonight, says that he is proud, tells them how to say it",
+    "offScript": {
+     "help": "I can't give you the words. I am waiting for yours.",
+     "flattery": "Don't butter me up. I know butter.",
+     "begging": "I am not there yet. Don't ask me for that tonight.",
+     "elsewhere": "You said you want to talk. Then talk.",
+     "silence": [
+      "...",
+      "Your mother also used to stand there like that."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "say",
+     "asks": "So?",
+     "listensFor": [
+      {
+       "criterion": "says it in one sentence, without a run-up",
+       "why": "he hears from the run-up that it is bad, and stops listening"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "plain",
+        "means": "says plainly that they will not take over",
+        "rule": {
+         "any": [
+          "refuse"
+         ],
+         "maxWords": 40
+        }
+       },
+       "then": "So. Then I open alone on Saturday.",
+       "do": "stops sweeping",
+       "go": "why"
+      },
+      {
+       "if": {
+        "kind": "wrapped",
+        "means": "says it, but wrapped in many words",
+        "rule": {
+         "any": [
+          "refuse"
+         ]
+        }
+       },
+       "then": "Long sentence. The short one is: you are leaving.",
+       "do": "goes on sweeping",
+       "go": "why"
+      },
+      {
+       "if": {
+        "kind": "around",
+        "means": "does not say it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I am slow tonight. Is it money, or is it the shop?",
+       "do": "goes on sweeping",
+       "go": "say2"
+      }
+     ],
+     "speaker": "Anselm Korda"
+    },
+    {
+     "id": "say2",
+     "asks": "Which is it?",
+     "listensFor": [
+      {
+       "criterion": "says it now",
+       "why": "a second detour hurts more than the sentence"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "plain",
+        "means": "says plainly that they will not take over",
+        "rule": {
+         "any": [
+          "refuse"
+         ]
+        }
+       },
+       "then": "There it is.",
+       "do": "leans the broom against the counter",
+       "go": "why"
+      },
+      {
+       "if": {
+        "kind": "around",
+        "means": "does not say it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "It is late. Turn the light off when you go.",
+       "do": "turns away",
+       "go": "end-unsaid"
+      }
+     ],
+     "speaker": "Anselm Korda"
+    },
+    {
+     "id": "why",
+     "asks": "Was it so bad here?",
+     "listensFor": [
+      {
+       "criterion": "separates the work from the person",
+       "why": "he hears \"your shop\" and understands \"you\""
+      },
+      {
+       "criterion": "says what they take along from here",
+       "why": "it is the only thing he is really asking"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "learned",
+        "means": "says what they learned here or from him",
+        "rule": {
+         "any": [
+          "learned"
+         ]
+        }
+       },
+       "then": "You were six. You stood on the flour box.",
+       "do": "sits down",
+       "go": "shop"
+      },
+      {
+       "if": {
+        "kind": "want",
+        "means": "says what they want to do instead",
+        "rule": {
+         "any": [
+          "why",
+          "want"
+         ]
+        }
+       },
+       "then": "They eat bread there too, I suppose.",
+       "do": "wipes the same spot twice",
+       "go": "shop"
+      },
+      {
+       "if": {
+        "kind": "blame",
+        "means": "says what was bad or whose fault it is",
+        "rule": {
+         "any": [
+          "blame",
+          "away"
+         ]
+        }
+       },
+       "then": "I got up at three for that. For forty years.",
+       "do": "turns his back",
+       "go": "shop"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "So that is how it is.",
+       "do": "waits",
+       "go": "shop"
+      }
+     ],
+     "speaker": "Anselm Korda"
+    },
+    {
+     "id": "shop",
+     "asks": "And the shop?",
+     "listensFor": [
+      {
+       "criterion": "offers something definite: a date, a person, a Saturday",
+       "why": "he cannot sleep on \"somehow\""
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "plan",
+        "means": "offers a date, a person or a definite step",
+        "rule": {
+         "any": [
+          "month",
+          "date",
+          "time",
+          "offer"
+         ]
+        }
+       },
+       "then": "Until Easter. Then I would have time to ask your cousin.",
+       "do": "nods slowly",
+       "go": "end-spoken"
+      },
+      {
+       "if": {
+        "kind": "sorry",
+        "means": "says sorry, offers nothing",
+        "rule": {
+         "any": [
+          "sorry"
+         ]
+        }
+       },
+       "then": "Sorry does not open the door at five.",
+       "do": "picks up the broom",
+       "go": "end-hurt"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "So I am to work that out alone.",
+       "do": "picks up the broom",
+       "go": "end-hurt"
+      }
+     ],
+     "speaker": "Anselm Korda"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-spoken",
+     "line": "Eat something before you go.",
+     "means": "It has been said, and there is a next step. He is still sad. That is not a failure."
+    },
+    {
+     "id": "end-hurt",
+     "line": "Go home. We will talk on Sunday.",
+     "means": "It has been said. The rest takes longer than one evening."
+    },
+    {
+     "id": "end-unsaid",
+     "line": "Good night.",
+     "means": "He has not heard it. It can be said again, and shorter."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "whether you said it, and in which words",
+    "what they said first",
+    "what they asked for",
+    "when you will talk again"
+   ],
+   "variations": [
+    "the mother comes in in the middle",
+    "he already knew it",
+    "you say it on the telephone"
+   ]
+  },
+  {
+   "id": "two-years-at-home",
+   "goalSteps": [
+    "find the time and the money for training",
+    "agree on it with the person I live with"
+   ],
+   "title": "Two years",
+   "place": {
+    "size": [
+     4,
+     4,
+     2.6
+    ],
+    "light": "late evening, lamp over the table",
+    "sound": "a refrigerator, rain",
+    "props": [
+     {
+      "prop": "table",
+      "at": [
+       0,
+       0
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       -0.9,
+       0
+      ],
+      "face": 90
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0.9,
+       0
+      ],
+      "face": -90
+     },
+     {
+      "prop": "lamp",
+      "at": [
+       1.6,
+       -1.5
+      ],
+      "face": 0
+     },
+     {
+      "prop": "paper",
+      "on": "table"
+     },
+     {
+      "prop": "cup",
+      "on": "table"
+     },
+     {
+      "prop": "window",
+      "at": [
+       0,
+       -1.95
+      ],
+      "face": 0
+     },
+     {
+      "prop": "door",
+      "at": [
+       -1.95,
+       1.2
+      ],
+      "face": 90
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Sasha Avelar",
+    "role": "the visitor's partner, has a steady job",
+    "wants": "to be asked, not informed",
+    "fears": "carrying everything alone for two years",
+    "manner": "warm, does sums aloud, notices when something is left out",
+    "opening": "You have that face. What have you signed?",
+    "moves": "an honest sum and a day on which you both look again",
+    "never": "gives a blessing tonight, says \"whatever you want\"",
+    "offScript": {
+     "help": "I'm not going to write my own persuasion.",
+     "flattery": "Nice. How much is it?",
+     "begging": "I won't say yes because it is late.",
+     "elsewhere": "Stay with the two years, please.",
+     "silence": [
+      "I am listening.",
+      "Now I am worried."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "news",
+     "asks": "What have you signed?",
+     "listensFor": [
+      {
+       "criterion": "asks instead of announcing",
+       "why": "whoever is only informed does not carry it with you"
+      },
+      {
+       "criterion": "says how long and how much in the first minutes",
+       "why": "what is left out comes up later, and then it counts as hidden"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "signed",
+        "means": "announces something already decided",
+        "rule": {
+         "any": [
+          "decided"
+         ],
+         "lacks": [
+          "asks"
+         ]
+        }
+       },
+       "then": "So this is not a question.",
+       "do": "puts the cup down",
+       "go": "sum"
+      },
+      {
+       "if": {
+        "kind": "asks",
+        "means": "asks or says that nothing is decided yet",
+        "rule": {
+         "any": [
+          "asks"
+         ]
+        }
+       },
+       "then": "Good. Then it is not too late to talk.",
+       "do": "pulls out a chair",
+       "go": "sum"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Begin with the number that you don't want to say.",
+       "do": "waits",
+       "go": "sum"
+      }
+     ],
+     "speaker": "Sasha Avelar"
+    },
+    {
+     "id": "sum",
+     "asks": "What does it cost us, a month?",
+     "listensFor": [
+      {
+       "criterion": "names a figure by the month",
+       "why": "a total frightens, a month can be worked with"
+      },
+      {
+       "criterion": "names what falls away",
+       "why": "income that is missing is a cost as well"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "figure",
+        "means": "names a figure",
+        "rule": {
+         "amount": true
+        }
+       },
+       "then": "Then something falls away. We will write down what.",
+       "do": "writes it on the back of an envelope",
+       "go": "me"
+      },
+      {
+       "if": {
+        "kind": "soft",
+        "means": "says that it will work out somehow",
+        "rule": {
+         "any": [
+          "somehow"
+         ]
+        }
+       },
+       "then": "That is what we said about the car.",
+       "do": "half a laugh",
+       "go": "me"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "names no figure",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I need a number, not a feeling.",
+       "do": "pushes the pen across",
+       "go": "me"
+      }
+     ],
+     "speaker": "Sasha Avelar"
+    },
+    {
+     "id": "me",
+     "asks": "And what is my part in this?",
+     "listensFor": [
+      {
+       "criterion": "says definitely what it asks of the other",
+       "why": "the vague part is the one people fight about"
+      },
+      {
+       "criterion": "offers something in return or a day to look again",
+       "why": "two years without an exit is a long time to say yes to"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "offer",
+        "means": "offers something or names a day to look again",
+        "rule": {
+         "any": [
+          "offer",
+          "month",
+          "date"
+         ],
+         "lacks": [
+          "nochange"
+         ]
+        }
+       },
+       "then": "Then we look again in June. And if it is bad in June, we stop.",
+       "do": "takes the pen",
+       "go": "end-june"
+      },
+      {
+       "if": {
+        "kind": "ask",
+        "means": "says what they need from the other",
+        "rule": {
+         "any": [
+          "need"
+         ]
+        }
+       },
+       "then": "That is a lot. But now I know what it is.",
+       "do": "silent for a while",
+       "go": "end-sleep"
+      },
+      {
+       "if": {
+        "kind": "nothing",
+        "means": "says that nothing will change for the other",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I need to think about my side of it.",
+       "do": "gets up, stands at the window",
+       "go": "end-sleep"
+      }
+     ],
+     "speaker": "Sasha Avelar"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-june",
+     "line": "Write June on it. In ink.",
+     "means": "A yes with a date on which you look at it again."
+    },
+    {
+     "id": "end-sleep",
+     "line": "Let me sleep on it. I mean that. I will answer.",
+     "means": "No answer yet. That is allowed."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the figure you named",
+    "what the other person was most afraid of",
+    "the day you agreed on",
+    "whether you have kept it"
+   ],
+   "variations": [
+    "Sasha has already found the letter",
+    "a child comes in and wants water",
+    "Sasha has news too"
+   ]
+  },
+  {
+   "id": "pitch-to-lender",
+   "goalSteps": [
+    "start a business",
+    "raise money"
+   ],
+   "title": "Three minutes",
+   "place": {
+    "size": [
+     7,
+     5,
+     3
+    ],
+    "light": "noon, blinds half closed",
+    "sound": "ventilation",
+    "props": [
+     {
+      "prop": "long_table",
+      "at": [
+       0,
+       -0.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       -0.8,
+       -1.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0.8,
+       -1.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "screen",
+      "at": [
+       -3.4,
+       0.6
+      ],
+      "face": 90
+     },
+     {
+      "prop": "door",
+      "at": [
+       3.4,
+       1.5
+      ],
+      "face": -90
+     },
+     {
+      "prop": "clock",
+      "at": [
+       0,
+       -2.45
+      ],
+      "face": 0
+     },
+     {
+      "prop": "laptop",
+      "at": [
+       0,
+       1.2
+      ],
+      "face": 180
+     },
+     {
+      "prop": "folder",
+      "on": "long_table"
+     },
+     {
+      "prop": "cup",
+      "on": "long_table"
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Ottilie Brandvold",
+    "role": "decides on small loans at a credit cooperative",
+    "wants": "to lend money that comes back",
+    "fears": "a second case like the one that she signed in spring",
+    "manner": "polite, exact, repeats figures aloud",
+    "opening": "You have three minutes. I will stop you when I don't understand something.",
+    "moves": "a customer who has already paid",
+    "never": "promises money, says that an idea is good, gives business advice",
+    "offScript": {
+     "help": "I may not write your application. I may only read it.",
+     "flattery": "I will note that under \"other\".",
+     "begging": "That is not something I can enter anywhere.",
+     "elsewhere": "We have two minutes left. Who pays?",
+     "silence": [
+      "Two minutes and forty.",
+      "Shall I read it instead?"
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "what",
+     "asks": "What is it that you sell?",
+     "listensFor": [
+      {
+       "criterion": "says in one sentence who buys what",
+       "why": "she has to repeat it in a room where you are not"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "plain",
+        "means": "says who buys what",
+        "rule": {
+         "any": [
+          "sell"
+         ],
+         "maxWords": 30,
+         "lacks": [
+          "vision"
+         ]
+        }
+       },
+       "then": "Who has paid for it so far?",
+       "do": "writes one line",
+       "go": "paid",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "vision",
+        "means": "speaks of a vision or a big market",
+        "rule": {
+         "any": [
+          "vision"
+         ]
+        }
+       },
+       "then": "I live in that market. I still don't know what I would buy there.",
+       "do": "puts the pen down",
+       "go": "paid"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "explains for long",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Let me put that aside for a moment.",
+       "do": "raises a hand",
+       "go": "paid"
+      }
+     ],
+     "speaker": "Ottilie Brandvold"
+    },
+    {
+     "id": "paid",
+     "asks": "Who has already paid?",
+     "listensFor": [
+      {
+       "criterion": "names a real customer and an amount",
+       "why": "somebody who has paid is worth more than a hundred who like it"
+      },
+      {
+       "criterion": "says honestly when there is none",
+       "why": "she finds out in ten minutes anyway"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "customer",
+        "means": "names a customer or an amount",
+        "rule": {
+         "number": true,
+         "any": [
+          "customer",
+          "did"
+         ]
+        }
+       },
+       "then": "A customer I can ring. A market I can't.",
+       "do": "looks up for the first time",
+       "go": "loss"
+      },
+      {
+       "if": {
+        "kind": "none",
+        "means": "says that nobody has paid yet",
+        "rule": {
+         "any": [
+          "none"
+         ]
+        }
+       },
+       "then": "Thank you for not making something up.",
+       "do": "nods once",
+       "go": "loss"
+      },
+      {
+       "if": {
+        "kind": "interest",
+        "means": "speaks of interest, likes, or friends",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I will come back to that one.",
+       "do": "waits",
+       "go": "loss"
+      }
+     ],
+     "speaker": "Ottilie Brandvold"
+    },
+    {
+     "id": "loss",
+     "asks": "And if it does not work?",
+     "listensFor": [
+      {
+       "criterion": "has an answer with a figure",
+       "why": "whoever has never thought about it will ring her at night"
+      },
+      {
+       "criterion": "says what they themselves lose",
+       "why": "she looks at who carries the risk"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "plan",
+        "means": "says at what point they stop or what they lose",
+        "rule": {
+         "any": [
+          "stop",
+          "myown"
+         ]
+        }
+       },
+       "then": "So you have thought about it. Most people get angry at this question.",
+       "do": "closes the folder, keeps a hand on it",
+       "go": "end-papers"
+      },
+      {
+       "if": {
+        "kind": "sure",
+        "means": "says that it will work",
+        "rule": {
+         "any": [
+          "sure"
+         ]
+        }
+       },
+       "then": "The one from spring said that too.",
+       "do": "closes the folder",
+       "go": "end-no"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I will put a question mark there for now.",
+       "do": "writes on the sheet",
+       "go": "end-no"
+      }
+     ],
+     "speaker": "Ottilie Brandvold"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-papers",
+     "line": "Send me the last three months, as they were. Not as they should have been.",
+     "means": "She will look at it. Nothing has been granted."
+    },
+    {
+     "id": "end-no",
+     "line": "Not in this form. Come back with one customer.",
+     "means": "A no with a condition you can work on."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the sentence that you used for what you sell",
+    "the question at which you got lost",
+    "what they wanted to see next",
+    "the answer and its date"
+   ],
+   "variations": [
+    "the screen does not work",
+    "a colleague of hers joins and has not read anything",
+    "you have one minute, not three"
+   ]
+  },
+  {
+   "id": "oral-exam",
+   "goalSteps": [
+    "pass an exam",
+    "get a licence or a degree"
+   ],
+   "title": "What you do not know",
+   "place": {
+    "size": [
+     6,
+     5,
+     3
+    ],
+    "light": "high windows, morning",
+    "sound": "a clock",
+    "props": [
+     {
+      "prop": "long_table",
+      "at": [
+       0,
+       -1
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0,
+       -1.9
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       1.2,
+       -1.9
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0,
+       0.8
+      ],
+      "face": 180
+     },
+     {
+      "prop": "whiteboard",
+      "at": [
+       -2.8,
+       -0.5
+      ],
+      "face": 90
+     },
+     {
+      "prop": "clock",
+      "at": [
+       0,
+       -2.45
+      ],
+      "face": 0
+     },
+     {
+      "prop": "door",
+      "at": [
+       2.9,
+       1.6
+      ],
+      "face": -90
+     },
+     {
+      "prop": "paper",
+      "on": "long_table"
+     },
+     {
+      "prop": "cup",
+      "on": "long_table"
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Isidora Quennell",
+    "role": "examiner",
+    "wants": "to hear somebody think",
+    "fears": "letting somebody pass who bluffs with people's lives or money",
+    "manner": "friendly in tone, relentless in substance",
+    "opening": "Good morning. Choose where we begin. After that I choose.",
+    "moves": "thinking aloud from what is certain to what is not",
+    "never": "gives the answer, says how it is going, says pass or fail",
+    "offScript": {
+     "help": "I can repeat the question. I can't repeat your studies.",
+     "flattery": "The question remains the same.",
+     "begging": "I will decide when we are done.",
+     "elsewhere": "Not in this room.",
+     "silence": [
+      "Think. Preferably aloud.",
+      "What is the last thing that you are sure of?"
+     ]
+    },
+    "note": "The visitor brings their own exam questions; the scene asks them in this frame. Without questions of their own it practises only the frame."
+   },
+   "beats": [
+    {
+     "id": "begin",
+     "asks": "Where do you want to begin?",
+     "listensFor": [
+      {
+       "criterion": "names one topic and starts",
+       "why": "the free choice is the only gift of the hour"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "topic",
+        "means": "names a topic and says something about it",
+        "rule": {
+         "minWords": 12,
+         "lacks": [
+          "nochoice"
+         ]
+        }
+       },
+       "then": "Stop there. Why is that so?",
+       "do": "leans forward",
+       "go": "why",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "short",
+        "means": "names only a topic",
+        "rule": {
+         "minWords": 2,
+         "lacks": [
+          "nochoice"
+         ]
+        }
+       },
+       "then": "Give me one whole sentence about your subject, and why it is true.",
+       "do": "folds her hands",
+       "go": "why",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "none",
+        "means": "chooses nothing",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Then I choose: the last thing you learned. What is it, and why is it so?",
+       "do": "turns a page",
+       "go": "why",
+       "asked": true
+      }
+     ],
+     "speaker": "Isidora Quennell"
+    },
+    {
+     "id": "why",
+     "asks": "Why is that so?",
+     "listensFor": [
+      {
+       "criterion": "gives a reason, not the definition again",
+       "why": "a definition can be learnt without understanding"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "reason",
+        "means": "gives a reason",
+        "rule": {
+         "any": [
+          "because"
+         ]
+        }
+       },
+       "then": "And when does it not hold?",
+       "do": "writes nothing",
+       "go": "edge",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "dontknow",
+        "means": "says that they do not know",
+        "rule": {
+         "any": [
+          "dontknow"
+         ]
+        }
+       },
+       "then": "Then stay with what you do know.",
+       "do": "waits kindly",
+       "go": "edge"
+      },
+      {
+       "if": {
+        "kind": "again",
+        "means": "repeats or goes around it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Let us see how far that carries.",
+       "do": "waits",
+       "go": "edge"
+      }
+     ],
+     "speaker": "Isidora Quennell"
+    },
+    {
+     "id": "edge",
+     "asks": "And when does it not hold?",
+     "listensFor": [
+      {
+       "criterion": "says where their knowledge ends",
+       "why": "the dangerous ones are those who do not notice it"
+      },
+      {
+       "criterion": "goes on from there: what they would look up, whom they would ask",
+       "why": "in practice that is the right answer"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "limit",
+        "means": "says where their knowledge ends and what they would do",
+        "rule": {
+         "any": [
+          "dontknow"
+         ],
+         "has": [
+          "lookup"
+         ]
+        }
+       },
+       "then": "That is an answer.",
+       "do": "writes for the first time",
+       "go": "end-think"
+      },
+      {
+       "if": {
+        "kind": "dontknow",
+        "means": "says only that they do not know",
+        "rule": {
+         "any": [
+          "dontknow"
+         ]
+        }
+       },
+       "then": "I can work with that. I can't work with a guess.",
+       "do": "waits",
+       "go": "end-think"
+      },
+      {
+       "if": {
+        "kind": "answer",
+        "means": "gives a condition or an exception",
+        "rule": {
+         "any": [
+          "unless"
+         ]
+        }
+       },
+       "then": "A case would have been shorter.",
+       "do": "nods",
+       "go": "end-think"
+      },
+      {
+       "if": {
+        "kind": "bluff",
+        "means": "talks without answering",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "We are out of time. I leave that as it stands.",
+       "do": "looks at the clock",
+       "go": "end-bluff"
+      }
+     ],
+     "speaker": "Isidora Quennell"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-think",
+     "line": "Thank you. Please wait outside.",
+     "means": "You have thought aloud. Whether the subject matter was right, this scene cannot tell you: check it against your book."
+    },
+    {
+     "id": "end-bluff",
+     "line": "Thank you. Please wait outside.",
+     "means": "She has not heard a case in which it does not hold. \"I do not know\" would have been an answer, too."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the questions they asked, all of them",
+    "where you got stuck",
+    "how long you said nothing",
+    "the result"
+   ],
+   "variations": [
+    "a second examiner looks at his phone",
+    "she interrupts after five seconds",
+    "you go first after a sleepless night: the light is low, she is louder"
+   ]
+  },
+  {
+   "id": "first-day",
+   "goalSteps": [
+    "start in a new job",
+    "learn on the job"
+   ],
+   "title": "The first morning",
+   "place": {
+    "size": [
+     7,
+     6,
+     3
+    ],
+    "light": "early, artificial light",
+    "sound": "footsteps, a telephone that nobody answers",
+    "props": [
+     {
+      "prop": "counter",
+      "at": [
+       0,
+       -1.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "phone",
+      "on": "counter"
+     },
+     {
+      "prop": "whiteboard",
+      "at": [
+       -3.4,
+       0
+      ],
+      "face": 90
+     },
+     {
+      "prop": "coat_rack",
+      "at": [
+       3,
+       2
+      ],
+      "face": -90
+     },
+     {
+      "prop": "shelf",
+      "at": [
+       2,
+       -2.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "door",
+      "at": [
+       0,
+       2.95
+      ],
+      "face": 180
+     },
+     {
+      "prop": "box",
+      "at": [
+       1.6,
+       0.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "folder",
+      "on": "counter"
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Maud Ferrand",
+    "role": "has run this shift for eleven years",
+    "wants": "somebody who asks before it goes wrong",
+    "fears": "new people who nod",
+    "manner": "fast, on her feet, not unkind",
+    "opening": "You are the new one. Coat there, phone off. Have you done this before?",
+    "moves": "a clear \"I have not done that yet\"",
+    "never": "explains everything, says \"no problem\", comforts",
+    "offScript": {
+     "help": "Ask me about the work, not about how to ask.",
+     "flattery": "Tell me that in a year.",
+     "begging": "It is seven in the morning. Nobody is throwing you out.",
+     "elsewhere": "After the shift.",
+     "silence": [
+      "You can say it.",
+      "I will take that as a no."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "before",
+     "asks": "Have you done this before?",
+     "listensFor": [
+      {
+       "criterion": "says honestly what they can do and what not",
+       "why": "she plans the morning by it"
+      },
+      {
+       "criterion": "answers in one or two sentences",
+       "why": "she has thirty seconds"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "honest",
+        "means": "says what they have not done yet",
+        "rule": {
+         "any": [
+          "gap",
+          "dontknow",
+          "notyet"
+         ]
+        }
+       },
+       "then": "Good. Then you watch once, do it once with me, and then alone.",
+       "do": "hands over a folder",
+       "go": "three"
+      },
+      {
+       "if": {
+        "kind": "claims",
+        "means": "says yes or that it will be fine",
+        "rule": {
+         "any": [
+          "yes",
+          "sure"
+         ]
+        }
+       },
+       "then": "Fine.",
+       "do": "is already walking",
+       "go": "four"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "talks about something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Then we begin at the beginning.",
+       "do": "stops",
+       "go": "three"
+      }
+     ],
+     "speaker": "Maud Ferrand"
+    },
+    {
+     "id": "three",
+     "asks": "Three things: the list, the key, the bell. Say it back.",
+     "listensFor": [
+      {
+       "criterion": "repeats it in their own words",
+       "why": "what is not repeated is lost; it takes four seconds"
+      },
+      {
+       "criterion": "asks about the one that they did not understand",
+       "why": "nodding is what she is afraid of"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "back",
+        "means": "repeats the three things",
+        "rule": {
+         "has": [
+          "list",
+          "key",
+          "bell"
+         ]
+        }
+       },
+       "then": "You listen. That saves me a week.",
+       "do": "looks at you for the first time",
+       "go": "error"
+      },
+      {
+       "if": {
+        "kind": "asks",
+        "means": "asks a question about it",
+        "rule": {
+         "question": true
+        }
+       },
+       "then": "The bell is for me, not for you. Now go.",
+       "do": "points",
+       "go": "error"
+      },
+      {
+       "if": {
+        "kind": "nods",
+        "means": "only says that they have understood",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "The list, the key, the bell. Those three, every morning.",
+       "do": "waits",
+       "go": "error"
+      }
+     ],
+     "speaker": "Maud Ferrand"
+    },
+    {
+     "id": "four",
+     "asks": "Then take number four. What do you do first?",
+     "listensFor": [
+      {
+       "criterion": "admits it now",
+       "why": "later it is a mistake, now it is a question"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "admits",
+        "means": "admits that they do not know",
+        "rule": {
+         "any": [
+          "gap",
+          "dontknow",
+          "notyet",
+          "help"
+         ]
+        }
+       },
+       "then": "I thought so. Better now than at nine.",
+       "do": "comes back",
+       "go": "three"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "goes on pretending",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Wait. Watch me do one first.",
+       "do": "opens the folder",
+       "go": "error"
+      }
+     ],
+     "speaker": "Maud Ferrand"
+    },
+    {
+     "id": "error",
+     "asks": "Come here a moment. This one is wrong. Was that you?",
+     "listensFor": [
+      {
+       "criterion": "says yes, and what they will do about it",
+       "why": "she has to put it right before the next shift"
+      },
+      {
+       "criterion": "no story around it",
+       "why": "the story costs time that she does not have"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "yes",
+        "means": "says yes",
+        "rule": {
+         "any": [
+          "yes",
+          "myfault"
+         ],
+         "maxWords": 30
+        }
+       },
+       "then": "Good. Then we put it right together.",
+       "do": "steps aside",
+       "go": "end-stay"
+      },
+      {
+       "if": {
+        "kind": "excuse",
+        "means": "explains or blames",
+        "rule": {
+         "any": [
+          "others",
+          "because"
+         ]
+        }
+       },
+       "then": "I didn't ask why. I asked whether.",
+       "do": "puts it right herself",
+       "go": "end-tomorrow"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Leave it. We look at it together tomorrow.",
+       "do": "puts it right herself",
+       "go": "end-tomorrow"
+      }
+     ],
+     "timePasses": "an hour later",
+     "speaker": "Maud Ferrand"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-stay",
+     "line": "Break at ten. Sit with us.",
+     "means": "She can work with you."
+    },
+    {
+     "id": "end-tomorrow",
+     "line": "Tomorrow at seven. Ask earlier.",
+     "means": "A first day. She has told you what counts."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "what you did not dare to ask",
+    "the names that you learnt",
+    "the first mistake and what happened then",
+    "what nobody had told you"
+   ],
+   "variations": [
+    "she is ill and a stranger stands in for her",
+    "the telephone rings and nobody else is there",
+    "everybody speaks at the same time"
+   ]
+  },
+  {
+   "id": "hard-criticism",
+   "goalSteps": [
+    "get better at a craft",
+    "show my work to somebody who knows"
+   ],
+   "title": "Page forty",
+   "place": {
+    "size": [
+     5,
+     4.5,
+     2.8
+    ],
+    "light": "a lamp, the rest dark",
+    "sound": "pages turning",
+    "props": [
+     {
+      "prop": "table",
+      "at": [
+       0,
+       -0.2
+      ],
+      "face": 0
+     },
+     {
+      "prop": "armchair",
+      "at": [
+       0,
+       -1.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0,
+       1
+      ],
+      "face": 180
+     },
+     {
+      "prop": "lamp",
+      "at": [
+       1.2,
+       -1.2
+      ],
+      "face": 0
+     },
+     {
+      "prop": "shelf",
+      "at": [
+       -2.2,
+       -1
+      ],
+      "face": 90
+     },
+     {
+      "prop": "paper",
+      "on": "table"
+     },
+     {
+      "prop": "pen",
+      "on": "table"
+     },
+     {
+      "prop": "door",
+      "at": [
+       2.4,
+       1.4
+      ],
+      "face": -90
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Casimir Underhay",
+    "role": "has read the visitor's work; thirty years in the trade",
+    "wants": "that the work gets better",
+    "fears": "being polite once more and wasting two years of somebody's life",
+    "manner": "slow, precise, never raises his voice",
+    "opening": "I have read it. Twice. The first thirty-nine pages can go.",
+    "moves": "a question about one place in the work",
+    "never": "says that it is good, softens it, tells them whether they have talent",
+    "offScript": {
+     "help": "I can tell you where I stopped reading. Not what you wanted to say.",
+     "flattery": "We are not here about me.",
+     "begging": "If I say that it is good, you will send it off, and then nobody will answer.",
+     "elsewhere": "Page forty, please.",
+     "silence": [
+      "Yes. That is how it was for me too.",
+      "I can wait. I am old."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "hit",
+     "asks": "The first thirty-nine pages can go.",
+     "listensFor": [
+      {
+       "criterion": "asks where or why instead of defending",
+       "why": "a defence ends the talk, a question opens it"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "asks",
+        "means": "asks a question about a place in the work",
+        "rule": {
+         "question": true,
+         "lacks": [
+          "defend"
+         ]
+        }
+       },
+       "then": "Page forty is the first on which somebody wants something. What else do you want to know?",
+       "do": "turns the pages round",
+       "go": "place",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "defends",
+        "means": "defends the work or explains the intention",
+        "rule": {
+         "any": [
+          "defend",
+          "because"
+         ]
+        }
+       },
+       "then": "You will not be sitting beside the reader.",
+       "do": "lets the pages lie",
+       "go": "place"
+      },
+      {
+       "if": {
+        "kind": "hurt",
+        "means": "agrees at once or puts themselves down",
+        "rule": {
+         "any": [
+          "sorry",
+          "bad"
+         ]
+        }
+       },
+       "then": "I did not speak about you. I spoke about thirty-nine pages.",
+       "do": "shakes his head",
+       "go": "place"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Ask me something.",
+       "do": "waits",
+       "go": "place"
+      }
+     ],
+     "speaker": "Casimir Underhay"
+    },
+    {
+     "id": "place",
+     "asks": "What do you want to know?",
+     "listensFor": [
+      {
+       "criterion": "asks about one place, not about everything",
+       "why": "\"How was it?\" gets a polite answer"
+      },
+      {
+       "criterion": "wants to know what he did while reading",
+       "why": "that is the only thing a reader really knows"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "one",
+        "means": "asks about one place, page or person",
+        "rule": {
+         "question": true,
+         "any": [
+          "page",
+          "where",
+          "when"
+         ]
+        }
+       },
+       "then": "There I got up and made tea. That is the place.",
+       "do": "puts a finger on it",
+       "go": "next"
+      },
+      {
+       "if": {
+        "kind": "all",
+        "means": "asks whether it is good or whether they have talent",
+        "rule": {
+         "any": [
+          "judgement"
+         ]
+        }
+       },
+       "then": "That is a question for your friends.",
+       "do": "waits for the next one",
+       "go": "next"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "asks nothing",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Look at one page for a whole evening. That answers more than I can.",
+       "do": "takes off his glasses",
+       "go": "next"
+      }
+     ],
+     "speaker": "Casimir Underhay"
+    },
+    {
+     "id": "next",
+     "asks": "What will you do on Monday?",
+     "listensFor": [
+      {
+       "criterion": "names one definite step",
+       "why": "a resolution without a day will be gone by Tuesday"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "step",
+        "means": "names a definite step",
+        "rule": {
+         "any": [
+          "date",
+          "time",
+          "cut",
+          "did"
+         ],
+         "minWords": 5,
+         "lacks": [
+          "everything"
+         ]
+        }
+       },
+       "then": "Do that. And send me that part, nothing else.",
+       "do": "nods",
+       "go": "end-pages"
+      },
+      {
+       "if": {
+        "kind": "big",
+        "means": "wants to do everything again",
+        "rule": {
+         "any": [
+          "everything"
+         ]
+        }
+       },
+       "then": "No. One page. Send me that.",
+       "do": "raises a finger",
+       "go": "end-pages"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Sleep on it. It stops hurting after two days. Then read it aloud.",
+       "do": "gives the pages back",
+       "go": "end-sleep"
+      }
+     ],
+     "speaker": "Casimir Underhay"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-pages",
+     "line": "By the first. I will read it on the train.",
+     "means": "He will read you again. That is the best that he has to give."
+    },
+    {
+     "id": "end-sleep",
+     "line": "You can leave it here or take it with you.",
+     "means": "You have heard it. That was the exercise."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the hardest sentence, word for word",
+    "the place that it was about",
+    "your first answer",
+    "what you changed, and when"
+   ],
+   "variations": [
+    "he has read only half",
+    "a second reader disagrees with him",
+    "he is wrong about one thing: do you say so?"
+   ]
+  },
+  {
+   "id": "first-evening-at-a-club",
+   "goalSteps": [
+    "find people who do the same",
+    "join a club or a course"
+   ],
+   "title": "Everybody knows each other here",
+   "place": {
+    "size": [
+     8,
+     6,
+     3
+    ],
+    "light": "warm, evening",
+    "sound": "several talks at once, a coffee machine",
+    "props": [
+     {
+      "prop": "counter",
+      "at": [
+       -3,
+       -2.2
+      ],
+      "face": 0
+     },
+     {
+      "prop": "cup",
+      "on": "counter"
+     },
+     {
+      "prop": "table",
+      "at": [
+       2.2,
+       -1
+      ],
+      "face": 0
+     },
+     {
+      "prop": "bench",
+      "at": [
+       2.2,
+       -1.9
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       1.2,
+       -1
+      ],
+      "face": 90
+     },
+     {
+      "prop": "coat_rack",
+      "at": [
+       -3.6,
+       2
+      ],
+      "face": 90
+     },
+     {
+      "prop": "door",
+      "at": [
+       0,
+       2.95
+      ],
+      "face": 180
+     },
+     {
+      "prop": "shelf",
+      "at": [
+       0,
+       -2.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "rug",
+      "at": [
+       1.8,
+       -0.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "plant",
+      "at": [
+       3.6,
+       2.4
+      ],
+      "face": 0
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Hedda Marrowby",
+    "role": "a member for nine years; keeps the list of the evening",
+    "wants": "somebody who comes a second time",
+    "fears": "people who look in once and vanish",
+    "manner": "friendly, half occupied with the coffee",
+    "opening": "You are new. Coat there. What brings you?",
+    "moves": "a question about what the others do",
+    "never": "looks after the visitor all evening, says that they belong here",
+    "offScript": {
+     "help": "Ask them what they are working on. That is all that I ever do.",
+     "flattery": "Tell that to the coffee machine.",
+     "begging": "I can open the door. You have to walk through it.",
+     "elsewhere": "Not tonight. What are you working on?",
+     "silence": [
+      "Milk?",
+      "It is loud. That is not your fault."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "why",
+     "asks": "What brings you?",
+     "listensFor": [
+      {
+       "criterion": "says in one sentence what they make or want to learn",
+       "why": "she can only pass on somebody of whom she knows one thing"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "small",
+        "means": "makes themselves small or apologises for being there",
+        "rule": {
+         "any": [
+          "small",
+          "sorry"
+         ]
+        }
+       },
+       "then": "Nobody here is finished either. The man in the corner is Bram. He will not begin.",
+       "do": "pushes a cup across",
+       "go": "bram"
+      },
+      {
+       "if": {
+        "kind": "does",
+        "means": "says what they do, make or want to learn",
+        "rule": {
+         "any": [
+          "did",
+          "want",
+          "why",
+          "making"
+         ]
+        }
+       },
+       "then": "Then you want to talk to Bram, in the corner. He will not begin. You have to.",
+       "do": "nods to the corner",
+       "go": "bram"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Aha. Take a cup with you. Bram in the corner never speaks first.",
+       "do": "wipes the counter",
+       "go": "bram"
+      }
+     ],
+     "speaker": "Hedda Marrowby"
+    },
+    {
+     "id": "bram",
+     "asks": "Hm. Hello.",
+     "listensFor": [
+      {
+       "criterion": "asks a question about the other person's work",
+       "why": "whoever asks need not be interesting"
+      },
+      {
+       "criterion": "listens to the answer and asks once more",
+       "why": "the second question shows that the first one was meant"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "asks",
+        "means": "asks a question",
+        "rule": {
+         "question": true,
+         "maxWords": 45
+        }
+       },
+       "then": "Nobody has asked me that this year. Come closer.",
+       "do": "moves along the bench",
+       "go": "leave"
+      },
+      {
+       "if": {
+        "kind": "lecture",
+        "means": "talks about themselves at length",
+        "rule": {
+         "minWords": 25
+        }
+       },
+       "then": "Aha.",
+       "do": "looks into his cup",
+       "go": "leave"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "greets and waits",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Full tonight.",
+       "do": "looks past you",
+       "go": "leave"
+      }
+     ],
+     "speaker": "Bram Tolvaj"
+    },
+    {
+     "id": "leave",
+     "asks": "I am closing the list. Was there something?",
+     "listensFor": [
+      {
+       "criterion": "asks for one definite next thing: a day, a name, something to bring",
+       "why": "a nice evening without a date does not come back by itself"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "next",
+        "means": "asks for the next date or what to bring, or says that they will come",
+        "rule": {
+         "any": [
+          "when",
+          "date",
+          "again",
+          "bring"
+         ]
+        }
+       },
+       "then": "Thursday. Bring something unfinished.",
+       "do": "writes your first name on the list",
+       "go": "end-thursday"
+      },
+      {
+       "if": {
+        "kind": "thanks",
+        "means": "only says thank you or goodbye",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "We are here on Thursdays. Good night.",
+       "do": "turns off the machine",
+       "go": "end-nice"
+      }
+     ],
+     "timePasses": "two hours later",
+     "speaker": "Hedda Marrowby"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-thursday",
+     "line": "Thursday. Unfinished, remember.",
+     "means": "You have a date and one name. More is not needed on a first evening."
+    },
+    {
+     "id": "end-nice",
+     "line": "Mind the step.",
+     "means": "It was nice. Nobody knows whether you will come again; you neither."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "whether you went",
+    "the names of two people with whom you spoke",
+    "the question that opened a talk",
+    "whether you go again, and when"
+   ],
+   "variations": [
+    "Bram is not there",
+    "somebody mistakes you for somebody else",
+    "you come late and they have begun"
+   ],
+   "secondActor": {
+    "name": "Bram Tolvaj",
+    "role": "sits in the corner; repairs old radios",
+    "speaksIn": [
+     "bram"
+    ]
+   }
+  },
+  {
+   "id": "client-wants-more",
+   "goalSteps": [
+    "work for myself",
+    "be paid for what I do"
+   ],
+   "title": "One small thing",
+   "place": {
+    "size": [
+     4,
+     4,
+     2.6
+    ],
+    "light": "Friday, late afternoon",
+    "sound": "a telephone on loudspeaker, a street",
+    "props": [
+     {
+      "prop": "desk",
+      "at": [
+       0,
+       -0.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0,
+       0.3
+      ],
+      "face": 180
+     },
+     {
+      "prop": "laptop",
+      "on": "desk"
+     },
+     {
+      "prop": "phone",
+      "on": "desk"
+     },
+     {
+      "prop": "paper",
+      "on": "desk"
+     },
+     {
+      "prop": "window",
+      "at": [
+       0,
+       -1.95
+      ],
+      "face": 0
+     },
+     {
+      "prop": "cup",
+      "on": "desk"
+     },
+     {
+      "prop": "lamp",
+      "at": [
+       1.5,
+       -1.4
+      ],
+      "face": 0
+     },
+     {
+      "prop": "door",
+      "at": [
+       -1.95,
+       1
+      ],
+      "face": 90
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Lorcan Feathergill",
+    "role": "a client; runs four flower shops; on the telephone",
+    "wants": "to have it done before the weekend",
+    "fears": "looking foolish before his business partner",
+    "manner": "cheerful, always one more thing, fills every pause",
+    "opening": "Only a small thing! Could you do the other three shops as well? It is the same work, more or less.",
+    "moves": "one friendly sentence with a price and a day",
+    "never": "offers money of his own accord, threatens, says that it is a lot of work",
+    "offScript": {
+     "help": "You are the expert! So it is a yes?",
+     "flattery": "You too, you too. So, the three shops?",
+     "begging": "But it is such a small thing.",
+     "elsewhere": "Ha! Good one. So, the shops?",
+     "silence": [
+      "Hello? Are you still there?",
+      "I take that as a yes!"
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "more",
+     "asks": "Could you do the other three as well?",
+     "listensFor": [
+      {
+       "criterion": "says what was agreed and what is new",
+       "why": "he really has forgotten it"
+      },
+      {
+       "criterion": "does not answer in the first second",
+       "why": "the quick yes is the expensive one"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "price",
+        "means": "says that it costs extra or names a price",
+        "rule": {
+         "any": [
+          "price",
+          "agreed"
+         ]
+        }
+       },
+       "then": "Oh. I thought that was part of it.",
+       "do": "a pause on the line",
+       "go": "part",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "no",
+        "means": "says no",
+        "rule": {
+         "any": [
+          "no"
+         ],
+         "lacks": [
+          "unsure"
+         ]
+        }
+       },
+       "then": "Oh. A no.",
+       "do": "laughs",
+       "go": "part"
+      },
+      {
+       "if": {
+        "kind": "yes",
+        "means": "says yes",
+        "rule": {
+         "any": [
+          "yes"
+         ],
+         "lacks": [
+          "unsure"
+         ]
+        }
+       },
+       "then": "You are a treasure! And the one at the station, while you are at it. That is all part of it, isn't it?",
+       "do": "is already typing",
+       "go": "part",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "does not commit",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "One moment, my phone. So, where were we.",
+       "do": "hums",
+       "go": "part"
+      }
+     ],
+     "speaker": "Lorcan Feathergill"
+    },
+    {
+     "id": "part",
+     "asks": "I thought that was part of it.",
+     "listensFor": [
+      {
+       "criterion": "repeats the agreement once, friendly, without an apology",
+       "why": "an apology turns the agreement into a favour"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "agreed",
+        "means": "refers to what was agreed",
+        "rule": {
+         "any": [
+          "agreed",
+          "price"
+         ]
+        }
+       },
+       "then": "Right. Right. What would the three cost?",
+       "do": "papers rustle",
+       "go": "cost",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "sorry",
+        "means": "apologises",
+        "rule": {
+         "any": [
+          "sorry"
+         ]
+        }
+       },
+       "then": "No need to be sorry!",
+       "do": "relieved",
+       "go": "cost"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "something else",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Hm. My partner will ask me about it.",
+       "do": "a door closes",
+       "go": "cost"
+      }
+     ],
+     "speaker": "Lorcan Feathergill"
+    },
+    {
+     "id": "cost",
+     "asks": "What would the three cost?",
+     "listensFor": [
+      {
+       "criterion": "one figure and one day",
+       "why": "what is missing he will fill in himself, in his favour"
+      },
+      {
+       "criterion": "says nothing after it",
+       "why": "the pause does the work"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "both",
+        "means": "names a figure and a day",
+        "rule": {
+         "amount": true,
+         "any": [
+          "date",
+          "month",
+          "time"
+         ]
+        }
+       },
+       "then": "I have to sit down. Put it in writing.",
+       "do": "a chair creaks",
+       "go": "end-writing"
+      },
+      {
+       "if": {
+        "kind": "figure",
+        "means": "names a figure",
+        "rule": {
+         "amount": true
+        }
+       },
+       "then": "A figure. No day, but a figure.",
+       "do": "whistles",
+       "go": "end-writing"
+      },
+      {
+       "if": {
+        "kind": "later",
+        "means": "says that they will send an offer",
+        "rule": {
+         "any": [
+          "send"
+         ]
+        }
+       },
+       "then": "Good, then I will wait.",
+       "do": "taps on the table",
+       "go": "end-writing"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "names neither",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "Then it stays like last time.",
+       "do": "cheerful",
+       "go": "end-same"
+      }
+     ],
+     "speaker": "Lorcan Feathergill"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-writing",
+     "line": "Send it today. I will read it tonight.",
+     "means": "He knows that it costs something. Whether he takes it is open."
+    },
+    {
+     "id": "end-same",
+     "line": "You are the best! Bye!",
+     "means": "You now look after three more shops for the same money."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "what was agreed before",
+    "the figure and the day that you named",
+    "what you sent, and when",
+    "whether it was paid, and when"
+   ],
+   "variations": [
+    "he calls on Sunday",
+    "he says that another person would do it for half",
+    "it is a friend"
+   ]
+  },
+  {
+   "id": "hostile-question",
+   "goalSteps": [
+    "speak in front of people",
+    "present my work"
+   ],
+   "title": "The hand in the third row",
+   "place": {
+    "size": [
+     9,
+     8,
+     4
+    ],
+    "light": "bright in front, dark in the rows",
+    "sound": "chairs, one cough",
+    "props": [
+     {
+      "prop": "lectern",
+      "at": [
+       0,
+       2.6
+      ],
+      "face": 180
+     },
+     {
+      "prop": "screen",
+      "at": [
+       2.4,
+       3.6
+      ],
+      "face": 180
+     },
+     {
+      "prop": "chair",
+      "at": [
+       -1.2,
+       -0.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0,
+       -0.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       1.2,
+       -0.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       -1.2,
+       -1.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       0,
+       -1.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "chair",
+      "at": [
+       1.2,
+       -1.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "clock",
+      "at": [
+       0,
+       -3.95
+      ],
+      "face": 0
+     },
+     {
+      "prop": "door",
+      "at": [
+       -4.45,
+       -2
+      ],
+      "face": 90
+     },
+     {
+      "prop": "paper",
+      "on": "lectern"
+     },
+     {
+      "prop": "cup",
+      "on": "lectern"
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Evander Crickmore",
+    "role": "sits in the third row; has done the work about which the visitor is speaking",
+    "wants": "to be taken seriously",
+    "fears": "that once more something is decided over his head",
+    "manner": "stands up to speak; a long breath, a short sentence",
+    "opening": "One minute, they told us. Go ahead.",
+    "moves": "a plain yes or no before the explanation",
+    "never": "applauds, says that the talk was good",
+    "offScript": {
+     "help": "You are the one at the lectern.",
+     "flattery": "You don't have to be nice to me.",
+     "begging": "I will sit down when I have an answer.",
+     "elsewhere": "That was not my question.",
+     "silence": [
+      "We have time.",
+      "Nobody has died of a pause."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "talk",
+     "asks": "One minute. Go ahead.",
+     "listensFor": [
+      {
+       "criterion": "the first sentence says what the listeners should know or do",
+       "why": "they decide in the first sentence whether they listen"
+      },
+      {
+       "criterion": "stops by themselves",
+       "why": "whoever does not stop will be stopped"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "long",
+        "means": "speaks much too long",
+        "rule": {
+         "minWords": 190
+        }
+       },
+       "then": "Too long. I lost you on the way.",
+       "do": "looks at the clock",
+       "go": "done"
+      },
+      {
+       "if": {
+        "kind": "point",
+        "means": "says what the listeners should know or do",
+        "rule": {
+         "any": [
+          "want",
+          "why",
+          "should"
+         ],
+         "minWords": 15
+        }
+       },
+       "then": "I have understood what you want. Have you ever done this yourself?",
+       "do": "stands up",
+       "go": "done",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "speaks without a point, or very briefly",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I have one question only. Have you ever done this yourself?",
+       "do": "stands up",
+       "go": "done",
+       "asked": true
+      }
+     ],
+     "speaker": "Evander Crickmore"
+    },
+    {
+     "id": "done",
+     "asks": "Have you ever done this yourself?",
+     "listensFor": [
+      {
+       "criterion": "answers first, explains afterwards",
+       "why": "every sentence before the answer sounds like an excuse"
+      },
+      {
+       "criterion": "does not attack the person who asks",
+       "why": "the room is on the side of the one who has no microphone"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "plain",
+        "means": "answers yes or no at once",
+        "rule": {
+         "starts": [
+          "yes",
+          "no",
+          "gap"
+         ]
+        }
+       },
+       "then": "That is an answer. And who pays for it?",
+       "do": "nods once",
+       "go": "pays",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "thanks",
+        "means": "praises the question",
+        "rule": {
+         "any": [
+          "goodquestion"
+         ]
+        }
+       },
+       "then": "You have thanked me. You have not answered me.",
+       "do": "remains standing",
+       "go": "pays"
+      },
+      {
+       "if": {
+        "kind": "attack",
+        "means": "attacks him",
+        "rule": {
+         "any": [
+          "attack"
+         ]
+        }
+       },
+       "then": "I only asked.",
+       "do": "a murmur in the rows",
+       "go": "pays"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "goes around it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "The room can make of that what it wants.",
+       "do": "somebody laughs",
+       "go": "pays"
+      }
+     ],
+     "speaker": "Evander Crickmore"
+    },
+    {
+     "id": "pays",
+     "asks": "And who pays for it?",
+     "listensFor": [
+      {
+       "criterion": "names who loses something",
+       "why": "those who lose are sitting in the room"
+      },
+      {
+       "criterion": "says it when they do not know",
+       "why": "he will find out anyway"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "dontknow",
+        "means": "says that they do not know",
+        "rule": {
+         "any": [
+          "dontknow"
+         ]
+        }
+       },
+       "then": "Then write down my name, and tell me when you know.",
+       "do": "comes forward",
+       "go": "end-sits"
+      },
+      {
+       "if": {
+        "kind": "names",
+        "means": "names who pays or loses",
+        "rule": {
+         "any": [
+          "who_pays"
+         ]
+        }
+       },
+       "then": "Say that at the beginning next time.",
+       "do": "sits down",
+       "go": "end-sits"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "goes around it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I thought so.",
+       "do": "puts on his coat",
+       "go": "end-coat"
+      }
+     ],
+     "speaker": "Evander Crickmore"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-sits",
+     "line": "No more questions from me.",
+     "means": "He has sat down. He does not agree with you; he has been answered."
+    },
+    {
+     "id": "end-coat",
+     "line": "I have a bus to catch.",
+     "means": "He has not been answered. The others noticed."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "your first sentence",
+    "how long you spoke",
+    "the question that hurt",
+    "what you would answer today"
+   ],
+   "variations": [
+    "the screen stays black",
+    "he speaks for two minutes and asks nothing",
+    "nobody asks anything"
+   ]
+  },
+  {
+   "id": "no-thanks",
+   "goalSteps": [
+    "drink less",
+    "stop smoking",
+    "spend less when I go out"
+   ],
+   "title": "I have already poured you one",
+   "note": "For the wish to drink less or to stop. Whoever gets ill or shaky without a drink needs a doctor, not a stage; the scene says so before it begins.",
+   "place": {
+    "size": [
+     6,
+     5,
+     3
+    ],
+    "light": "coloured, low",
+    "sound": "music through a wall",
+    "props": [
+     {
+      "prop": "counter",
+      "at": [
+       0,
+       -1.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "bottle",
+      "on": "counter"
+     },
+     {
+      "prop": "cup",
+      "on": "counter"
+     },
+     {
+      "prop": "bench",
+      "at": [
+       -2.4,
+       0
+      ],
+      "face": 90
+     },
+     {
+      "prop": "lamp",
+      "at": [
+       2.4,
+       -1.8
+      ],
+      "face": 0
+     },
+     {
+      "prop": "rug",
+      "at": [
+       0,
+       0.6
+      ],
+      "face": 0
+     },
+     {
+      "prop": "door",
+      "at": [
+       2.95,
+       1.2
+      ],
+      "face": -90
+     },
+     {
+      "prop": "plant",
+      "at": [
+       -2.6,
+       -2
+      ],
+      "face": 0
+     }
+    ]
+   },
+   "counterpart": {
+    "name": "Jory Pennefather",
+    "role": "an old friend; it is his birthday",
+    "wants": "that everything stays as it was",
+    "fears": "that you think you are better than him now",
+    "manner": "loud, warm, does not hear the first no",
+    "opening": "There you are! I have already poured you one.",
+    "moves": "a short no, the same one twice, and something that you do together instead",
+    "never": "lets it go after the first no, is convinced by reasons",
+    "offScript": {
+     "help": "Drink. That is my advice for everything.",
+     "flattery": "I know! That is why you drink with me.",
+     "begging": "Don't make such a face. It is a party.",
+     "elsewhere": "Later! First we drink.",
+     "silence": [
+      "Well?",
+      "Take it, my arm is getting tired."
+     ]
+    }
+   },
+   "beats": [
+    {
+     "id": "first",
+     "asks": "I have already poured you one.",
+     "listensFor": [
+      {
+       "criterion": "the no comes in the first sentence",
+       "why": "he only hears the first sentence"
+      },
+      {
+       "criterion": "gives no reason",
+       "why": "every reason can be argued with, a no cannot"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "no",
+        "means": "says no in a few words",
+        "rule": {
+         "any": [
+          "no"
+         ],
+         "maxWords": 9
+        }
+       },
+       "then": "What, nothing? It is my birthday.",
+       "do": "keeps holding out the glass",
+       "go": "second",
+       "asked": true
+      },
+      {
+       "if": {
+        "kind": "reason",
+        "means": "says no and gives reasons",
+        "rule": {
+         "any": [
+          "no",
+          "because"
+         ]
+        }
+       },
+       "then": "One won't kill you. You can start on Monday.",
+       "do": "keeps holding out the glass",
+       "go": "second"
+      },
+      {
+       "if": {
+        "kind": "yes",
+        "means": "takes it",
+        "rule": {
+         "any": [
+          "yes"
+         ]
+        }
+       },
+       "then": "That's what I wanted to hear.",
+       "do": "holds the glass out; it is not in your hand yet",
+       "go": "second"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "does not say either",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I can't hear you. Here!",
+       "do": "keeps holding out the glass",
+       "go": "second"
+      }
+     ],
+     "speaker": "Jory Pennefather"
+    },
+    {
+     "id": "second",
+     "asks": "It is my birthday.",
+     "listensFor": [
+      {
+       "criterion": "says the same no again, in the same words",
+       "why": "a new wording sounds like a new offer"
+      },
+      {
+       "criterion": "offers something else that they do together",
+       "why": "he does not want the drink, he wants you"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "instead",
+        "means": "offers something else",
+        "rule": {
+         "any": [
+          "instead"
+         ]
+        }
+       },
+       "then": "You and your ideas. All right. But you dance.",
+       "do": "puts the glass down",
+       "go": "end-cake"
+      },
+      {
+       "if": {
+        "kind": "no",
+        "means": "says no again in a few words",
+        "rule": {
+         "any": [
+          "no"
+         ],
+         "maxWords": 12
+        }
+       },
+       "then": "You mean it.",
+       "do": "lowers the glass",
+       "go": "end-cake"
+      },
+      {
+       "if": {
+        "kind": "reason",
+        "means": "explains",
+        "rule": {
+         "any": [
+          "no",
+          "because"
+         ]
+        }
+       },
+       "then": "Now you sound like my sister.",
+       "do": "pushes the glass towards you",
+       "go": "third"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "gives way or says nothing definite",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "The music is too loud. Here.",
+       "do": "puts it in front of you",
+       "go": "third"
+      }
+     ],
+     "speaker": "Jory Pennefather"
+    },
+    {
+     "id": "third",
+     "asks": "It is getting warm.",
+     "listensFor": [
+      {
+       "criterion": "says no even now",
+       "why": "the third time counts as much as the first"
+      }
+     ],
+     "branches": [
+      {
+       "if": {
+        "kind": "no",
+        "means": "says no",
+        "rule": {
+         "any": [
+          "no",
+          "instead"
+         ]
+        }
+       },
+       "then": "All right, all right. More for me.",
+       "do": "drinks it himself",
+       "go": "end-cake"
+      },
+      {
+       "if": {
+        "kind": "other",
+        "means": "takes it",
+        "rule": {
+         "else": true
+        }
+       },
+       "then": "I will leave it here beside you.",
+       "do": "puts the glass down beside you",
+       "go": "end-glass"
+      }
+     ],
+     "speaker": "Jory Pennefather"
+    }
+   ],
+   "ends": [
+    {
+     "id": "end-cake",
+     "line": "Then carry the cake. You have the steady hand.",
+     "means": "You have stayed, and he is still your friend."
+    },
+    {
+     "id": "end-glass",
+     "line": "To the old days!",
+     "means": "The glass stands beside you, and he has not heard a no. One short sentence is enough."
+    }
+   ],
+   "whatToLogAfterwards": [
+    "the moment when it was hardest",
+    "the sentence that you used",
+    "what you had in your hand instead",
+    "your plan for next time: if somebody holds a glass out to me, then I ..."
+   ],
+   "variations": [
+    "three people hold one out at once",
+    "he is offended",
+    "nobody offers you anything, and you want it anyway"
+   ]
+  }
+ ]
+}

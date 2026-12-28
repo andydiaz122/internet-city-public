@@ -1,0 +1,3969 @@
+{
+ "measuredAt": "2026-12-23T17:13:45+00:00",
+ "how": "Each address was asked once with a neutral program name; bodies were read in memory and not stored. sizeKB is the size on the wire (packed). items is what the answer held. sample names fields only.",
+ "cost": {
+  "shelves": 100,
+  "hosts": 73,
+  "oneRoundKB": 6385,
+  "dayAtThisRefreshMB": 29.3,
+  "requestsPerDay": 1050,
+  "dayWhenEachIsReadOnceMB": 6.2,
+  "per1000HomesPerDayGB": 28.6,
+  "per1000HomesRequestsPerDay": 1050000,
+  "note": "upper bound: no 304 answers counted. Measured sizes on the wire, 23 Dec 2026, one reading each."
+ },
+ "countByTopic": {
+  "software": 11,
+  "general": 6,
+  "projects": 6,
+  "games": 5,
+  "economics": 5,
+  "careers": 5,
+  "books": 5,
+  "space": 4,
+  "science": 3,
+  "history": 3,
+  "art": 3,
+  "security": 3,
+  "mathematics": 3,
+  "research": 3,
+  "law": 3,
+  "philosophy": 3,
+  "journalism": 3,
+  "film": 3,
+  "startups": 2,
+  "biology": 2,
+  "music": 2,
+  "cooking": 2,
+  "sport": 2,
+  "design": 2,
+  "weblogs": 2,
+  "videos": 2,
+  "podcasts": 1,
+  "culture": 1,
+  "engineering": 1,
+  "humanities": 1,
+  "climate": 1,
+  "data": 1,
+  "medicine": 1
+ },
+ "makersShelves": 39,
+ "shelves": [
+  {
+   "id": "bluesky-whats-hot",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3Az72i7hdynmk6r22z27h6tvur%2Fapp.bsky.feed.generator%2Fwhats-hot&limit=50",
+   "topic": "general",
+   "kind": "posts",
+   "sizeKB": 29.3,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "feedContext",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri",
+     "reqId"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-science",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3Ajfhpnnst6flqway4eaeqzj2a%2Fapp.bsky.feed.generator%2Ffor-science&limit=50",
+   "topic": "science",
+   "kind": "posts",
+   "sizeKB": 37.1,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "opThreadPostCount",
+     "opThreadPostIndex",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-astronomy",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3Ajcoy7v3a2t4rcfdh6i4kza25%2Fapp.bsky.feed.generator%2Fastro&limit=50",
+   "topic": "space",
+   "kind": "posts",
+   "sizeKB": 37.8,
+   "items": 49,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "opThreadPostCount",
+     "opThreadPostIndex",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-gamedev",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3A4jrld6fwpnwqehtce56qshzv%2Fapp.bsky.feed.generator%2Fgame-dev&limit=50",
+   "topic": "games",
+   "kind": "posts",
+   "sizeKB": 37.0,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "feedContext",
+     "opThreadPostCount",
+     "opThreadPostIndex",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri",
+     "reply.parent",
+     "reply.root",
+     "reqId"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-econsky",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3Ayw3qqfa7hrhmwbc6wyrq5u7f%2Fapp.bsky.feed.generator%2Faaabqfmu2zuck&limit=50",
+   "topic": "economics",
+   "kind": "posts",
+   "sizeKB": 29.3,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "opThreadPostCount",
+     "opThreadPostIndex",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-history",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3A6brknehpd7ecbvd56ko6mhlm%2Fapp.bsky.feed.generator%2Faaaby3zazwhrq&limit=50",
+   "topic": "history",
+   "kind": "posts",
+   "sizeKB": 32.9,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-indie-dev",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3Axcariuurag22domm7jgn4goj%2Fapp.bsky.feed.generator%2Ftech-vibes&limit=50",
+   "topic": "software",
+   "kind": "posts",
+   "sizeKB": 33.6,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "opThreadPostCount",
+     "opThreadPostIndex",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.editedAt",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-art-new",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=at%3A%2F%2Fdid%3Aplc%3Ay7crv2yh74s7qhmtx3mvbgv5%2Fapp.bsky.feed.generator%2Fart-new&limit=50",
+   "topic": "art",
+   "kind": "posts",
+   "sizeKB": 29.6,
+   "items": 50,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "feedContext",
+     "post.author",
+     "post.bookmarkCount",
+     "post.cid",
+     "post.embed",
+     "post.indexedAt",
+     "post.labels",
+     "post.likeCount",
+     "post.quoteCount",
+     "post.record",
+     "post.replyCount",
+     "post.repostCount",
+     "post.uri",
+     "reqId"
+    ]
+   }
+  },
+  {
+   "id": "bluesky-trending",
+   "address": "https://public.api.bsky.app/xrpc/app.bsky.unspecced.getTrendingTopics?limit=25",
+   "topic": "general",
+   "kind": "topics",
+   "sizeKB": 2.5,
+   "items": 25,
+   "refresh": "every 0.5 h (server cache 30 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; posts belong to their authors (Bluesky terms, section 3, read); a service must be able to delete on request (developer guidelines, read); show name, date and link, keep at most a day",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "description",
+     "displayName",
+     "link",
+     "topic"
+    ]
+   }
+  },
+  {
+   "id": "hn-front-page",
+   "address": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=50",
+   "topic": "software",
+   "kind": "links",
+   "sizeKB": 34.4,
+   "items": 30,
+   "refresh": "every 1 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; terms of this search service: unknown, not read; link to the discussion",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "_highlightResult.author",
+     "_highlightResult.story_text",
+     "_highlightResult.title",
+     "_highlightResult.url",
+     "_tags",
+     "author",
+     "children",
+     "created_at",
+     "created_at_i",
+     "num_comments",
+     "objectID",
+     "points",
+     "story_id",
+     "story_text",
+     "title",
+     "updated_at",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "hn-show",
+   "address": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=100&numericFilters=points%3E3",
+   "topic": "projects",
+   "kind": "projects",
+   "sizeKB": 178.6,
+   "items": 100,
+   "refresh": "every 6 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; terms of this search service: unknown, not read; link to the discussion",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "_highlightResult.author",
+     "_highlightResult.story_text",
+     "_highlightResult.title",
+     "_highlightResult.url",
+     "_tags",
+     "author",
+     "children",
+     "created_at",
+     "created_at_i",
+     "num_comments",
+     "objectID",
+     "points",
+     "story_id",
+     "story_text",
+     "title",
+     "updated_at",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "hn-launch",
+   "address": "https://hn.algolia.com/api/v1/search_by_date?tags=launch_hn&hitsPerPage=30",
+   "topic": "startups",
+   "kind": "projects",
+   "sizeKB": 318.8,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; terms of this search service: unknown, not read; link to the discussion",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "_highlightResult.author",
+     "_highlightResult.story_text",
+     "_highlightResult.title",
+     "_highlightResult.url",
+     "_tags",
+     "author",
+     "children",
+     "created_at",
+     "created_at_i",
+     "num_comments",
+     "objectID",
+     "points",
+     "story_id",
+     "story_text",
+     "title",
+     "updated_at",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "hn-who-is-hiring",
+   "address": "https://hn.algolia.com/api/v1/search_by_date?tags=story,author_whoishiring&hitsPerPage=9",
+   "topic": "careers",
+   "kind": "links",
+   "sizeKB": 66.5,
+   "items": 9,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; terms of this search service: unknown, not read; link to the discussion",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "_highlightResult.author",
+     "_highlightResult.story_text",
+     "_highlightResult.title",
+     "_tags",
+     "author",
+     "children",
+     "created_at",
+     "created_at_i",
+     "num_comments",
+     "objectID",
+     "points",
+     "story_id",
+     "story_text",
+     "title",
+     "updated_at"
+    ]
+   }
+  },
+  {
+   "id": "hn-firebase-show",
+   "address": "https://hacker-news.firebaseio.com/v0/showstories.json",
+   "topic": "projects",
+   "kind": "numbers of posts",
+   "sizeKB": 1.3,
+   "items": 145,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; documentation under MIT licence, says there is no rate limit at present (read); needs one more request per item",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "(numbers only)"
+    ]
+   }
+  },
+  {
+   "id": "mastodon-social-links",
+   "address": "https://mastodon.social/api/v1/trends/links?limit=20",
+   "topic": "general",
+   "kind": "links",
+   "sizeKB": 7.5,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "author_name",
+     "author_url",
+     "authors[]",
+     "blurhash",
+     "description",
+     "embed_url",
+     "height",
+     "history[]",
+     "html",
+     "image",
+     "image_description",
+     "language",
+     "provider_name",
+     "provider_url",
+     "published_at",
+     "title",
+     "type",
+     "url",
+     "width"
+    ]
+   }
+  },
+  {
+   "id": "mastodon-social-posts",
+   "address": "https://mastodon.social/api/v1/trends/statuses?limit=40",
+   "topic": "general",
+   "kind": "posts",
+   "sizeKB": 38.0,
+   "items": 40,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.noindex",
+     "account.note",
+     "account.roles",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri"
+    ]
+   }
+  },
+  {
+   "id": "mastodon-social-tags",
+   "address": "https://mastodon.social/api/v1/trends/tags?limit=20",
+   "topic": "general",
+   "kind": "topics",
+   "sizeKB": 1.1,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "history[]",
+     "id",
+     "name",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "fosstodon-posts",
+   "address": "https://fosstodon.org/api/v1/trends/statuses?limit=20",
+   "topic": "software",
+   "kind": "posts",
+   "sizeKB": 21.1,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.email_subscriptions",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.noindex",
+     "account.note",
+     "account.roles",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count"
+    ]
+   }
+  },
+  {
+   "id": "infosec-exchange-posts",
+   "address": "https://infosec.exchange/api/v1/trends/statuses?limit=20",
+   "topic": "security",
+   "kind": "posts",
+   "sizeKB": 20.4,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.noindex",
+     "account.note",
+     "account.roles",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri"
+    ]
+   }
+  },
+  {
+   "id": "fediscience-posts",
+   "address": "https://fediscience.org/api/v1/trends/statuses?limit=20",
+   "topic": "science",
+   "kind": "posts",
+   "sizeKB": 23.2,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.email_subscriptions",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.note",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri",
+     "account.url"
+    ]
+   }
+  },
+  {
+   "id": "mastodon-art-posts",
+   "address": "https://mastodon.art/api/v1/trends/statuses?limit=20",
+   "topic": "art",
+   "kind": "posts",
+   "sizeKB": 8.0,
+   "items": 8,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.noindex",
+     "account.note",
+     "account.roles",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri"
+    ]
+   }
+  },
+  {
+   "id": "gamedev-place-posts",
+   "address": "https://mastodon.gamedev.place/api/v1/trends/statuses?limit=20",
+   "topic": "games",
+   "kind": "posts",
+   "sizeKB": 20.5,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.noindex",
+     "account.note",
+     "account.roles",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri"
+    ]
+   }
+  },
+  {
+   "id": "hachyderm-posts",
+   "address": "https://hachyderm.io/api/v1/trends/statuses?limit=20",
+   "topic": "software",
+   "kind": "posts",
+   "sizeKB": 21.2,
+   "items": 20,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.note",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri",
+     "account.url",
+     "account.username"
+    ]
+   }
+  },
+  {
+   "id": "screenshotsaturday",
+   "address": "https://mastodon.gamedev.place/api/v1/timelines/tag/screenshotsaturday?limit=40",
+   "topic": "games",
+   "kind": "posts",
+   "sizeKB": 33.0,
+   "items": 40,
+   "refresh": "every 0.5 h (server cache 15 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; Mastodon server interface, 300 requests per 5 minutes in the headers; posts belong to their authors; obey noindex, discoverable, indexable; rules of this server not read",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "account.acct",
+     "account.avatar",
+     "account.avatar_description",
+     "account.avatar_static",
+     "account.bot",
+     "account.created_at",
+     "account.discoverable",
+     "account.display_name",
+     "account.emojis",
+     "account.feature_approval",
+     "account.fields",
+     "account.followers_count",
+     "account.following_count",
+     "account.group",
+     "account.header",
+     "account.header_description",
+     "account.header_static",
+     "account.hide_collections",
+     "account.id",
+     "account.indexable",
+     "account.last_status_at",
+     "account.locked",
+     "account.noindex",
+     "account.note",
+     "account.roles",
+     "account.show_featured",
+     "account.show_media",
+     "account.show_media_replies",
+     "account.statuses_count",
+     "account.uri"
+    ]
+   }
+  },
+  {
+   "id": "dev-top-week",
+   "address": "https://dev.to/api/articles?per_page=30&top=7",
+   "topic": "software",
+   "kind": "articles",
+   "sizeKB": 11.2,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; DEV terms (read): viewing for personal, non-commercial use, no mirror on another server: fine at home, not in a shared copy run by a world",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "ai_disclosure_label",
+     "ai_disclosure_level",
+     "canonical_url",
+     "collection_id",
+     "comments_count",
+     "cover_image",
+     "created_at",
+     "crossposted_at",
+     "description",
+     "edited_at",
+     "flare_tag.bg_color_hex",
+     "flare_tag.name",
+     "flare_tag.text_color_hex",
+     "id",
+     "language",
+     "last_comment_at",
+     "organization.name",
+     "organization.profile_image",
+     "organization.profile_image_90",
+     "organization.slug",
+     "organization.username",
+     "path",
+     "positive_reactions_count",
+     "public_reactions_count",
+     "published_at",
+     "published_timestamp",
+     "readable_publish_date",
+     "reading_time_minutes",
+     "slug",
+     "social_image"
+    ]
+   }
+  },
+  {
+   "id": "dev-showdev",
+   "address": "https://dev.to/api/articles?per_page=30&tag=showdev&top=30",
+   "topic": "projects",
+   "kind": "projects",
+   "sizeKB": 11.0,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; DEV terms (read): viewing for personal, non-commercial use, no mirror on another server: fine at home, not in a shared copy run by a world",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "ai_disclosure_label",
+     "ai_disclosure_level",
+     "canonical_url",
+     "collection_id",
+     "comments_count",
+     "cover_image",
+     "created_at",
+     "crossposted_at",
+     "description",
+     "edited_at",
+     "flare_tag.bg_color_hex",
+     "flare_tag.name",
+     "flare_tag.text_color_hex",
+     "id",
+     "language",
+     "last_comment_at",
+     "organization.name",
+     "organization.profile_image",
+     "organization.profile_image_90",
+     "organization.slug",
+     "organization.username",
+     "path",
+     "positive_reactions_count",
+     "public_reactions_count",
+     "published_at",
+     "published_timestamp",
+     "readable_publish_date",
+     "reading_time_minutes",
+     "slug",
+     "social_image"
+    ]
+   }
+  },
+  {
+   "id": "dev-career",
+   "address": "https://dev.to/api/articles?per_page=30&tag=career&top=30",
+   "topic": "careers",
+   "kind": "articles",
+   "sizeKB": 10.7,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; DEV terms (read): viewing for personal, non-commercial use, no mirror on another server: fine at home, not in a shared copy run by a world",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "ai_disclosure_label",
+     "ai_disclosure_level",
+     "canonical_url",
+     "collection_id",
+     "comments_count",
+     "cover_image",
+     "created_at",
+     "crossposted_at",
+     "description",
+     "edited_at",
+     "flare_tag.bg_color_hex",
+     "flare_tag.name",
+     "flare_tag.text_color_hex",
+     "id",
+     "language",
+     "last_comment_at",
+     "organization.name",
+     "organization.profile_image",
+     "organization.profile_image_90",
+     "organization.slug",
+     "organization.username",
+     "path",
+     "positive_reactions_count",
+     "public_reactions_count",
+     "published_at",
+     "published_timestamp",
+     "readable_publish_date",
+     "reading_time_minutes",
+     "slug",
+     "social_image"
+    ]
+   }
+  },
+  {
+   "id": "github-new-repos",
+   "address": "https://api.github.com/search/repositories?q=created:%3E2026-12-16&sort=stars&order=desc&per_page=50",
+   "topic": "projects",
+   "kind": "projects",
+   "sizeKB": 31.3,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; 60 requests an hour and 10 searches a minute without a key (measured headers); acceptable use policy read: no spam, no sale of personal data",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "allow_forking",
+     "archive_url",
+     "archived",
+     "assignees_url",
+     "blobs_url",
+     "branches_url",
+     "clone_url",
+     "collaborators_url",
+     "comments_url",
+     "commits_url",
+     "compare_url",
+     "contents_url",
+     "contributors_url",
+     "created_at",
+     "default_branch",
+     "deployments_url",
+     "description",
+     "disabled",
+     "downloads_url",
+     "events_url",
+     "fork",
+     "forks",
+     "forks_count",
+     "forks_url",
+     "full_name",
+     "git_commits_url",
+     "git_refs_url",
+     "git_tags_url",
+     "git_url",
+     "has_discussions"
+    ]
+   }
+  },
+  {
+   "id": "arxiv-math-ho",
+   "address": "https://rss.arxiv.org/rss/math.HO",
+   "topic": "mathematics",
+   "kind": "papers",
+   "sizeKB": 2.3,
+   "items": 1,
+   "refresh": "every 24 h (server cache 81875 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; arXiv API terms (read): titles, authors and abstracts data are CC0; at most one request every 3 seconds and one connection; the papers themselves keep their own licence",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "announce_type",
+     "category",
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "rights",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "arxiv-astro-ep",
+   "address": "https://rss.arxiv.org/rss/astro-ph.EP",
+   "topic": "space",
+   "kind": "papers",
+   "sizeKB": 69.4,
+   "items": 30,
+   "refresh": "every 24 h (server cache 81872 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; arXiv API terms (read): titles, authors and abstracts data are CC0; at most one request every 3 seconds and one connection; the papers themselves keep their own licence",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "announce_type",
+     "category",
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "rights",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "arxiv-econ-gn",
+   "address": "https://rss.arxiv.org/rss/econ.GN",
+   "topic": "economics",
+   "kind": "papers",
+   "sizeKB": 24.6,
+   "items": 11,
+   "refresh": "every 24 h (server cache 81865 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; arXiv API terms (read): titles, authors and abstracts data are CC0; at most one request every 3 seconds and one connection; the papers themselves keep their own licence",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "announce_type",
+     "category",
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "rights",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "arxiv-q-bio-nc",
+   "address": "https://rss.arxiv.org/rss/q-bio.NC",
+   "topic": "biology",
+   "kind": "papers",
+   "sizeKB": 43.8,
+   "items": 20,
+   "refresh": "every 24 h (server cache 81861 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; arXiv API terms (read): titles, authors and abstracts data are CC0; at most one request every 3 seconds and one connection; the papers themselves keep their own licence",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "announce_type",
+     "category",
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "rights",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "arxiv-cs-ai",
+   "address": "https://rss.arxiv.org/rss/cs.AI",
+   "topic": "software",
+   "kind": "papers",
+   "sizeKB": 1040.7,
+   "items": 492,
+   "refresh": "every 24 h (server cache 81874 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; arXiv API terms (read): titles, authors and abstracts data are CC0; at most one request every 3 seconds and one connection; the papers themselves keep their own licence",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "announce_type",
+     "category",
+     "creator",
+     "description",
+     "guid",
+     "journal_reference",
+     "link",
+     "pubDate",
+     "rights",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "biorxiv-neuroscience",
+   "address": "https://connect.biorxiv.org/biorxiv_xml.php?subject=neuroscience",
+   "topic": "biology",
+   "kind": "papers",
+   "sizeKB": 75.2,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "creator",
+     "date",
+     "description",
+     "identifier",
+     "link",
+     "publicationDate",
+     "publisher",
+     "section",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "wikimedia-featured",
+   "address": "https://api.wikimedia.org/feed/v1/wikipedia/en/featured/2026/12/22",
+   "topic": "general",
+   "kind": "articles",
+   "sizeKB": 43.0,
+   "items": 41,
+   "refresh": "every 24 h (server cache 60 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; text CC BY-SA 4.0 (Wikimedia terms, read): credit and link; pictures have their own licence; the user-agent policy (read) asks for a contact: give the web address of the public repository, never a personal mail address",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "content_urls.desktop",
+     "content_urls.mobile",
+     "description",
+     "description_source",
+     "dir",
+     "displaytitle",
+     "extract",
+     "extract_html",
+     "lang",
+     "namespace.id",
+     "namespace.text",
+     "normalizedtitle",
+     "originalimage.height",
+     "originalimage.source",
+     "originalimage.width",
+     "pageid",
+     "rank",
+     "revision",
+     "thumbnail.height",
+     "thumbnail.source",
+     "thumbnail.width",
+     "tid",
+     "timestamp",
+     "title",
+     "titles.canonical",
+     "titles.display",
+     "titles.normalized",
+     "type",
+     "view_history[]",
+     "views"
+    ]
+   }
+  },
+  {
+   "id": "podcast-npr-planet-money",
+   "address": "https://feeds.npr.org/510289/podcast.xml",
+   "topic": "economics",
+   "kind": "podcast episodes",
+   "sizeKB": 293.1,
+   "items": 355,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; notice in the feed: Copyright 2015-2026 NPR - For Personal Use Only - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "block",
+     "description",
+     "duration",
+     "enclosure@length/type/url",
+     "encoded",
+     "episodeType",
+     "explicit",
+     "guid",
+     "image@href",
+     "link",
+     "pubDate",
+     "thumbnail@height/url/width",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "podcast-talk-python",
+   "address": "https://talkpython.fm/episodes/rss",
+   "topic": "software",
+   "kind": "podcast episodes",
+   "sizeKB": 192.6,
+   "items": 573,
+   "refresh": "every 24 h (feed says ttl 60 min; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright 2015-2026 - so title, short extract, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "author",
+     "category",
+     "description",
+     "duration",
+     "enclosure@length/type/url",
+     "episode",
+     "explicit",
+     "guid",
+     "image@href",
+     "keywords",
+     "link",
+     "pubDate",
+     "subtitle",
+     "summary",
+     "title",
+     "transcript@type/url"
+    ]
+   }
+  },
+  {
+   "id": "apple-top-podcasts",
+   "address": "https://rss.marketingtools.apple.com/api/v2/us/podcasts/top/50/podcasts.json",
+   "topic": "podcasts",
+   "kind": "podcasts",
+   "sizeKB": 24.3,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "artistName",
+     "artworkUrl100",
+     "contentAdvisoryRating",
+     "genres[]",
+     "id",
+     "kind",
+     "name",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "apple-top-albums",
+   "address": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/50/albums.json",
+   "topic": "music",
+   "kind": "albums",
+   "sizeKB": 32.3,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "artistId",
+     "artistName",
+     "artistUrl",
+     "artworkUrl100",
+     "contentAdvisoryRating",
+     "genres[]",
+     "id",
+     "kind",
+     "name",
+     "releaseDate",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "apple-top-books",
+   "address": "https://rss.marketingtools.apple.com/api/v2/us/books/top-free/50/books.json",
+   "topic": "books",
+   "kind": "books",
+   "sizeKB": 42.4,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "artistId",
+     "artistName",
+     "artistUrl",
+     "artworkUrl100",
+     "contentAdvisoryRating",
+     "genres[]",
+     "id",
+     "kind",
+     "name",
+     "releaseDate",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "crossref-new-articles",
+   "address": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2026-12-01,until-pub-date:2026-12-23&sort=is-referenced-by-count&order=desc&rows=50&select=DOI,title,author,container-title,published,URL",
+   "topic": "research",
+   "kind": "papers",
+   "sizeKB": 12.4,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; no sign-up, almost none of the metadata is under copyright, abstracts may be (read); public pool: 1 query a second, 1 at a time; the faster pool asks for a mail address, which the city must not send",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "DOI",
+     "URL",
+     "author[]",
+     "container-title",
+     "published.date-parts",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "openalex-new-works",
+   "address": "https://api.openalex.org/works?filter=from_publication_date:2026-12-01,type:article&sort=cited_by_count:desc&per-page=50&select=id,doi,title,publication_date,topics",
+   "topic": "research",
+   "kind": "papers",
+   "sizeKB": 8.9,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; without a key: terms unknown, not read closely; do not rely on it",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "doi",
+     "id",
+     "publication_date",
+     "title",
+     "topics[]"
+    ]
+   }
+  },
+  {
+   "id": "stackexchange-cooking",
+   "address": "https://api.stackexchange.com/2.3/questions?order=desc&sort=hot&pagesize=30&site=cooking",
+   "topic": "cooking",
+   "kind": "questions",
+   "sizeKB": 5.1,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; every item names its licence in content_license: show author, link and licence; never the same question more than once a minute, obey the backoff field (documentation, read)",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "answer_count",
+     "content_license",
+     "creation_date",
+     "is_answered",
+     "last_activity_date",
+     "last_edit_date",
+     "link",
+     "owner.account_id",
+     "owner.display_name",
+     "owner.link",
+     "owner.profile_image",
+     "owner.reputation",
+     "owner.user_id",
+     "owner.user_type",
+     "question_id",
+     "score",
+     "tags",
+     "title",
+     "view_count"
+    ]
+   }
+  },
+  {
+   "id": "stackexchange-law",
+   "address": "https://api.stackexchange.com/2.3/questions?order=desc&sort=hot&pagesize=30&site=law",
+   "topic": "law",
+   "kind": "questions",
+   "sizeKB": 5.9,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; every item names its licence in content_license: show author, link and licence; never the same question more than once a minute, obey the backoff field (documentation, read)",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "accepted_answer_id",
+     "answer_count",
+     "content_license",
+     "creation_date",
+     "is_answered",
+     "last_activity_date",
+     "last_edit_date",
+     "link",
+     "owner.accept_rate",
+     "owner.account_id",
+     "owner.display_name",
+     "owner.link",
+     "owner.profile_image",
+     "owner.reputation",
+     "owner.user_id",
+     "owner.user_type",
+     "question_id",
+     "score",
+     "tags",
+     "title",
+     "view_count"
+    ]
+   }
+  },
+  {
+   "id": "stackexchange-philosophy",
+   "address": "https://api.stackexchange.com/2.3/questions?order=desc&sort=hot&pagesize=30&site=philosophy",
+   "topic": "philosophy",
+   "kind": "questions",
+   "sizeKB": 4.9,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; every item names its licence in content_license: show author, link and licence; never the same question more than once a minute, obey the backoff field (documentation, read)",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "answer_count",
+     "closed_date",
+     "closed_reason",
+     "content_license",
+     "creation_date",
+     "is_answered",
+     "last_activity_date",
+     "last_edit_date",
+     "link",
+     "owner.account_id",
+     "owner.display_name",
+     "owner.link",
+     "owner.profile_image",
+     "owner.reputation",
+     "owner.user_id",
+     "owner.user_type",
+     "question_id",
+     "score",
+     "tags",
+     "title",
+     "view_count"
+    ]
+   }
+  },
+  {
+   "id": "stackexchange-history",
+   "address": "https://api.stackexchange.com/2.3/questions?order=desc&sort=hot&pagesize=30&site=history",
+   "topic": "history",
+   "kind": "questions",
+   "sizeKB": 5.7,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; every item names its licence in content_license: show author, link and licence; never the same question more than once a minute, obey the backoff field (documentation, read)",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "answer_count",
+     "closed_date",
+     "closed_reason",
+     "content_license",
+     "creation_date",
+     "is_answered",
+     "last_activity_date",
+     "last_edit_date",
+     "link",
+     "owner.account_id",
+     "owner.display_name",
+     "owner.link",
+     "owner.profile_image",
+     "owner.reputation",
+     "owner.user_id",
+     "owner.user_type",
+     "question_id",
+     "score",
+     "tags",
+     "title",
+     "view_count"
+    ]
+   }
+  },
+  {
+   "id": "stackexchange-workplace",
+   "address": "https://api.stackexchange.com/2.3/questions?order=desc&sort=hot&pagesize=30&site=workplace",
+   "topic": "careers",
+   "kind": "questions",
+   "sizeKB": 5.6,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "no robots.txt rules found; every item names its licence in content_license: show author, link and licence; never the same question more than once a minute, obey the backoff field (documentation, read)",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "accepted_answer_id",
+     "answer_count",
+     "content_license",
+     "creation_date",
+     "is_answered",
+     "last_activity_date",
+     "last_edit_date",
+     "link",
+     "owner.account_id",
+     "owner.display_name",
+     "owner.link",
+     "owner.profile_image",
+     "owner.reputation",
+     "owner.user_id",
+     "owner.user_type",
+     "question_id",
+     "score",
+     "tags",
+     "title",
+     "view_count"
+    ]
+   }
+  },
+  {
+   "id": "simon-willison",
+   "address": "https://simonwillison.net/atom/everything/",
+   "topic": "software",
+   "kind": "articles",
+   "sizeKB": 15.7,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "category@term",
+     "id",
+     "link@href/rel",
+     "published",
+     "summary",
+     "title",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "julia-evans",
+   "address": "https://jvns.ca/atom.xml",
+   "topic": "software",
+   "kind": "articles",
+   "sizeKB": 76.8,
+   "items": 20,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "content",
+     "id",
+     "link@href",
+     "title",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "terence-tao",
+   "address": "https://terrytao.wordpress.com/feed/",
+   "topic": "mathematics",
+   "kind": "articles",
+   "sizeKB": 35.1,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "content@medium/url",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "post-id",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "quanta",
+   "address": "https://www.quantamagazine.org/feed/",
+   "topic": "mathematics",
+   "kind": "articles",
+   "sizeKB": 3.0,
+   "items": 5,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "content@type/url",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "marginal-revolution",
+   "address": "https://marginalrevolution.com/feed",
+   "topic": "economics",
+   "kind": "articles",
+   "sizeKB": 13.8,
+   "items": 15,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "post-id",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "scotusblog",
+   "address": "https://www.scotusblog.com/feed/",
+   "topic": "law",
+   "kind": "articles",
+   "sizeKB": 72.3,
+   "items": 25,
+   "refresh": "every 24 h (feed says ttl 60 min; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright 2026 SCOTUSblog. All rights reserved. - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "content@height/medium/type/url/width",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "eff-deeplinks",
+   "address": "https://www.eff.org/rss/updates.xml",
+   "topic": "law",
+   "kind": "articles",
+   "sizeKB": 438.0,
+   "items": 50,
+   "refresh": "every 24 h (server cache 300 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "enclosure@alt/length/type/url",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "krebs",
+   "address": "https://krebsonsecurity.com/feed/",
+   "topic": "security",
+   "kind": "articles",
+   "sizeKB": 40.8,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "schneier",
+   "address": "https://www.schneier.com/feed/atom/",
+   "topic": "security",
+   "kind": "articles",
+   "sizeKB": 8.0,
+   "items": 10,
+   "refresh": "every 24 h (server cache 300 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "author",
+     "category@scheme/term",
+     "content",
+     "id",
+     "link@count/href/rel/type",
+     "link@href/rel/type",
+     "published",
+     "summary",
+     "title",
+     "total",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "smitten-kitchen",
+   "address": "https://smittenkitchen.com/feed/",
+   "topic": "cooking",
+   "kind": "articles",
+   "sizeKB": 6.7,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "post-id",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "open-culture",
+   "address": "https://www.openculture.com/feed",
+   "topic": "culture",
+   "kind": "articles",
+   "sizeKB": 30.7,
+   "items": 15,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "colossal",
+   "address": "https://www.thisiscolossal.com/feed/",
+   "topic": "art",
+   "kind": "articles",
+   "sizeKB": 23.3,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "hackaday",
+   "address": "https://hackaday.com/blog/feed/",
+   "topic": "engineering",
+   "kind": "projects",
+   "sizeKB": 11.9,
+   "items": 7,
+   "refresh": "every 6 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "content@medium/url",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "post-id",
+     "pubDate",
+     "thumbnail@url",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "public-domain-review",
+   "address": "https://publicdomainreview.org/rss.xml",
+   "topic": "history",
+   "kind": "articles",
+   "sizeKB": 17.0,
+   "items": 100,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "jstor-daily",
+   "address": "https://daily.jstor.org/feed/",
+   "topic": "humanities",
+   "kind": "articles",
+   "sizeKB": 185.4,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "daily-nous",
+   "address": "https://dailynous.com/feed/",
+   "topic": "philosophy",
+   "kind": "articles",
+   "sizeKB": 22.0,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "post-id",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "aeon",
+   "address": "https://aeon.co/feed.rss",
+   "topic": "philosophy",
+   "kind": "articles",
+   "sizeKB": 5.5,
+   "items": 20,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; notice in the feed: All rights reserved - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "carbon-brief",
+   "address": "https://www.carbonbrief.org/feed/",
+   "topic": "climate",
+   "kind": "articles",
+   "sizeKB": 139.9,
+   "items": 12,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "the-conversation",
+   "address": "https://theconversation.com/us/articles.atom",
+   "topic": "research",
+   "kind": "articles",
+   "sizeKB": 229.4,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; licence stated in the feed: Creative Commons, attribution, no derivatives: full text may be shown unchanged with credit",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "author",
+     "content",
+     "id",
+     "link@href/rel/type",
+     "published",
+     "rights",
+     "summary",
+     "title",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "our-world-in-data",
+   "address": "https://ourworldindata.org/atom.xml",
+   "topic": "data",
+   "kind": "articles",
+   "sizeKB": 2.2,
+   "items": 10,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "author",
+     "id",
+     "link@href/rel",
+     "published",
+     "summary",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "propublica",
+   "address": "https://www.propublica.org/feeds/propublica/main",
+   "topic": "journalism",
+   "kind": "articles",
+   "sizeKB": 140.2,
+   "items": 20,
+   "refresh": "every 24 h (server cache 300 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright 2026 Pro Publica Inc. - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "ask-a-manager",
+   "address": "https://www.askamanager.org/feed",
+   "topic": "careers",
+   "kind": "articles",
+   "sizeKB": 103.1,
+   "items": 45,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "standard-ebooks",
+   "address": "https://standardebooks.org/feeds/rss/new-releases",
+   "topic": "books",
+   "kind": "books",
+   "sizeKB": 58.6,
+   "items": 15,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; the feed says: public domain in the United States, elsewhere check locally",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "author",
+     "category@scheme/term",
+     "content",
+     "id",
+     "link@href/length/rel/title/type",
+     "link@href/rel/title/type",
+     "published",
+     "rights",
+     "summary",
+     "thumbnail@height/url/width",
+     "title",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "itch-new",
+   "address": "https://itch.io/games/newest.xml",
+   "topic": "games",
+   "kind": "projects",
+   "sizeKB": 4.4,
+   "items": 36,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "createDate",
+     "currency",
+     "description",
+     "guid",
+     "imageurl",
+     "link",
+     "plainTitle",
+     "platforms",
+     "price",
+     "pubDate",
+     "title",
+     "updateDate"
+    ]
+   }
+  },
+  {
+   "id": "product-hunt",
+   "address": "https://www.producthunt.com/feed",
+   "topic": "startups",
+   "kind": "projects",
+   "sizeKB": 42.9,
+   "items": 50,
+   "refresh": "every 24 h (server cache 30 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "author",
+     "content",
+     "id",
+     "link@href/rel/type",
+     "published",
+     "title",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "bandcamp-daily",
+   "address": "https://daily.bandcamp.com/feed",
+   "topic": "music",
+   "kind": "articles",
+   "sizeKB": 33.3,
+   "items": 39,
+   "refresh": "every 24 h (feed says ttl 60 min; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "date",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "literary-hub",
+   "address": "https://lithub.com/feed/",
+   "topic": "books",
+   "kind": "articles",
+   "sizeKB": 206.3,
+   "items": 10,
+   "refresh": "every 12 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "post-id",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "roger-ebert",
+   "address": "https://www.rogerebert.com/feed",
+   "topic": "film",
+   "kind": "articles",
+   "sizeKB": 102.8,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "letterboxd-journal",
+   "address": "https://letterboxd.com/journal/rss/",
+   "topic": "film",
+   "kind": "articles",
+   "sizeKB": 13.7,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "nasa-news",
+   "address": "https://www.nasa.gov/feed/",
+   "topic": "space",
+   "kind": "articles",
+   "sizeKB": 62.2,
+   "items": 10,
+   "refresh": "every 12 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "esa-space-science",
+   "address": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
+   "topic": "space",
+   "kind": "articles",
+   "sizeKB": 15.6,
+   "items": 15,
+   "refresh": "every 24 h (feed says ttl 600 min; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright European Space Agency - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "nature-news",
+   "address": "https://www.nature.com/nature.rss",
+   "topic": "science",
+   "kind": "papers",
+   "sizeKB": 111.1,
+   "items": 75,
+   "refresh": "every 24 h (server cache 600 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; notice in the feed: © 2026 Macmillan Publishers Limited, part of Springer Nature. All rights reserved. - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "creator",
+     "date",
+     "doi",
+     "encoded",
+     "identifier",
+     "link",
+     "publicationName",
+     "source",
+     "title",
+     "url"
+    ]
+   }
+  },
+  {
+   "id": "kff-health-news",
+   "address": "https://kffhealthnews.org/feed/",
+   "topic": "medicine",
+   "kind": "articles",
+   "sizeKB": 59.2,
+   "items": 10,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "guid@isPermaLink",
+     "link",
+     "post-id",
+     "pubDate",
+     "thumbnail@url",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "nber-new",
+   "address": "https://www.nber.org/rss/new.xml",
+   "topic": "economics",
+   "kind": "papers",
+   "sizeKB": 10.7,
+   "items": 20,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "description",
+     "guid",
+     "link",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "bbc-sport",
+   "address": "https://feeds.bbci.co.uk/sport/rss.xml",
+   "topic": "sport",
+   "kind": "articles",
+   "sizeKB": 11.2,
+   "items": 66,
+   "refresh": "every 24 h (feed says ttl 15 min; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadat - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "thumbnail@height/url/width",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "espn",
+   "address": "https://www.espn.com/espn/rss/news",
+   "topic": "sport",
+   "kind": "articles",
+   "sizeKB": 7.0,
+   "items": 45,
+   "refresh": "every 12 h (feed says ttl 30 min; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright 2015 ESPN Inc. - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "guardian-books",
+   "address": "https://www.theguardian.com/books/rss",
+   "topic": "books",
+   "kind": "articles",
+   "sizeKB": 25.9,
+   "items": 29,
+   "refresh": "every 24 h (server cache 60 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; notice in the feed: Guardian News and Media Limited or its affiliated companies. All rights reserved. 2026 - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "content@url/width",
+     "creator",
+     "date",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "rock-paper-shotgun",
+   "address": "https://www.rockpapershotgun.com/feed",
+   "topic": "games",
+   "kind": "articles",
+   "sizeKB": 97.2,
+   "items": 100,
+   "refresh": "every 24 h (server cache 60 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; notice in the feed: Copyright (c) Rock Paper Shotgun a brand of IGN Entertainment, Inc. - so title, short extract, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "content@medium/url",
+     "creator",
+     "description",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "dezeen",
+   "address": "https://www.dezeen.com/feed/",
+   "topic": "design",
+   "kind": "articles",
+   "sizeKB": 198.5,
+   "items": 50,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "commentRss",
+     "comments",
+     "creator",
+     "description",
+     "enclosure@length/type/url",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "kagi-small-web",
+   "address": "https://kagi.com/api/v1/smallweb/feed/",
+   "topic": "weblogs",
+   "kind": "articles",
+   "sizeKB": 47.1,
+   "items": 100,
+   "refresh": "every 12 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "author",
+     "id",
+     "link@href",
+     "published",
+     "summary",
+     "title",
+     "updated"
+    ]
+   }
+  },
+  {
+   "id": "global-voices",
+   "address": "https://globalvoices.org/feed/",
+   "topic": "journalism",
+   "kind": "articles",
+   "sizeKB": 63.0,
+   "items": 15,
+   "refresh": "every 24 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; licence stated in the feed: Creative Commons attribution, see their policy",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "content@height/medium/url/width",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "bear-blog",
+   "address": "https://bearblog.dev/discover/feed/?type=rss",
+   "topic": "weblogs",
+   "kind": "articles",
+   "sizeKB": 62.0,
+   "items": 20,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "category",
+     "creator",
+     "description",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "nieman-lab",
+   "address": "https://www.niemanlab.org/feed/",
+   "topic": "journalism",
+   "kind": "articles",
+   "sizeKB": 67.6,
+   "items": 30,
+   "refresh": "every 12 h (feed says hourly; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "category",
+     "content@height/medium/type/url/width",
+     "creator",
+     "description",
+     "enclosure@length/type/url",
+     "encoded",
+     "guid",
+     "link",
+     "pubDate",
+     "thumbnail@height/url/width",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "huggingface-papers",
+   "address": "https://huggingface.co/api/daily_papers?limit=50",
+   "topic": "software",
+   "kind": "papers",
+   "sizeKB": 79.8,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "isAuthorParticipating",
+     "mediaUrls",
+     "numComments",
+     "organization._id",
+     "organization.avatar",
+     "organization.fullname",
+     "organization.name",
+     "paper.ai_keywords",
+     "paper.ai_summary",
+     "paper.ai_summary_model",
+     "paper.authors",
+     "paper.discussionId",
+     "paper.githubRepo",
+     "paper.githubRepoAddedBy",
+     "paper.githubStars",
+     "paper.id",
+     "paper.mediaUrls",
+     "paper.organization",
+     "paper.projectPage",
+     "paper.publishedAt",
+     "paper.submittedOnDailyAt",
+     "paper.submittedOnDailyBy",
+     "paper.summary",
+     "paper.title",
+     "paper.upvotes",
+     "publishedAt",
+     "submittedBy._id",
+     "submittedBy.avatarUrl",
+     "submittedBy.followerCount",
+     "submittedBy.fullname"
+    ]
+   }
+  },
+  {
+   "id": "huggingface-spaces",
+   "address": "https://huggingface.co/api/spaces?sort=trendingScore&limit=50",
+   "topic": "projects",
+   "kind": "projects",
+   "sizeKB": 4.3,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "_id",
+     "createdAt",
+     "id",
+     "likes",
+     "private",
+     "sdk",
+     "tags",
+     "trendingScore"
+    ]
+   }
+  },
+  {
+   "id": "threejs-showcase",
+   "address": "https://discourse.threejs.org/c/showcase/7.json",
+   "topic": "projects",
+   "kind": "projects",
+   "sizeKB": 8.4,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "archetype",
+     "archived",
+     "bookmarked",
+     "bumped",
+     "bumped_at",
+     "can_have_answer",
+     "category_id",
+     "closed",
+     "created_at",
+     "excerpt",
+     "fancy_title",
+     "featured_link",
+     "has_accepted_answer",
+     "has_summary",
+     "highest_post_number",
+     "id",
+     "image_url",
+     "last_posted_at",
+     "last_poster_username",
+     "like_count",
+     "liked",
+     "op_like_count",
+     "pinned",
+     "pinned_globally",
+     "posters[]",
+     "posts_count",
+     "reply_count",
+     "slug",
+     "tags",
+     "tags[]"
+    ]
+   }
+  },
+  {
+   "id": "lemmy-programming",
+   "address": "https://programming.dev/api/v3/post/list?type_=Local&sort=TopWeek&limit=30",
+   "topic": "software",
+   "kind": "posts",
+   "sizeKB": 12.3,
+   "items": 30,
+   "refresh": "every 24 h (server cache 60 s; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "banned_from_community",
+     "community.actor_id",
+     "community.banner",
+     "community.deleted",
+     "community.description",
+     "community.hidden",
+     "community.icon",
+     "community.id",
+     "community.instance_id",
+     "community.local",
+     "community.name",
+     "community.nsfw",
+     "community.posting_restricted_to_mods",
+     "community.published",
+     "community.removed",
+     "community.title",
+     "community.updated",
+     "community.visibility",
+     "counts.comments",
+     "counts.downvotes",
+     "counts.newest_comment_time",
+     "counts.post_id",
+     "counts.published",
+     "counts.score",
+     "counts.upvotes",
+     "creator.actor_id",
+     "creator.avatar",
+     "creator.banned",
+     "creator.banner",
+     "creator.bio"
+    ]
+   }
+  },
+  {
+   "id": "peertube-framatube",
+   "address": "https://framatube.org/api/v1/videos?sort=-trending&count=30&nsfw=false",
+   "topic": "videos",
+   "kind": "videos",
+   "sizeKB": 132.5,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "account.avatars",
+     "account.displayName",
+     "account.host",
+     "account.id",
+     "account.name",
+     "account.url",
+     "aiUsage.id",
+     "aiUsage.label",
+     "aspectRatio",
+     "captionLanguages",
+     "category.id",
+     "category.label",
+     "channel.avatars",
+     "channel.displayName",
+     "channel.host",
+     "channel.id",
+     "channel.name",
+     "channel.url",
+     "comments",
+     "commercialContent.id",
+     "commercialContent.label",
+     "createdAt",
+     "description",
+     "dislikes",
+     "downloads",
+     "duration",
+     "embedPath",
+     "id",
+     "isLive",
+     "isLocal"
+    ]
+   }
+  },
+  {
+   "id": "peertube-sepia",
+   "address": "https://sepiasearch.org/api/v1/search/videos?sort=-publishedAt&count=30&nsfw=false",
+   "topic": "videos",
+   "kind": "videos",
+   "sizeKB": 130.9,
+   "items": 30,
+   "refresh": "every 24 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "account.avatars",
+     "account.displayName",
+     "account.host",
+     "account.id",
+     "account.name",
+     "account.url",
+     "aiUsage.id",
+     "aiUsage.label",
+     "aspectRatio",
+     "captionLanguages",
+     "category.id",
+     "category.label",
+     "channel.avatars",
+     "channel.displayName",
+     "channel.host",
+     "channel.id",
+     "channel.name",
+     "channel.url",
+     "comments",
+     "commercialContent.id",
+     "commercialContent.label",
+     "createdAt",
+     "description",
+     "dislikes",
+     "downloads",
+     "duration",
+     "embedPath",
+     "embedUrl",
+     "hotScore",
+     "id"
+    ]
+   }
+  },
+  {
+   "id": "openlibrary-trending",
+   "address": "https://openlibrary.org/trending/daily.json?limit=50",
+   "topic": "books",
+   "kind": "books",
+   "sizeKB": 25.2,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "author_key",
+     "author_name",
+     "cover_edition_key",
+     "cover_height",
+     "cover_i",
+     "cover_width",
+     "ebook_access",
+     "edition_count",
+     "editions.docs",
+     "editions.numFound",
+     "editions.numFoundExact",
+     "editions.start",
+     "first_publish_year",
+     "has_fulltext",
+     "ia",
+     "ia_collection",
+     "key",
+     "language",
+     "lending_edition_s",
+     "lending_identifier_s",
+     "providers",
+     "public_scan_b",
+     "series_key",
+     "series_name",
+     "series_position",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "archive-prelinger",
+   "address": "https://archive.org/advancedsearch.php?q=collection%3Aprelinger&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=addeddate&fl%5B%5D=licenseurl&sort%5B%5D=addeddate+desc&rows=50&output=json",
+   "topic": "film",
+   "kind": "videos",
+   "sizeKB": 6.3,
+   "items": 50,
+   "refresh": "every 24 h (server says nothing usable; no ETag and no date: every request is a full copy)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "addeddate",
+     "identifier",
+     "title"
+    ]
+   }
+  },
+  {
+   "id": "are-na-channels",
+   "address": "https://api.are.na/v2/channels?per=20",
+   "topic": "design",
+   "kind": "collections",
+   "sizeKB": 3.9,
+   "items": 20,
+   "refresh": "every 1 h (server says nothing usable; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "robots.txt allows this address; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": true,
+   "sample": {
+    "fields": [
+     "added_to_at",
+     "base_class",
+     "can_index",
+     "class",
+     "collaboration",
+     "collaborator_count",
+     "contents",
+     "created_at",
+     "follower_count",
+     "group",
+     "id",
+     "kind",
+     "length",
+     "metadata",
+     "metadata.description",
+     "nsfw?",
+     "open",
+     "owner_id",
+     "owner_slug",
+     "owner_type",
+     "published",
+     "share_link",
+     "slug",
+     "state",
+     "status",
+     "title",
+     "updated_at",
+     "user.avatar",
+     "user.avatar_image",
+     "user.badge"
+    ]
+   }
+  },
+  {
+   "id": "tech-conferences",
+   "address": "https://raw.githubusercontent.com/tech-conferences/conference-data/main/conferences/2027/general.json",
+   "topic": "careers",
+   "kind": "events",
+   "sizeKB": 1.6,
+   "items": 18,
+   "refresh": "every 24 h (server cache 300 s; ask with ETag or date, a 304 costs almost nothing)",
+   "terms": "no robots.txt rules found; no licence stated in the answer, document not read: show title, source name and link only",
+   "makers": false,
+   "sample": {
+    "fields": [
+     "bluesky",
+     "cfpEndDate",
+     "cfpUrl",
+     "city",
+     "cocUrl",
+     "country",
+     "endDate",
+     "locales",
+     "mastodon",
+     "name",
+     "offersSignLanguageOrCC",
+     "online",
+     "startDate",
+     "twitter",
+     "url"
+    ]
+   }
+  }
+ ],
+ "measured": {
+  "bluesky-whats-hot": {
+   "unpackedKB": 116.3,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.84,
+   "readableFromABrowser": true
+  },
+  "bluesky-science": {
+   "unpackedKB": 154.6,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 1047.08,
+   "readableFromABrowser": true
+  },
+  "bluesky-astronomy": {
+   "unpackedKB": 160.4,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.6,
+   "daysCovered": 525.28,
+   "readableFromABrowser": true
+  },
+  "bluesky-gamedev": {
+   "unpackedKB": 163.1,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.0,
+   "daysCovered": 567.11,
+   "readableFromABrowser": true
+  },
+  "bluesky-econsky": {
+   "unpackedKB": 132.6,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.0,
+   "daysCovered": 0.13,
+   "readableFromABrowser": true
+  },
+  "bluesky-history": {
+   "unpackedKB": 141.8,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.1,
+   "daysCovered": 1.46,
+   "readableFromABrowser": true
+  },
+  "bluesky-indie-dev": {
+   "unpackedKB": 141.4,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.1,
+   "daysCovered": 482.15,
+   "readableFromABrowser": true
+  },
+  "bluesky-art-new": {
+   "unpackedKB": 139.2,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.4,
+   "daysCovered": 689.49,
+   "readableFromABrowser": true
+  },
+  "bluesky-trending": {
+   "unpackedKB": 6.8,
+   "refreshHours": 0.5,
+   "etagOrDate": false,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": true
+  },
+  "hn-front-page": {
+   "unpackedKB": 34.4,
+   "refreshHours": 1,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 7.12,
+   "readableFromABrowser": true
+  },
+  "hn-show": {
+   "unpackedKB": 178.6,
+   "refreshHours": 6,
+   "etagOrDate": false,
+   "newestItemHoursOld": 2.6,
+   "daysCovered": 2.77,
+   "readableFromABrowser": true
+  },
+  "hn-launch": {
+   "unpackedKB": 318.8,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 217.4,
+   "daysCovered": 117.98,
+   "readableFromABrowser": true
+  },
+  "hn-who-is-hiring": {
+   "unpackedKB": 66.5,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 529.2,
+   "daysCovered": 120.04,
+   "readableFromABrowser": true
+  },
+  "hn-firebase-show": {
+   "unpackedKB": 1.3,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": true
+  },
+  "mastodon-social-links": {
+   "unpackedKB": 28.5,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 6.2,
+   "daysCovered": 154.04,
+   "readableFromABrowser": false
+  },
+  "mastodon-social-posts": {
+   "unpackedKB": 189.3,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.27,
+   "readableFromABrowser": false
+  },
+  "mastodon-social-tags": {
+   "unpackedKB": 8.6,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": false
+  },
+  "fosstodon-posts": {
+   "unpackedKB": 111.4,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.36,
+   "readableFromABrowser": false
+  },
+  "infosec-exchange-posts": {
+   "unpackedKB": 102.3,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.25,
+   "readableFromABrowser": true
+  },
+  "fediscience-posts": {
+   "unpackedKB": 108.5,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.21,
+   "readableFromABrowser": false
+  },
+  "mastodon-art-posts": {
+   "unpackedKB": 41.0,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.4,
+   "daysCovered": 0.45,
+   "readableFromABrowser": false
+  },
+  "gamedev-place-posts": {
+   "unpackedKB": 101.8,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.21,
+   "readableFromABrowser": false
+  },
+  "hachyderm-posts": {
+   "unpackedKB": 104.5,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 0.21,
+   "readableFromABrowser": false
+  },
+  "screenshotsaturday": {
+   "unpackedKB": 216.8,
+   "refreshHours": 0.5,
+   "etagOrDate": true,
+   "newestItemHoursOld": 19.6,
+   "daysCovered": 3.21,
+   "readableFromABrowser": false
+  },
+  "dev-top-week": {
+   "unpackedKB": 75.6,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 30.3,
+   "daysCovered": 42.15,
+   "readableFromABrowser": true
+  },
+  "dev-showdev": {
+   "unpackedKB": 74.7,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 20.4,
+   "daysCovered": 35.09,
+   "readableFromABrowser": true
+  },
+  "dev-career": {
+   "unpackedKB": 76.1,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 6.6,
+   "daysCovered": 152.06,
+   "readableFromABrowser": true
+  },
+  "github-new-repos": {
+   "unpackedKB": 277.2,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 9.7,
+   "daysCovered": 6.3,
+   "readableFromABrowser": true
+  },
+  "arxiv-math-ho": {
+   "unpackedKB": 2.3,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 12.2,
+   "daysCovered": 0.0,
+   "readableFromABrowser": false
+  },
+  "arxiv-astro-ep": {
+   "unpackedKB": 69.4,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 12.2,
+   "daysCovered": 0.0,
+   "readableFromABrowser": false
+  },
+  "arxiv-econ-gn": {
+   "unpackedKB": 24.6,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 12.2,
+   "daysCovered": 0.0,
+   "readableFromABrowser": false
+  },
+  "arxiv-q-bio-nc": {
+   "unpackedKB": 43.8,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 12.2,
+   "daysCovered": 0.0,
+   "readableFromABrowser": false
+  },
+  "arxiv-cs-ai": {
+   "unpackedKB": 1040.7,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 12.2,
+   "daysCovered": 0.0,
+   "readableFromABrowser": false
+  },
+  "biorxiv-neuroscience": {
+   "unpackedKB": 75.2,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 41.2,
+   "daysCovered": 0.0,
+   "readableFromABrowser": false
+  },
+  "wikimedia-featured": {
+   "unpackedKB": 256.1,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.1,
+   "daysCovered": 74.81,
+   "readableFromABrowser": true
+  },
+  "podcast-npr-planet-money": {
+   "unpackedKB": 2169.0,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 9.2,
+   "daysCovered": 1217.46,
+   "readableFromABrowser": true
+  },
+  "podcast-talk-python": {
+   "unpackedKB": 1367.0,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 18.9,
+   "daysCovered": 4294.64,
+   "readableFromABrowser": false
+  },
+  "apple-top-podcasts": {
+   "unpackedKB": 24.3,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": false
+  },
+  "apple-top-albums": {
+   "unpackedKB": 32.3,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 137.2,
+   "daysCovered": 22289.0,
+   "readableFromABrowser": false
+  },
+  "apple-top-books": {
+   "unpackedKB": 42.4,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 137.2,
+   "daysCovered": 78121.0,
+   "readableFromABrowser": false
+  },
+  "crossref-new-articles": {
+   "unpackedKB": 93.5,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": true
+  },
+  "openalex-new-works": {
+   "unpackedKB": 72.0,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 17.2,
+   "daysCovered": 22.0,
+   "readableFromABrowser": true
+  },
+  "stackexchange-cooking": {
+   "unpackedKB": 20.7,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 50.6,
+   "daysCovered": 3112.23,
+   "readableFromABrowser": true
+  },
+  "stackexchange-law": {
+   "unpackedKB": 22.6,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 3.4,
+   "daysCovered": 20.93,
+   "readableFromABrowser": true
+  },
+  "stackexchange-philosophy": {
+   "unpackedKB": 22.3,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 3.9,
+   "daysCovered": 15.99,
+   "readableFromABrowser": true
+  },
+  "stackexchange-history": {
+   "unpackedKB": 22.5,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 47.6,
+   "daysCovered": 3759.6,
+   "readableFromABrowser": true
+  },
+  "stackexchange-workplace": {
+   "unpackedKB": 23.1,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 20.9,
+   "daysCovered": 3080.72,
+   "readableFromABrowser": true
+  },
+  "simon-willison": {
+   "unpackedKB": 65.8,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 6.7,
+   "daysCovered": 7.44,
+   "readableFromABrowser": true
+  },
+  "julia-evans": {
+   "unpackedKB": 238.7,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 2105.2,
+   "daysCovered": 677.6,
+   "readableFromABrowser": false
+  },
+  "terence-tao": {
+   "unpackedKB": 103.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 44.0,
+   "daysCovered": 18.92,
+   "readableFromABrowser": false
+  },
+  "quanta": {
+   "unpackedKB": 10.8,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.9,
+   "daysCovered": 9.02,
+   "readableFromABrowser": true
+  },
+  "marginal-revolution": {
+   "unpackedKB": 53.6,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.4,
+   "daysCovered": 3.34,
+   "readableFromABrowser": false
+  },
+  "scotusblog": {
+   "unpackedKB": 221.7,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.7,
+   "daysCovered": 7.64,
+   "readableFromABrowser": false
+  },
+  "eff-deeplinks": {
+   "unpackedKB": 438.0,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.0,
+   "daysCovered": 36.19,
+   "readableFromABrowser": true
+  },
+  "krebs": {
+   "unpackedKB": 135.6,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 42.1,
+   "daysCovered": 46.77,
+   "readableFromABrowser": false
+  },
+  "schneier": {
+   "unpackedKB": 33.7,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 5.2,
+   "daysCovered": 11.58,
+   "readableFromABrowser": false
+  },
+  "smitten-kitchen": {
+   "unpackedKB": 67.3,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 192.1,
+   "daysCovered": 166.96,
+   "readableFromABrowser": false
+  },
+  "open-culture": {
+   "unpackedKB": 108.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 8.2,
+   "daysCovered": 13.0,
+   "readableFromABrowser": true
+  },
+  "colossal": {
+   "unpackedKB": 136.3,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 2.0,
+   "daysCovered": 5.8,
+   "readableFromABrowser": false
+  },
+  "hackaday": {
+   "unpackedKB": 58.5,
+   "refreshHours": 6,
+   "etagOrDate": true,
+   "newestItemHoursOld": 2.2,
+   "daysCovered": 0.75,
+   "readableFromABrowser": false
+  },
+  "public-domain-review": {
+   "unpackedKB": 83.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 337.7,
+   "daysCovered": 419.09,
+   "readableFromABrowser": false
+  },
+  "jstor-daily": {
+   "unpackedKB": 185.4,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 2.5,
+   "daysCovered": 12.99,
+   "readableFromABrowser": false
+  },
+  "daily-nous": {
+   "unpackedKB": 81.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 5.7,
+   "daysCovered": 5.88,
+   "readableFromABrowser": false
+  },
+  "aeon": {
+   "unpackedKB": 18.7,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 6.2,
+   "daysCovered": 20.0,
+   "readableFromABrowser": false
+  },
+  "carbon-brief": {
+   "unpackedKB": 522.2,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 125.0,
+   "daysCovered": 10.78,
+   "readableFromABrowser": false
+  },
+  "the-conversation": {
+   "unpackedKB": 841.1,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 19.9,
+   "daysCovered": 7.32,
+   "readableFromABrowser": false
+  },
+  "our-world-in-data": {
+   "unpackedKB": 9.1,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 137.2,
+   "daysCovered": 60.0,
+   "readableFromABrowser": true
+  },
+  "propublica": {
+   "unpackedKB": 580.2,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 7.2,
+   "daysCovered": 5.96,
+   "readableFromABrowser": false
+  },
+  "ask-a-manager": {
+   "unpackedKB": 350.1,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.2,
+   "daysCovered": 11.66,
+   "readableFromABrowser": false
+  },
+  "standard-ebooks": {
+   "unpackedKB": 58.6,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 66.4,
+   "daysCovered": 40.81,
+   "readableFromABrowser": false
+  },
+  "itch-new": {
+   "unpackedKB": 26.0,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.0,
+   "daysCovered": 29.71,
+   "readableFromABrowser": true
+  },
+  "product-hunt": {
+   "unpackedKB": 42.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 10.8,
+   "daysCovered": 14.52,
+   "readableFromABrowser": false
+  },
+  "bandcamp-daily": {
+   "unpackedKB": 33.3,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 122.7,
+   "daysCovered": 25.0,
+   "readableFromABrowser": false
+  },
+  "literary-hub": {
+   "unpackedKB": 206.3,
+   "refreshHours": 12,
+   "etagOrDate": true,
+   "newestItemHoursOld": 5.7,
+   "daysCovered": 1.13,
+   "readableFromABrowser": false
+  },
+  "roger-ebert": {
+   "unpackedKB": 316.8,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 3.2,
+   "daysCovered": 6.0,
+   "readableFromABrowser": false
+  },
+  "letterboxd-journal": {
+   "unpackedKB": 52.2,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 1.9,
+   "daysCovered": 61.25,
+   "readableFromABrowser": false
+  },
+  "nasa-news": {
+   "unpackedKB": 284.4,
+   "refreshHours": 12,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 1.72,
+   "readableFromABrowser": true
+  },
+  "esa-space-science": {
+   "unpackedKB": 15.6,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 124.2,
+   "daysCovered": 36.08,
+   "readableFromABrowser": false
+  },
+  "nature-news": {
+   "unpackedKB": 111.1,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 17.2,
+   "daysCovered": 7.0,
+   "readableFromABrowser": false
+  },
+  "kff-health-news": {
+   "unpackedKB": 194.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.3,
+   "daysCovered": 2.25,
+   "readableFromABrowser": false
+  },
+  "nber-new": {
+   "unpackedKB": 28.4,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": false
+  },
+  "bbc-sport": {
+   "unpackedKB": 53.9,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 1.2,
+   "daysCovered": 691.42,
+   "readableFromABrowser": false
+  },
+  "espn": {
+   "unpackedKB": 24.6,
+   "refreshHours": 12,
+   "etagOrDate": false,
+   "newestItemHoursOld": 0.5,
+   "daysCovered": 1.98,
+   "readableFromABrowser": true
+  },
+  "guardian-books": {
+   "unpackedKB": 101.0,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.4,
+   "daysCovered": 221.49,
+   "readableFromABrowser": false
+  },
+  "rock-paper-shotgun": {
+   "unpackedKB": 225.6,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.2,
+   "daysCovered": 12.99,
+   "readableFromABrowser": false
+  },
+  "dezeen": {
+   "unpackedKB": 1408.2,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 6.2,
+   "daysCovered": 7.12,
+   "readableFromABrowser": false
+  },
+  "kagi-small-web": {
+   "unpackedKB": 198.9,
+   "refreshHours": 12,
+   "etagOrDate": false,
+   "newestItemHoursOld": -30.8,
+   "daysCovered": 1.38,
+   "readableFromABrowser": false
+  },
+  "global-voices": {
+   "unpackedKB": 209.4,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 9.1,
+   "daysCovered": 9.09,
+   "readableFromABrowser": false
+  },
+  "bear-blog": {
+   "unpackedKB": 184.2,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 1.7,
+   "daysCovered": 2.53,
+   "readableFromABrowser": true
+  },
+  "nieman-lab": {
+   "unpackedKB": 205.6,
+   "refreshHours": 12,
+   "etagOrDate": true,
+   "newestItemHoursOld": 121.6,
+   "daysCovered": 1.07,
+   "readableFromABrowser": false
+  },
+  "huggingface-papers": {
+   "unpackedKB": 281.3,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 46.2,
+   "daysCovered": 12.0,
+   "readableFromABrowser": true
+  },
+  "huggingface-spaces": {
+   "unpackedKB": 11.0,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 162.3,
+   "daysCovered": 1196.33,
+   "readableFromABrowser": true
+  },
+  "threejs-showcase": {
+   "unpackedKB": 48.4,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 10.0,
+   "daysCovered": 3571.31,
+   "readableFromABrowser": false
+  },
+  "lemmy-programming": {
+   "unpackedKB": 79.4,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 6.7,
+   "daysCovered": 6.71,
+   "readableFromABrowser": false
+  },
+  "peertube-framatube": {
+   "unpackedKB": 132.5,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 52.2,
+   "daysCovered": 3005.97,
+   "readableFromABrowser": true
+  },
+  "peertube-sepia": {
+   "unpackedKB": 130.9,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": 15.1,
+   "daysCovered": 1040.56,
+   "readableFromABrowser": true
+  },
+  "openlibrary-trending": {
+   "unpackedKB": 105.7,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": false
+  },
+  "archive-prelinger": {
+   "unpackedKB": 6.3,
+   "refreshHours": 24,
+   "etagOrDate": false,
+   "newestItemHoursOld": 161.1,
+   "daysCovered": 29.81,
+   "readableFromABrowser": true
+  },
+  "are-na-channels": {
+   "unpackedKB": 25.8,
+   "refreshHours": 1,
+   "etagOrDate": true,
+   "newestItemHoursOld": 0.1,
+   "daysCovered": 0.02,
+   "readableFromABrowser": false
+  },
+  "tech-conferences": {
+   "unpackedKB": 6.4,
+   "refreshHours": 24,
+   "etagOrDate": true,
+   "newestItemHoursOld": null,
+   "daysCovered": null,
+   "readableFromABrowser": true
+  }
+ },
+ "leftOut": [
+  {
+   "id": "mathstodon-posts",
+   "address": "https://mathstodon.xyz/api/v1/trends/statuses?limit=20",
+   "why": "0 items read"
+  },
+  {
+   "id": "astrodon-posts",
+   "address": "https://astrodon.social/api/v1/trends/statuses?limit=20",
+   "why": "answer 404"
+  },
+  {
+   "id": "scholar-social-posts",
+   "address": "https://scholar.social/api/v1/trends/statuses?limit=20",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "photog-social-posts",
+   "address": "https://photog.social/api/v1/trends/statuses?limit=20",
+   "why": "0 items read"
+  },
+  {
+   "id": "lobsters-hottest",
+   "address": "https://lobste.rs/hottest.json",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "lobsters-show",
+   "address": "https://lobste.rs/t/show.json",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "lobsters-science",
+   "address": "https://lobste.rs/t/science,math.json",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "arxiv-api-popphys",
+   "address": "https://export.arxiv.org/api/query?search_query=cat:physics.pop-ph&sortBy=submittedDate&sortOrder=descending&max_results=30",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "medrxiv-all",
+   "address": "https://connect.medrxiv.org/medrxiv_xml.php?subject=all",
+   "why": "0 items read"
+  },
+  {
+   "id": "youtube-3blue1brown",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "youtube-pbs-space-time",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7_gcs09iThXybpVgjHZ_7g",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "youtube-legaleagle",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpa-Zb0ZcQjTCPP1Dx_1M8Q",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "youtube-babish",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJHA_jMfCvEnv-3kRjTCQXw",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "youtube-practical-engineering",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMOqf8ab-42UUQIdVoKwjlQ",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "youtube-npr-music",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4eYXhJI4-7wSWc8UNRwD4A",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "youtube-computerphile",
+   "address": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9-y-6csu5WGm29I7JiwpnA",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "wikipedia-featured",
+   "address": "https://en.wikipedia.org/api/rest_v1/feed/featured/2026/12/22",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "wikipedia-on-this-day",
+   "address": "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/12/23",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "commons-picture-of-the-day",
+   "address": "https://commons.wikimedia.org/w/api.php?action=featuredfeed&feed=potd&feedformat=atom",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "podcast-bbc-in-our-time",
+   "address": "https://podcasts.files.bbci.co.uk/b006qykl.rss",
+   "why": "4.7 MB unpacked, over the project's limit of 3 MB"
+  },
+  {
+   "id": "podcast-changelog",
+   "address": "https://changelog.com/podcast/feed",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "podcast-econtalk",
+   "address": "https://feeds.simplecast.com/wgl4xEgL",
+   "why": "3.8 MB unpacked, over the project's limit of 3 MB"
+  },
+  {
+   "id": "podcast-99-percent-invisible",
+   "address": "https://feeds.simplecast.com/BqbsxVfO",
+   "why": "3.6 MB unpacked, over the project's limit of 3 MB"
+  },
+  {
+   "id": "realclimate",
+   "address": "https://www.realclimate.org/index.php/feed/",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "gutenberg-new",
+   "address": "https://www.gutenberg.org/cache/epub/feeds/today.rss",
+   "why": "0 items read"
+  },
+  {
+   "id": "apod",
+   "address": "https://apod.nasa.gov/apod.rss",
+   "why": "0 items read"
+  },
+  {
+   "id": "who-news",
+   "address": "https://www.who.int/rss-feeds/news-english.xml",
+   "why": "0 items read"
+  },
+  {
+   "id": "fred-blog",
+   "address": "https://fredblog.stlouisfed.org/feed/",
+   "why": "answer 301"
+  },
+  {
+   "id": "sep-philosophy",
+   "address": "https://plato.stanford.edu/rss/sep.xml",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "history-today",
+   "address": "https://www.historytoday.com/feed/rss.xml",
+   "why": "answer 403"
+  },
+  {
+   "id": "openprocessing",
+   "address": "https://openprocessing.org/api/sketch?limit=30&sort=desc",
+   "why": "answer 429"
+  },
+  {
+   "id": "lemmy-mander-science",
+   "address": "https://mander.xyz/api/v3/post/list?type_=Local&sort=TopWeek&limit=30",
+   "why": "answer 0"
+  },
+  {
+   "id": "lichess-broadcasts",
+   "address": "https://lichess.org/api/broadcast/top",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "remotive-jobs",
+   "address": "https://remotive.com/api/remote-jobs?limit=50",
+   "why": "robots.txt forbids it for unnamed programs"
+  },
+  {
+   "id": "arbeitnow-jobs",
+   "address": "https://www.arbeitnow.com/api/job-board-api",
+   "why": "3.8 MB unpacked, over the project's limit of 3 MB"
+  }
+ ]
+}
